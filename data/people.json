@@ -118,6 +118,13 @@
   ],
   "yt": [
    {
+    "d": "2026-11-27",
+    "t": "Learning to Ask Why: All of Yoshua Bengio Built (Vanishing Gradients, Word Vectors, GANs, Attention)",
+    "u": "https://www.youtube.com/watch?v=_AmBVt4SKME",
+    "s": "yt",
+    "o": "Back To Code"
+   },
+   {
     "d": "2026-11-23",
     "t": "Sam Altman, Dario Amodei & Yoshua Bengio Warn UN Security Council of Catastrophic AI Risks",
     "u": "https://www.youtube.com/watch?v=5R7FTecLbo0",
@@ -130,13 +137,6 @@
     "u": "https://www.youtube.com/watch?v=XYoHOsn-jV0",
     "s": "yt",
     "o": "Golden Gate Institute for AI"
-   },
-   {
-    "d": "2026-11-13",
-    "t": "Dialogue entre Gilles Brassard et Yoshua Bengio : penser l’informatique de demain",
-    "u": "https://www.youtube.com/watch?v=12GgmiUO4yE",
-    "s": "yt",
-    "o": "Faculté des arts et des sciences - UdeM"
    }
   ],
   "note": "本人ブログを直接確認。2025年6月以降の新規投稿なし。",
@@ -550,6 +550,13 @@
   ],
   "yt": [
    {
+    "d": "2026-11-27",
+    "t": "Andrew Ng on Building AI Agents | Stanford CS329Z Fireside Chat with Andrew Ng & Diyi Yang",
+    "u": "https://www.youtube.com/watch?v=aDHf1r6ZZRA",
+    "s": "yt",
+    "o": "Stanford Online"
+   },
+   {
     "d": "2026-11-12",
     "t": "Live from NODES 2026 - Fireside Chat with Andrew Ng and Emil Eifrém",
     "u": "https://www.youtube.com/watch?v=Q9SFGkVO8mo",
@@ -562,13 +569,6 @@
     "u": "https://www.youtube.com/watch?v=NYGHGDSzWek",
     "s": "yt",
     "o": "一句英文 One Sentence English"
-   },
-   {
-    "d": "2026-10-28",
-    "t": "Andrew Ng on building AI-native teams | AI Fund Frontier ‘26",
-    "u": "https://www.youtube.com/watch?v=DuT3dsyshLA",
-    "s": "yt",
-    "o": "AI Fund"
    }
   ],
   "note": "The Batch の本人執筆レターを一覧ページで確認。最も発信頻度が高い一人。",
@@ -1118,6 +1118,13 @@
   ],
   "yt": [
    {
+    "d": "2026-11-27",
+    "t": "The Bet on Scale: Everything Ilya Sutskever Built, Explained Live (AlexNet, Seq2seq, GPT)",
+    "u": "https://www.youtube.com/watch?v=hDMQJfjdRqQ",
+    "s": "yt",
+    "o": "Back To Code"
+   },
+   {
     "d": "2026-11-10",
     "t": "Google Chronicles: Ilya Sutskever El Místico de Silicon Valley #gemini #googleai #google",
     "u": "https://www.youtube.com/watch?v=gPL7H6O1P_0",
@@ -1130,13 +1137,6 @@
     "u": "https://www.youtube.com/watch?v=68g5XHsqlak",
     "s": "yt",
     "o": "Joy AI"
-   },
-   {
-    "d": "2026-10-09",
-    "t": "Chat GPT's Creator Explains The Shocking Truth About How AI Understands the World |Ilya Sutskever",
-    "u": "https://www.youtube.com/watch?v=6mR5JjTY3N0",
-    "s": "yt",
-    "o": "Eye on AI"
    }
   ],
   "note": "SSI公式サイトに本人名義の新規ブログ記事は確認できず。",
@@ -2014,6 +2014,13 @@
   ],
   "yt": [
    {
+    "d": "2026-11-27",
+    "t": "Liang Wenfeng | Historia DeepSeeka i jego twórcy! ",
+    "u": "https://www.youtube.com/watch?v=peS3DKWSpfQ",
+    "s": "yt",
+    "o": "Co przyniesie przyszłość?"
+   },
+   {
     "d": "2026-11-25",
     "t": "Liang Wenfeng — The Man Behind DeepSeek is a Meme",
     "u": "https://www.youtube.com/watch?v=3g49PQiz8Ig",
@@ -2026,13 +2033,6 @@
     "u": "https://www.youtube.com/watch?v=mddcTitoT3k",
     "s": "yt",
     "o": "Ex Marquez"
-   },
-   {
-    "d": "2026-10-09",
-    "t": "梁文鋒再掀桌子：永久降價Liang Wenfeng lifts the table again: permanent price reduction #ai #deepseek #api",
-    "u": "https://www.youtube.com/watch?v=I36vEW_ZMLk",
-    "s": "yt",
-    "o": "瑞克老张有话说"
    }
   ],
   "note": "本人名義のブログ・SNSは確認できず0件。流通しているのは第三者による書き起こしのみ。",
@@ -2426,6 +2426,13 @@
   ],
   "yt": [
    {
+    "d": "2026-11-28",
+    "t": "LLM-as-a-Judge: How to Grade AI Agents | Stanford CS329Z Lecture 13 with John Yang",
+    "u": "https://www.youtube.com/watch?v=J61-q-mk9y0",
+    "s": "yt",
+    "o": "Stanford Online"
+   },
+   {
     "d": "2026-11-26",
     "t": "How to Evaluate AI Agents: Benchmark Design | Stanford CS329Z Lecture 12 with John Yang",
     "u": "https://www.youtube.com/watch?v=_iVIugwpiUI",
@@ -2436,13 +2443,6 @@
     "d": "2026-11-25",
     "t": "Better Data for AI Agents: Data Selection & Quality | Stanford CS329Z Lecture 11 with John Yang",
     "u": "https://www.youtube.com/watch?v=y2cwbmOy12U",
-    "s": "yt",
-    "o": "Stanford Online"
-   },
-   {
-    "d": "2026-11-24",
-    "t": "What Data Do AI Agents Need? | Stanford CS329Z Lecture 10 with John Yang",
-    "u": "https://www.youtube.com/watch?v=HbgZFwWj4vY",
     "s": "yt",
     "o": "Stanford Online"
    }
@@ -6348,15 +6348,15 @@
   "yt": [
    {
     "d": "2026-08-30",
-    "t": "2026年8月15日　世界一流に学ぶAIスキル〜東大大学院教授・松尾豊〜#02",
-    "u": "https://www.youtube.com/watch?v=mhZxdqfFYxw",
+    "t": "2026年8月6日　世界一流に学ぶAIスキル〜東大大学院教授・松尾豊〜#01",
+    "u": "https://www.youtube.com/watch?v=lOlsgsX_G1s",
     "s": "yt",
     "o": "Yoshi Nakayama"
    },
    {
     "d": "2026-08-30",
-    "t": "2026年8月6日　世界一流に学ぶAIスキル〜東大大学院教授・松尾豊〜#01",
-    "u": "https://www.youtube.com/watch?v=lOlsgsX_G1s",
+    "t": "2026年8月15日　世界一流に学ぶAIスキル〜東大大学院教授・松尾豊〜#02",
+    "u": "https://www.youtube.com/watch?v=mhZxdqfFYxw",
     "s": "yt",
     "o": "Yoshi Nakayama"
    },
