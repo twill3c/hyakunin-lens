@@ -4524,15 +4524,15 @@
     "s": "blog"
    },
    {
-    "d": "2026-11-27",
-    "t": "datasette-charts 0.4a0",
-    "u": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+    "d": "2026-11-28",
+    "t": "datasette-charts-pie 0.1a0",
+    "u": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
     "s": "blog"
    },
    {
     "d": "2026-11-27",
-    "t": "datasette-mcp 0.4",
-    "u": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
+    "t": "datasette-charts 0.4a0",
+    "u": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
     "s": "blog"
    }
   ],
