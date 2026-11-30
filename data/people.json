@@ -44,24 +44,24 @@
   "yt": [
    {
     "d": "2026-11-24",
-    "t": "The “Godfather of AI” on the Risks That Worry Him Most | Geoffrey Hinton | TED",
-    "u": "https://www.youtube.com/watch?v=L8HdlknRkA4",
-    "s": "yt",
-    "o": "TED"
-   },
-   {
-    "d": "2026-11-24",
     "t": "The Most Productive Hour You’ll Spend on AI, Its Dangers, and Potential Solutions | Geoffrey Hinton",
     "u": "https://www.youtube.com/watch?v=KPELRl6y7vY",
     "s": "yt",
     "o": "Sinead Bovell"
    },
    {
-    "d": "2026-11-20",
-    "t": "Are we Creating Alien Beings? - Geoffrey Hinton",
-    "u": "https://www.youtube.com/watch?v=JVuSYB9iqwo",
+    "d": "2026-11-24",
+    "t": "The “Godfather of AI” on the Risks That Worry Him Most | Geoffrey Hinton | TED",
+    "u": "https://www.youtube.com/watch?v=L8HdlknRkA4",
     "s": "yt",
-    "o": "CUPS - Cambridge University Physics Society"
+    "o": "TED"
+   },
+   {
+    "d": "2026-11-20",
+    "t": "How can AI kill us all? Eight existential risk scenarios with Prof. Geoffrey Hinton",
+    "u": "https://www.youtube.com/watch?v=Ooa81dvNAf4",
+    "s": "yt",
+    "o": "Existential Risk Observatory"
    }
   ],
   "note": "個人ブログなし。X投稿のみ。",
@@ -193,6 +193,13 @@
   ],
   "yt": [
    {
+    "d": "2026-11-27",
+    "t": "Learning to See: Everything Yann LeCun Built, Explained (Convolutional Nets, LeNet, MNIST, JEPA)",
+    "u": "https://www.youtube.com/watch?v=Lp5TNFmPAjw",
+    "s": "yt",
+    "o": "Back To Code"
+   },
+   {
     "d": "2026-11-26",
     "t": "Yann LeCun et Mark Zuckerberg - LE CODE QUE TOUT LE MONDE PEUT LIRE Livre 6 - Partie 01",
     "u": "https://www.youtube.com/watch?v=HsYEBnxYy5Y",
@@ -205,13 +212,6 @@
     "u": "https://www.youtube.com/watch?v=C0WZtp6z9dA",
     "s": "yt",
     "o": "Ministry of Spark"
-   },
-   {
-    "d": "2026-11-23",
-    "t": "Yann LeCun's JEPA Just Hit the Limit of Offline AI (Here's What Comes Next)",
-    "u": "https://www.youtube.com/watch?v=oaIgPi4OLcU",
-    "s": "yt",
-    "o": "Turing Post TV"
    }
   ],
   "note": "AMI Labs公式ブログの本人記事は確認できず。",
@@ -925,6 +925,13 @@
   ],
   "yt": [
    {
+    "d": "2026-11-28",
+    "t": "Anthropic CEO: \"You Have NO Idea What They're Building\" - Dario Amodei",
+    "u": "https://www.youtube.com/watch?v=kvA9AzJZKPw",
+    "s": "yt",
+    "o": "Beyond AI"
+   },
+   {
     "d": "2026-11-23",
     "t": "Sam Altman, Dario Amodei & Yoshua Bengio Warn UN Security Council of Catastrophic AI Risks",
     "u": "https://www.youtube.com/watch?v=5R7FTecLbo0",
@@ -937,13 +944,6 @@
     "u": "https://www.youtube.com/watch?v=tZsHG1H_1bk",
     "s": "yt",
     "o": "CNBC-TV18"
-   },
-   {
-    "d": "2026-11-19",
-    "t": "Daniela And Dario Amodei Speak At The Nasdaq As Anthropic Kicks Off IPO",
-    "u": "https://www.youtube.com/watch?v=jjmSkAkShjA",
-    "s": "yt",
-    "o": "Forbes Breaking News"
    }
   ],
   "note": "エッセイの日付はページ上で月単位表記。",
@@ -1720,25 +1720,25 @@
   ],
   "yt": [
    {
+    "d": "2026-11-28",
+    "t": "Andrej Karpathy, co founder of OpenAI   2026 11 27",
+    "u": "https://www.youtube.com/watch?v=gnK9HfNpVSM",
+    "s": "yt",
+    "o": "TheUfamax"
+   },
+   {
+    "d": "2026-11-21",
+    "t": "Learn How to use AI from OpenAI co-founder Andrej Karpathy",
+    "u": "https://www.youtube.com/watch?v=dxaMsucZSL8",
+    "s": "yt",
+    "o": "X路边社"
+   },
+   {
     "d": "2026-11-10",
     "t": "Andrej Karpathy’s 2-Hour AI Agents Masterclass | Agents, Harnesses, Loops & Graphs",
     "u": "https://www.youtube.com/watch?v=XHdPucUH_y4",
     "s": "yt",
     "o": "Shresth Samyak"
-   },
-   {
-    "d": "2026-11-07",
-    "t": "Andrej Karpathy dropped a 2 hour masterclass on everything he knowns",
-    "u": "https://www.youtube.com/watch?v=uRNsrBggC_c",
-    "s": "yt",
-    "o": "Tobias Oberrauch"
-   },
-   {
-    "d": "2026-11-05",
-    "t": "Is this the ultimate guide to AI engineering? Andrej Karpathy explains",
-    "u": "https://www.youtube.com/watch?v=rYX7URr8abk",
-    "s": "yt",
-    "o": "Mastering Tech Insights"
    }
   ],
   "note": "bearblogは403のため2つの独立アグリゲータで相互確認。",
@@ -4411,6 +4411,13 @@
   ],
   "yt": [
    {
+    "d": "2026-11-29",
+    "t": "⚡️Qwenputer: A Computer Inside an LLM — Yohei Nakajima, Untapped Capital",
+    "u": "https://www.youtube.com/watch?v=FE8To1gW1Jw",
+    "s": "yt",
+    "o": "Latent Space"
+   },
+   {
     "d": "2026-11-18",
     "t": "Building Frontier Agents With Replit (Pro Series) Featuring Yohei Nakajima",
     "u": "https://www.youtube.com/watch?v=2GZyD36kdHo",
@@ -4423,13 +4430,6 @@
     "u": "https://www.youtube.com/watch?v=x9vHsFooYM8",
     "s": "yt",
     "o": "Odin"
-   },
-   {
-    "d": "2026-10-08",
-    "t": "From BabyAGI to ActiveGraph: Why Long-Running Agents Need Logs, State, and Proof with Yohei Nakajima",
-    "u": "https://www.youtube.com/watch?v=GZiQVAeuT0k",
-    "s": "yt",
-    "o": "Open Data Science and AI Conference"
    }
   ],
   "note": "ブログ最新は2025-12-05。",
@@ -4561,6 +4561,13 @@
   ],
   "yt": [
    {
+    "d": "2026-11-29",
+    "t": "Coding is solved: Now what do we do? | Simon Willison",
+    "u": "https://www.youtube.com/watch?v=izuAcwXLDso",
+    "s": "yt",
+    "o": "Lenny's Podcast"
+   },
+   {
     "d": "2026-11-26",
     "t": "Simon Willison -- Three Moments in a Year When AI Coding Got Much Better",
     "u": "https://www.youtube.com/watch?v=-tbA8dlZocA",
@@ -4573,13 +4580,6 @@
     "u": "https://www.youtube.com/watch?v=9C8JZTmpbE4",
     "s": "yt",
     "o": "Turing Post TV"
-   },
-   {
-    "d": "2026-10-16",
-    "t": "🎧 Simon Willison의 '개념적 무결성과 코드 줄 수' — 죽은 지표가 되살아난 이유, 그리고 함정",
-    "u": "https://www.youtube.com/watch?v=oUChGZiTOq8",
-    "s": "yt",
-    "o": "아프니까 개발자다"
    }
   ],
   "note": "ほぼ毎日更新。今回の100名で最も発信頻度が高い。",
@@ -5229,25 +5229,25 @@
   ],
   "yt": [
    {
-    "d": "2026-08-04",
-    "t": "Ian Goodfellow: Generative Adversarial Networks (GANs)",
-    "u": "https://www.youtube.com/watch?v=kAmQnpJ_-ek",
+    "d": "2026-11-29",
+    "t": "Sách nói Deep Learning – Tập 1/3 | Ian Goodfellow, Yoshua Bengio, Aaron Courville",
+    "u": "https://www.youtube.com/watch?v=skzHC-9TdYE",
     "s": "yt",
-    "o": "Zenvora Productions"
+    "o": "THƯ VIỆN MỞ"
    },
    {
-    "d": "2026-07-20",
-    "t": "Deep Learning: Ian Goodfellow | Análisis Completo y Profundo en Español",
-    "u": "https://www.youtube.com/watch?v=VZ2T9Jg4-Po",
+    "d": "2026-11-29",
+    "t": "Sách nói Deep Learning – Tập 2/3 | Ian Goodfellow, Yoshua Bengio, Aaron Courville",
+    "u": "https://www.youtube.com/watch?v=2rJevbi4kf0",
     "s": "yt",
-    "o": "Enciclopedia"
+    "o": "THƯ VIỆN MỞ"
    },
    {
-    "d": "2026-06-27",
-    "t": "Ian Goodfellow: Generative Adversarial Networks (GANs)",
-    "u": "https://www.youtube.com/watch?v=np4AIKE4s7g",
+    "d": "2026-11-29",
+    "t": "Sách nói Deep Learning – Tập 3/3 | Ian Goodfellow, Yoshua Bengio, Aaron Courville",
+    "u": "https://www.youtube.com/watch?v=7l4BKDzpRHc",
     "s": "yt",
-    "o": "MindVoice Production"
+    "o": "THƯ VIỆN MỞ"
    }
   ],
   "note": "本人名義のブログ・Substackは確認できず。",
