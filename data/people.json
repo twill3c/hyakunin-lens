@@ -400,6 +400,13 @@
   ],
   "yt": [
    {
+    "d": "2026-11-30",
+    "t": "Michael I. Jordan on AI’s Knowledge Problem",
+    "u": "https://www.youtube.com/watch?v=yx1aGAUbUew",
+    "s": "yt",
+    "o": "Scaling Theory"
+   },
+   {
     "d": "2026-11-12",
     "t": "Michael Jordan Was Even BETTER Than I Thought… 😭",
     "u": "https://www.youtube.com/watch?v=UX29l4CFvQU",
@@ -412,13 +419,6 @@
     "u": "https://www.youtube.com/watch?v=pJxwbajfgUg",
     "s": "yt",
     "o": "Neural Casts"
-   },
-   {
-    "d": "2026-11-07",
-    "t": "At 63, Michael Jordan Finally Reveals The 5 Players He Despised",
-    "u": "https://www.youtube.com/watch?v=5efGV8MZLHM",
-    "s": "yt",
-    "o": "Locker Wars"
    }
   ],
   "note": "Mediumは2018年が最新。直近24か月の本人発信は0件（近作はarXiv論文のみで対象外）。",
@@ -1405,6 +1405,13 @@
   ],
   "yt": [
    {
+    "d": "2026-11-29",
+    "t": "The Future of Humanity | Yuval Noah Harari & Mustafa Suleyman Podcast Hindi",
+    "u": "https://www.youtube.com/watch?v=Q3AKlj3YJzc",
+    "s": "yt",
+    "o": "BookVaaniWithBhushan"
+   },
+   {
     "d": "2026-11-25",
     "t": "The Coming Wave by Mustafa Suleyman",
     "u": "https://www.youtube.com/watch?v=D_WyAuLDmqE",
@@ -1417,13 +1424,6 @@
     "u": "https://www.youtube.com/watch?v=H43e72-2aAs",
     "s": "yt",
     "o": "Yuval Noah Harari "
-   },
-   {
-    "d": "2026-11-04",
-    "t": "Walter Isaacson & Mustafa Suleyman in Conversation: The Age of AI — A Live Recording of The Builders",
-    "u": "https://www.youtube.com/watch?v=f_z0GePw2Eo",
-    "s": "yt",
-    "o": "The 92nd Street Y, New York"
    }
   ],
   "note": "blogs.microsoft.com の著者ページは直近記事が列挙されず。",
@@ -1917,6 +1917,13 @@
   ],
   "yt": [
    {
+    "d": "2026-11-30",
+    "t": "EP 06  NeurIPS 指標網路：突破固定詞彙表的注意力革命與神經組合優化全景深度剖析--——Pointer Networks by Oriol Vinyals et al.",
+    "u": "https://www.youtube.com/watch?v=VT6V42KuDuY",
+    "s": "yt",
+    "o": "說人話的工程師"
+   },
+   {
     "d": "2026-08-07",
     "t": "#306 – Oriol Vinyals: Deep Learning and Artificial General Intelligence",
     "u": "https://www.youtube.com/watch?v=OYrw8EtQwBo",
@@ -1929,13 +1936,6 @@
     "u": "https://www.youtube.com/watch?v=C7YqSkfrvhY",
     "s": "yt",
     "o": "Zenvora Productions"
-   },
-   {
-    "d": "2026-07-03",
-    "t": "#306 – Oriol Vinyals: Deep Learning and Artificial General Intelligence",
-    "u": "https://www.youtube.com/watch?v=JXomn30o7bE",
-    "s": "yt",
-    "o": "MindVoice Production"
    }
   ],
   "note": "1件目は本文未確認（URLと日付のみ確認）。",
@@ -2426,6 +2426,13 @@
   ],
   "yt": [
    {
+    "d": "2026-11-30",
+    "t": "How SWE-bench Was Built | Stanford CS329Z Guest Lecture with Carlos Jimenez, Alex Wettig & John Yang",
+    "u": "https://www.youtube.com/watch?v=heiGKFgvJvk",
+    "s": "yt",
+    "o": "Stanford Online"
+   },
+   {
     "d": "2026-11-28",
     "t": "LLM-as-a-Judge: How to Grade AI Agents | Stanford CS329Z Lecture 13 with John Yang",
     "u": "https://www.youtube.com/watch?v=J61-q-mk9y0",
@@ -2436,13 +2443,6 @@
     "d": "2026-11-26",
     "t": "How to Evaluate AI Agents: Benchmark Design | Stanford CS329Z Lecture 12 with John Yang",
     "u": "https://www.youtube.com/watch?v=_iVIugwpiUI",
-    "s": "yt",
-    "o": "Stanford Online"
-   },
-   {
-    "d": "2026-11-25",
-    "t": "Better Data for AI Agents: Data Selection & Quality | Stanford CS329Z Lecture 11 with John Yang",
-    "u": "https://www.youtube.com/watch?v=y2cwbmOy12U",
     "s": "yt",
     "o": "Stanford Online"
    }
