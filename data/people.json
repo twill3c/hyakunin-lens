@@ -4518,6 +4518,12 @@
   "bio": "Djangoの共同作者で、現在はLLMを実際に使い倒した記録を毎日のように書き続けている。プロンプトインジェクションの危険性を早くから警告し、エージェントのセキュリティ議論を実務レベルに引き下げた。実装者にとって最も参照される一次情報源の一つ。",
   "own": [
    {
+    "d": "2026-11-30",
+    "t": "Week Progress",
+    "u": "https://simonwillison.net/2026/Nov/30/week-progress/",
+    "s": "blog"
+   },
+   {
     "d": "2026-11-29",
     "t": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
     "u": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
@@ -4527,12 +4533,6 @@
     "d": "2026-11-29",
     "t": "sqlite-utils 4.2.2",
     "u": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
-    "s": "blog"
-   },
-   {
-    "d": "2026-11-28",
-    "t": "Code-driven AI illustrations are more useful than images from dedicated image models",
-    "u": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
     "s": "blog"
    }
   ],
@@ -5753,21 +5753,21 @@
   "bio": "Google DeepMindの科学部門を統括し、AlphaFold、AlphaTensor、GNoME、AlphaEvolveなど「AIで科学を解く」プロジェクト群を横断的に率いる。研究成果を実際の産業・数学教育へ橋渡しする役割も担っている。",
   "own": [
    {
-    "d": "2026-11-26",
-    "t": "15 years of investing in Colombia’s talent and future",
-    "u": "https://blog.google/company-news/outreach-and-initiatives/google-org/15-years-investing-colombia-talent-future/",
+    "d": "2026-11-30",
+    "t": "What this year’s Black Friday trends say about how people shop",
+    "u": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/",
     "s": "blog"
    },
    {
-    "d": "2026-11-24",
-    "t": "We’re launching Humanity’s First Exam and a Kaggle hackathon to test LLM reliability.",
-    "u": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/",
+    "d": "2026-11-30",
+    "t": "How agents are reshaping software engineering",
+    "u": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
     "s": "blog"
    },
    {
-    "d": "2026-11-24",
-    "t": "How Gemini is changing the game for Golden State's organization and fans.",
-    "u": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+    "d": "2026-11-30",
+    "t": "We're rolling out a new model training control for Search Services History.",
+    "u": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
     "s": "blog"
    }
   ],
