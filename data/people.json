@@ -268,6 +268,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-03",
+    "t": "Wer jetzt 1000 Milliarden investiert, verliert 900 – der Erfinder warnt (Jürgen Schmidhuber)",
+    "u": "https://www.youtube.com/watch?v=6TNOCDqdvqo",
+    "s": "yt",
+    "o": "MYM-Clips"
+   },
+   {
     "d": "2026-11-24",
     "t": "„Vater der KI\", KI-Forscher - DER DEUTSCHE JÜRGEN SCHMIDHUBER",
     "u": "https://www.youtube.com/watch?v=GmHOzIcCDEI",
@@ -278,13 +285,6 @@
     "d": "2026-11-22",
     "t": "Jürgen Schmidhuber – Keynote | Sakana AI Symposium 2026",
     "u": "https://www.youtube.com/watch?v=wgD6EJmRpWg",
-    "s": "yt",
-    "o": "Sakana AI"
-   },
-   {
-    "d": "2026-11-22",
-    "t": "David Ha × Jürgen Schmidhuber – Fireside Chat | Sakana AI Symposium 2026",
-    "u": "https://www.youtube.com/watch?v=oG8Fvcv2g3o",
     "s": "yt",
     "o": "Sakana AI"
    }
@@ -1405,25 +1405,25 @@
   ],
   "yt": [
    {
+    "d": "2026-12-02",
+    "t": "Microsoft AI CEO Mustafa Suleyman on AI risks, Hackers and Nvidia’s power | The Axios Show",
+    "u": "https://www.youtube.com/watch?v=-IHgoWzVN2U",
+    "s": "yt",
+    "o": "Axios"
+   },
+   {
+    "d": "2026-12-02",
+    "t": "Mustafa Suleyman of Microsoft Warns We Are Crossing a THRESHOLD",
+    "u": "https://www.youtube.com/watch?v=M1X-1Pi7t6s",
+    "s": "yt",
+    "o": "Machine Reverse"
+   },
+   {
     "d": "2026-11-29",
     "t": "The Future of Humanity | Yuval Noah Harari & Mustafa Suleyman Podcast Hindi",
     "u": "https://www.youtube.com/watch?v=Q3AKlj3YJzc",
     "s": "yt",
     "o": "BookVaaniWithBhushan"
-   },
-   {
-    "d": "2026-11-25",
-    "t": "The Coming Wave by Mustafa Suleyman",
-    "u": "https://www.youtube.com/watch?v=D_WyAuLDmqE",
-    "s": "yt",
-    "o": "The Midnight Library"
-   },
-   {
-    "d": "2026-11-18",
-    "t": "AI, Consciousness and the Future of Humanity | Mustafa Suleyman & Yuval Noah Harari",
-    "u": "https://www.youtube.com/watch?v=H43e72-2aAs",
-    "s": "yt",
-    "o": "Yuval Noah Harari "
    }
   ],
   "note": "blogs.microsoft.com の著者ページは直近記事が列挙されず。",
@@ -2426,6 +2426,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-03",
+    "t": "How Coding Agents Work: SWE-agent & Claude Code | Stanford CS329Z Lecture 15 with John Yang",
+    "u": "https://www.youtube.com/watch?v=kx6314HoVPI",
+    "s": "yt",
+    "o": "Stanford Online"
+   },
+   {
     "d": "2026-11-30",
     "t": "How SWE-bench Was Built | Stanford CS329Z Guest Lecture with Carlos Jimenez, Alex Wettig & John Yang",
     "u": "https://www.youtube.com/watch?v=heiGKFgvJvk",
@@ -2436,13 +2443,6 @@
     "d": "2026-11-28",
     "t": "LLM-as-a-Judge: How to Grade AI Agents | Stanford CS329Z Lecture 13 with John Yang",
     "u": "https://www.youtube.com/watch?v=J61-q-mk9y0",
-    "s": "yt",
-    "o": "Stanford Online"
-   },
-   {
-    "d": "2026-11-26",
-    "t": "How to Evaluate AI Agents: Benchmark Design | Stanford CS329Z Lecture 12 with John Yang",
-    "u": "https://www.youtube.com/watch?v=_iVIugwpiUI",
     "s": "yt",
     "o": "Stanford Online"
    }
@@ -2548,6 +2548,13 @@
    }
   ],
   "yt": [
+   {
+    "d": "2026-12-02",
+    "t": "The $10B AI Assistant Challenging Meta, OpenAI, and xAI | Noah Shinn, Instinct",
+    "u": "https://www.youtube.com/watch?v=nhFOmdl9X60",
+    "s": "yt",
+    "o": "David Senra"
+   },
    {
     "d": "2026-10-17",
     "t": "Instinct創辦人Noah Shinn傳奇之路 #Meta Muse #OpenAI #Instinct #Noah Shinn #估值100亿",
@@ -4062,6 +4069,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-01",
+    "t": "Building Proactive, Goal Oriented, Always-On Agents | Harrison Chase, CEO LangChain | VapiCon 2026",
+    "u": "https://www.youtube.com/watch?v=7-VM5rSXCDM",
+    "s": "yt",
+    "o": "Vapi"
+   },
+   {
     "d": "2026-11-21",
     "t": "The Future of Agents with Harrison Chase",
     "u": "https://www.youtube.com/watch?v=GojQtxCT3dg",
@@ -4074,13 +4088,6 @@
     "u": "https://www.youtube.com/watch?v=Bc4Jub2oX4k",
     "s": "yt",
     "o": "AgentGlass, Inc."
-   },
-   {
-    "d": "2026-10-30",
-    "t": "Why Own Your Intelligence? Harrison Chase Keynote | Interrupt London",
-    "u": "https://www.youtube.com/watch?v=XOUSuxY074U",
-    "s": "yt",
-    "o": "LangChain"
    }
   ],
   "note": "本人コラム「Harrison's In the Loop」名義。著者と日付を確認。",
@@ -4212,6 +4219,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-03",
+    "t": "223-O mundo acordou - palestrante João Moura",
+    "u": "https://www.youtube.com/watch?v=4GwZWq5TKGE",
+    "s": "yt",
+    "o": "IEBAP Amor e Paz"
+   },
+   {
     "d": "2026-11-26",
     "t": "222-Fim do mundo imoral - palestrante João Moura",
     "u": "https://www.youtube.com/watch?v=T64bttljQy8",
@@ -4224,13 +4238,6 @@
     "u": "https://www.youtube.com/watch?v=yNhcoYO9YaI",
     "s": "yt",
     "o": "Canal do Boi - Oficial "
-   },
-   {
-    "d": "2026-11-07",
-    "t": "Entrevista Mega Cast - João Moura - João do Pidão",
-    "u": "https://www.youtube.com/watch?v=r5EmrDu9jRg",
-    "s": "yt",
-    "o": "MEGA98FM "
    }
   ],
   "note": "本人名義のブログ記事は確認できず。",
@@ -5051,6 +5058,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-01",
+    "t": "What Is Spatial Intelligence? Fei-Fei Li on World Models and Robotics",
+    "u": "https://www.youtube.com/watch?v=S76poWRwgtE",
+    "s": "yt",
+    "o": "The Builders with Walter Isaacson"
+   },
+   {
     "d": "2026-11-20",
     "t": "Fei-Fei Li’s $8B World Model",
     "u": "https://www.youtube.com/watch?v=hORDMRY_bZ0",
@@ -5063,13 +5077,6 @@
     "u": "https://www.youtube.com/watch?v=mU4INzNq12k",
     "s": "yt",
     "o": "鵬觀天下 秦鵬"
-   },
-   {
-    "d": "2026-11-16",
-    "t": "Building AI That Understands the World | Fei-Fei Li, World Labs",
-    "u": "https://www.youtube.com/watch?v=kGVO7u8vGHo",
-    "s": "yt",
-    "o": "Emerson Collective"
    }
   ],
   "note": "Substackと X の両方で発信。",
@@ -5949,6 +5956,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-01",
+    "t": "Stuart Russell: Why We Can't Control Superintelligent AI - Chris Williamson",
+    "u": "https://www.youtube.com/watch?v=k_5nYe7V5aM",
+    "s": "yt",
+    "o": "Modern Wisdom Essentials"
+   },
+   {
     "d": "2026-11-24",
     "t": "Superintelligent AI: Why Stuart Russell Wants Urgent Government Action",
     "u": "https://www.youtube.com/watch?v=XNd5xDVYLCQ",
@@ -5961,13 +5975,6 @@
     "u": "https://www.youtube.com/watch?v=DYxfUkG44MI",
     "s": "yt",
     "o": "Hindustan Times"
-   },
-   {
-    "d": "2026-11-22",
-    "t": "HT Summit | Can Humans Control Superintelligence? Stuart Russell Sounds Alarm On AI Risks",
-    "u": "https://www.youtube.com/watch?v=7GIKQE5FmJ8",
-    "s": "yt",
-    "o": "NDTV"
    }
   ],
   "note": "個人サイトは講演動画中心で最新は2023年。CHAIのニュース欄にも本人著者記事なし。X の同名アカウントは別人。0件。",
