@@ -4525,6 +4525,12 @@
   "bio": "Djangoの共同作者で、現在はLLMを実際に使い倒した記録を毎日のように書き続けている。プロンプトインジェクションの危険性を早くから警告し、エージェントのセキュリティ議論を実務レベルに引き下げた。実装者にとって最も参照される一次情報源の一つ。",
   "own": [
    {
+    "d": "2026-12-04",
+    "t": "November sponsors-only newsletter",
+    "u": "https://simonwillison.net/2026/Dec/4/november/",
+    "s": "blog"
+   },
+   {
     "d": "2026-12-03",
     "t": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
     "u": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
@@ -4534,12 +4540,6 @@
     "d": "2026-12-03",
     "t": "datasette-graphql 3.1a0",
     "u": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-03",
-    "t": "Quoting Matthew Prince",
-    "u": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
     "s": "blog"
    }
   ],
