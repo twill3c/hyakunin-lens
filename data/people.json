@@ -4026,21 +4026,21 @@
   "bio": "LangChainを作り、LLMアプリ開発の裾野を一気に広げた。抽象化への批判も受けてきたが、LangGraphでの再設計や評価基盤LangSmithで応え続けている。エージェント構築の勘所を言語化する発信量は業界随一。",
   "own": [
    {
-    "d": "2026-12-02",
-    "t": "Evaluating OpenWiki with WikiBench",
-    "u": "https://www.langchain.com/blog/evaluating-openwiki-with-wikibench",
+    "d": "2026-12-04",
+    "t": "Toward goal-oriented agent improvement with LangSmith Engine",
+    "u": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
     "s": "blog"
    },
    {
-    "d": "2026-12-02",
+    "d": "2026-12-03",
     "t": "Fine-tuning an open model on our docs agent's traces",
     "u": "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces",
     "s": "blog"
    },
    {
-    "d": "2026-11-26",
-    "t": "The Agent Lake",
-    "u": "https://www.langchain.com/blog/the-agent-lake",
+    "d": "2026-12-03",
+    "t": "Evaluating OpenWiki with WikiBench",
+    "u": "https://www.langchain.com/blog/evaluating-openwiki-with-wikibench",
     "s": "blog"
    }
   ],
@@ -4526,20 +4526,20 @@
   "own": [
    {
     "d": "2026-12-03",
+    "t": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+    "u": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-03",
+    "t": "datasette-graphql 3.1a0",
+    "u": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-03",
     "t": "Quoting Matthew Prince",
     "u": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-02",
-    "t": "Datasette Charts: Datasette Advent Day 2",
-    "u": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-02",
-    "t": "datasette 1.0a47",
-    "u": "https://simonwillison.net/2026/Dec/2/datasette/",
     "s": "blog"
    }
   ],
@@ -5760,21 +5760,21 @@
   "bio": "Google DeepMindの科学部門を統括し、AlphaFold、AlphaTensor、GNoME、AlphaEvolveなど「AIで科学を解く」プロジェクト群を横断的に率いる。研究成果を実際の産業・数学教育へ橋渡しする役割も担っている。",
   "own": [
    {
-    "d": "2026-12-02",
-    "t": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
-    "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "d": "2026-12-03",
+    "t": "Googlebook’s December update makes organizing, multitasking, and gaming easier.",
+    "u": "https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/",
     "s": "blog"
    },
    {
-    "d": "2026-12-02",
-    "t": "See what 14 builders are making with Gemini 4 models",
-    "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
+    "d": "2026-12-03",
+    "t": "Try Pillowfort, an experimental game creation tool built with game creators",
+    "u": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
     "s": "blog"
    },
    {
-    "d": "2026-12-02",
-    "t": "We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.",
-    "u": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
+    "d": "2026-12-03",
+    "t": "Introducing mid-conversation instructions in the Gemini API",
+    "u": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
     "s": "blog"
    }
   ],
