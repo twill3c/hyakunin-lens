@@ -1,17 +1,17 @@
 {
  "bucket": 1,
- "ok": 40,
+ "ok": 41,
  "attempted": 50,
  "people": [
   {
    "n": "Yoshua Bengio",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "n": "Jürgen Schmidhuber",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "n": "Michael I. Jordan",
@@ -36,7 +36,7 @@
   {
    "n": "Jared Kaplan",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "n": "Ilya Sutskever",
@@ -51,7 +51,7 @@
   {
    "n": "Mustafa Suleyman",
    "ok": true,
-   "count": 13
+   "count": 17
   },
   {
    "n": "Ashish Vaswani",
@@ -71,7 +71,7 @@
   {
    "n": "Oriol Vinyals",
    "ok": true,
-   "count": 3
+   "count": 1
   },
   {
    "n": "Liang Wenfeng 梁文锋",
@@ -81,7 +81,7 @@
   {
    "n": "Arthur Mensch",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "n": "Shunyu Yao 姚順雨",
@@ -136,7 +136,7 @@
   {
    "n": "Eric Simons",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "n": "Bret Taylor",
@@ -156,7 +156,7 @@
   {
    "n": "João Moura",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "n": "Toran Bruce Richards",
@@ -180,8 +180,8 @@
   },
   {
    "n": "Joseph E. Gonzalez",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 5
   },
   {
    "n": "Fei-Fei Li 李飛飛",
@@ -191,7 +191,7 @@
   {
    "n": "Jitendra Malik",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "n": "Pieter Abbeel",
@@ -221,7 +221,7 @@
   {
    "n": "Stuart Russell",
    "ok": true,
-   "count": 18
+   "count": 16
   },
   {
    "n": "Sara Hooker",
@@ -254,5 +254,5 @@
    "count": 6
   }
  ],
- "generated_at": "2026-12-03T20:08:25Z"
+ "generated_at": "2026-12-05T01:44:30Z"
 }
