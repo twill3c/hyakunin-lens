@@ -4526,20 +4526,20 @@
   "own": [
    {
     "d": "2026-12-05",
-    "t": "Quoting Joint statement from OpenAI and Anthropic",
-    "u": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+    "t": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+    "u": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
     "s": "blog"
    },
    {
     "d": "2026-12-05",
-    "t": "Quoting Lawrence Lessig",
-    "u": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+    "t": "datasette-llm 0.2a0",
+    "u": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
     "s": "blog"
    },
    {
-    "d": "2026-12-04",
-    "t": "Talk Python: Hello Python 3.15, now we can use 3.11",
-    "u": "https://simonwillison.net/2026/Dec/4/talk-python/",
+    "d": "2026-12-05",
+    "t": "Quoting Joint statement from OpenAI and Anthropic",
+    "u": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
     "s": "blog"
    }
   ],
