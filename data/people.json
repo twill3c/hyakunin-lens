@@ -4033,6 +4033,12 @@
   "bio": "LangChainを作り、LLMアプリ開発の裾野を一気に広げた。抽象化への批判も受けてきたが、LangGraphでの再設計や評価基盤LangSmithで応え続けている。エージェント構築の勘所を言語化する発信量は業界随一。",
   "own": [
    {
+    "d": "2026-12-06",
+    "t": "The unreasonable effectiveness of ticketing systems for agents",
+    "u": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
+    "s": "blog"
+   },
+   {
     "d": "2026-12-04",
     "t": "Toward goal-oriented agent improvement with LangSmith Engine",
     "u": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
@@ -4042,12 +4048,6 @@
     "d": "2026-12-03",
     "t": "Fine-tuning an open model on our docs agent's traces",
     "u": "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-03",
-    "t": "Evaluating OpenWiki with WikiBench",
-    "u": "https://www.langchain.com/blog/evaluating-openwiki-with-wikibench",
     "s": "blog"
    }
   ],
@@ -4532,21 +4532,21 @@
   "bio": "Djangoの共同作者で、現在はLLMを実際に使い倒した記録を毎日のように書き続けている。プロンプトインジェクションの危険性を早くから警告し、エージェントのセキュリティ議論を実務レベルに引き下げた。実装者にとって最も参照される一次情報源の一つ。",
   "own": [
    {
+    "d": "2026-12-07",
+    "t": "LLM UI Smells & How to Avoid Them",
+    "u": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-06",
+    "t": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+    "u": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+    "s": "blog"
+   },
+   {
     "d": "2026-12-05",
     "t": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
     "u": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-05",
-    "t": "datasette-llm 0.2a0",
-    "u": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-05",
-    "t": "Quoting Joint statement from OpenAI and Anthropic",
-    "u": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
     "s": "blog"
    }
   ],
