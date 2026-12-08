@@ -4033,21 +4033,21 @@
   "bio": "LangChainを作り、LLMアプリ開発の裾野を一気に広げた。抽象化への批判も受けてきたが、LangGraphでの再設計や評価基盤LangSmithで応え続けている。エージェント構築の勘所を言語化する発信量は業界随一。",
   "own": [
    {
-    "d": "2026-12-07",
-    "t": "The unreasonable effectiveness of ticketing systems for agents",
-    "u": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-04",
+    "d": "2026-12-08",
     "t": "Toward goal-oriented agent improvement with LangSmith Engine",
     "u": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
     "s": "blog"
    },
    {
-    "d": "2026-12-03",
-    "t": "Fine-tuning an open model on our docs agent's traces",
-    "u": "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces",
+    "d": "2026-12-08",
+    "t": "LangSmith Tool Gateway: Secure, governed tool use for agents",
+    "u": "https://www.langchain.com/blog/langsmith-tool-gateway",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-08",
+    "t": "Building Persistent Agents",
+    "u": "https://www.langchain.com/blog/building-persistent-agents",
     "s": "blog"
    }
   ],
@@ -5767,21 +5767,21 @@
   "bio": "Google DeepMindの科学部門を統括し、AlphaFold、AlphaTensor、GNoME、AlphaEvolveなど「AIで科学を解く」プロジェクト群を横断的に率いる。研究成果を実際の産業・数学教育へ橋渡しする役割も担っている。",
   "own": [
    {
-    "d": "2026-12-07",
-    "t": "Join Google and Kaggle’s new AI Evaluation Intensive",
-    "u": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+    "d": "2026-12-08",
+    "t": "Bringing Nano Banana 3 to Google Flow",
+    "u": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
     "s": "blog"
    },
    {
-    "d": "2026-12-07",
-    "t": "Fitbit Edge adds smarter workout controls, automatic bedtime mode, and more.",
-    "u": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-edge-december-2026-update/",
+    "d": "2026-12-08",
+    "t": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "u": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
     "s": "blog"
    },
    {
-    "d": "2026-12-07",
-    "t": "Pomelli can now turn your photos and video clips into short promo videos.",
-    "u": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/",
+    "d": "2026-12-08",
+    "t": "Create comics with Gemini Notebook.",
+    "u": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
     "s": "blog"
    }
   ],
