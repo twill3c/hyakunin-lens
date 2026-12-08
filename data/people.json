@@ -337,25 +337,25 @@
   ],
   "yt": [
    {
+    "d": "2026-12-07",
+    "t": "Learning from Reward: Everything Richard Sutton Built (Reinforcement Learning, TD Learning)",
+    "u": "https://www.youtube.com/watch?v=LJ-hZuXo8pc",
+    "s": "yt",
+    "o": "Back To Code"
+   },
+   {
+    "d": "2026-12-07",
+    "t": "Sunday Morning Worship - Richard Sutton - 12/06/2026",
+    "u": "https://www.youtube.com/watch?v=8c8bzRVuO3k",
+    "s": "yt",
+    "o": "Linder Road Church of Christ"
+   },
+   {
     "d": "2026-11-25",
     "t": "Kevin Coyne: From a troubled youth to building a global business | Shift Happens with Richard Sutton",
     "u": "https://www.youtube.com/watch?v=IzKNiCQJEOU",
     "s": "yt",
     "o": "Shift Happens Podcast with Richard Sutton"
-   },
-   {
-    "d": "2026-11-23",
-    "t": "Broken Vessels, Unbreakable Mission -  Richard Sutton - 11/22/2026",
-    "u": "https://www.youtube.com/watch?v=-RfgaRoD-SM",
-    "s": "yt",
-    "o": "Linder Road Church of Christ"
-   },
-   {
-    "d": "2026-11-11",
-    "t": "Indie Creator Spotlight - Richard Sutton | Comic Book Corner (Video Version)",
-    "u": "https://www.youtube.com/watch?v=-Zvudr-7x94",
-    "s": "yt",
-    "o": "3BlackGeeks"
    }
   ],
   "note": "incompleteideas.net に直近24か月の新規記事は確認できず。",
@@ -475,6 +475,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-06",
+    "t": "The Science of Why: Everything Judea Pearl Built (Bayesian Networks, Causality, Do-Calculus)",
+    "u": "https://www.youtube.com/watch?v=Di5syUx8UgY",
+    "s": "yt",
+    "o": "Back To Code"
+   },
+   {
     "d": "2026-12-01",
     "t": "Zionophobia with Judea Pearl | At Home in the Academy, Ep. 4",
     "u": "https://www.youtube.com/watch?v=DBxoBUX2Snc",
@@ -487,13 +494,6 @@
     "u": "https://www.youtube.com/watch?v=vfUsrtn2ugE",
     "s": "yt",
     "o": "JFRG | Jewish Faculty Resilience Group"
-   },
-   {
-    "d": "2026-10-29",
-    "t": "Why Coexistence Is a \"Fighting Word\" | Prof. Judea Pearl",
-    "u": "https://www.youtube.com/watch?v=18QuLkGtYkE",
-    "s": "yt",
-    "o": "Antisemitism in Muslim Societies (AMS)"
    }
   ],
   "note": "UCLA因果ブログの最新本人記事は2023-03で対象期間外。",
@@ -626,6 +626,13 @@
   "yt": [
    {
     "d": "2026-12-03",
+    "t": "Demis Hassabis CAMBRIDGE AI",
+    "u": "https://www.youtube.com/watch?v=B75NqEUjAnA",
+    "s": "yt",
+    "o": "Jose Mendoza"
+   },
+   {
+    "d": "2026-12-03",
     "t": "Google DeepMind CEO Demis Hassabis: The Full Story (Documentary)",
     "u": "https://www.youtube.com/watch?v=9WddkRWONDA",
     "s": "yt",
@@ -637,13 +644,6 @@
     "u": "https://www.youtube.com/watch?v=B14CQ7J-XVQ",
     "s": "yt",
     "o": "Keen On"
-   },
-   {
-    "d": "2026-11-23",
-    "t": "IA General . Demis Hassabis (Ex CEO de Google DeepMind) en Cambridge.",
-    "u": "https://www.youtube.com/watch?v=EKf_xuf3oXw",
-    "s": "yt",
-    "o": "pablock"
    }
   ],
   "note": "",
@@ -1727,6 +1727,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-05",
+    "t": "Andrej Karpathy: A 10,000-Line Diff Is Not Useful to Me",
+    "u": "https://www.youtube.com/watch?v=ZAaIbDKU5Fk",
+    "s": "yt",
+    "o": "DigitalFoundry"
+   },
+   {
     "d": "2026-11-28",
     "t": "Andrej Karpathy, co founder of OpenAI   2026 11 27",
     "u": "https://www.youtube.com/watch?v=gnK9HfNpVSM",
@@ -1739,13 +1746,6 @@
     "u": "https://www.youtube.com/watch?v=dxaMsucZSL8",
     "s": "yt",
     "o": "X路边社"
-   },
-   {
-    "d": "2026-11-10",
-    "t": "Andrej Karpathy’s 2-Hour AI Agents Masterclass | Agents, Harnesses, Loops & Graphs",
-    "u": "https://www.youtube.com/watch?v=XHdPucUH_y4",
-    "s": "yt",
-    "o": "Shresth Samyak"
    }
   ],
   "note": "bearblogは403のため2つの独立アグリゲータで相互確認。",
@@ -3217,25 +3217,25 @@
   ],
   "yt": [
    {
+    "d": "2026-12-07",
+    "t": "從數學天才到780億美元AI公司創辦人：Scott Wu揭示AI產業殘酷的生存法則！未來不是歸零就是萬億？",
+    "u": "https://www.youtube.com/watch?v=fnyi6bXTZTQ",
+    "s": "yt",
+    "o": "New SciTech 新科技"
+   },
+   {
+    "d": "2026-12-06",
+    "t": "Why Capital is Critical in the Age of AI | Scott Wu, Cognition",
+    "u": "https://www.youtube.com/watch?v=y-Z2YeXnMWw",
+    "s": "yt",
+    "o": "David Senra"
+   },
+   {
     "d": "2026-11-21",
     "t": "Scott Wu: Inside Devin, the AI Software Engineer | TomorrowX Summit",
     "u": "https://www.youtube.com/watch?v=_VKPpXgi-k0",
     "s": "yt",
     "o": "iConnections"
-   },
-   {
-    "d": "2026-11-19",
-    "t": "🤠 LIVE from TX with TK, Jon Gray & Scott Wu",
-    "u": "https://www.youtube.com/watch?v=25N-ovdDDnw",
-    "s": "yt",
-    "o": "John Coogan"
-   },
-   {
-    "d": "2026-11-18",
-    "t": "🤠 LIVE from TX with TK, Jon Gray & Scott Wu",
-    "u": "https://www.youtube.com/watch?v=jiXyYYlt7Yk",
-    "s": "yt",
-    "o": "TBPN"
    }
   ],
   "note": "ブログはbylineと日付を確認。",
@@ -4301,6 +4301,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-07",
+    "t": "20261206 摩西的智慧 Moses’ Wisdom Numbers 32 by Brother Hwa Chi Wang",
+    "u": "https://www.youtube.com/watch?v=Nnwc-Ea2CjI",
+    "s": "yt",
+    "o": "Sunday Sermon"
+   },
+   {
     "d": "2026-12-02",
     "t": "BADMINTON ASIA SENIOR CHAMPIONSHIP 2026 รอบ 8 ทีมสุดท้าย 🇹🇭 VS 🇭🇰 Bin Li - Chi Wang LeoNGAN",
     "u": "https://www.youtube.com/watch?v=ErIfUl_VJaA",
@@ -4313,13 +4320,6 @@
     "u": "https://www.youtube.com/watch?v=mIg2rZMJ954",
     "s": "yt",
     "o": "OHMYPLAY_LIVE_1"
-   },
-   {
-    "d": "2026-11-19",
-    "t": "복식 50 XD - 16강 (HKG) Ngan Chi Wang Leo/Ngai Ying Wa vs (IND) Deepak Saxena/Urvashi Thapa | VICTOR",
-    "u": "https://www.youtube.com/watch?v=tK_NK4uFoas",
-    "s": "yt",
-    "o": "OHMYPLAY_LIVE_6"
    }
   ],
   "note": "2025年2月以降の本人発信で本文確認できるものは見つからず。",
@@ -6162,25 +6162,25 @@
   ],
   "yt": [
    {
-    "d": "2026-10-26",
-    "t": "AI 執行長和吹哨者為什麼都在喊末日｜Timnit Gebru 談 TESCREAL 與 AI 炒作｜完整重點整理｜繁體中文",
-    "u": "https://www.youtube.com/watch?v=MCAlw9Jkrkg",
+    "d": "2026-12-08",
+    "t": "Why “I Told You So” Doesn't Quite Do It! Ft. Dr. Timnit Gebru",
+    "u": "https://www.youtube.com/watch?v=oGDaO1yJIEQ",
     "s": "yt",
-    "o": "Markluce AI"
+    "o": "Living Corporate"
    },
    {
-    "d": "2026-10-21",
-    "t": "The Dangerous Cults Behind AI Believe Humans Can Be Replaced | Timnit Gebru",
-    "u": "https://www.youtube.com/watch?v=khxHvUs6ruU",
+    "d": "2026-12-07",
+    "t": "Big Tech is Lying to You w/ Timnit Gebru (E235)",
+    "u": "https://www.youtube.com/watch?v=Bur6NiejkYY",
     "s": "yt",
-    "o": "Dr Myriam François"
+    "o": "The Fire These Times"
    },
    {
-    "d": "2026-10-08",
-    "t": "„Nie są superinteligentne”: Timnit Gebru obala głośne twierdzenia gigantów technologii na temat AI!",
-    "u": "https://www.youtube.com/watch?v=b-JtbR_E1Xg",
+    "d": "2026-12-07",
+    "t": "Timnit Gebru: Big Tech is Lying to You (E235)",
+    "u": "https://www.youtube.com/watch?v=1KwHop1B6EU",
     "s": "yt",
-    "o": "KRAINA ORŁA BIAŁEGO"
+    "o": "The Fire These Times"
    }
   ],
   "note": "DAIRブログで本人名義の投稿を特定できず。Substackは404、X/LinkedInは取得不可。0件。",
