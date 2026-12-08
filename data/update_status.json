@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-07T08:56:06Z",
- "ok": 17,
- "fail": 4,
+ "generated_at": "2026-12-08T02:33:58Z",
+ "ok": 18,
+ "fail": 3,
  "sources": [
   {
    "n": "Andrej Karpathy",
@@ -122,9 +122,8 @@
    "n": "Shunyu Yao 姚順雨",
    "s": "blog",
    "feed": "https://ysymyth.github.io/feed.xml",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 4
   },
   {
    "n": "Simon Willison",

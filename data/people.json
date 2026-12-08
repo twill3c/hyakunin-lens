@@ -4033,7 +4033,7 @@
   "bio": "LangChainを作り、LLMアプリ開発の裾野を一気に広げた。抽象化への批判も受けてきたが、LangGraphでの再設計や評価基盤LangSmithで応え続けている。エージェント構築の勘所を言語化する発信量は業界随一。",
   "own": [
    {
-    "d": "2026-12-06",
+    "d": "2026-12-07",
     "t": "The unreasonable effectiveness of ticketing systems for agents",
     "u": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
     "s": "blog"
@@ -4533,20 +4533,20 @@
   "own": [
    {
     "d": "2026-12-07",
-    "t": "LLM UI Smells & How to Avoid Them",
-    "u": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+    "t": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+    "u": "https://simonwillison.net/2026/Dec/7/llm/",
     "s": "blog"
    },
    {
-    "d": "2026-12-06",
-    "t": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-    "u": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+    "d": "2026-12-07",
+    "t": "A web app for running live transcription through Cohere Transcribe 2",
+    "u": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
     "s": "blog"
    },
    {
-    "d": "2026-12-05",
-    "t": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
-    "u": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+    "d": "2026-12-07",
+    "t": "datasette-llm 0.3a0",
+    "u": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
     "s": "blog"
    }
   ],
@@ -5767,21 +5767,21 @@
   "bio": "Google DeepMindの科学部門を統括し、AlphaFold、AlphaTensor、GNoME、AlphaEvolveなど「AIで科学を解く」プロジェクト群を横断的に率いる。研究成果を実際の産業・数学教育へ橋渡しする役割も担っている。",
   "own": [
    {
-    "d": "2026-12-03",
-    "t": "Googlebook’s December update makes organizing, multitasking, and gaming easier.",
-    "u": "https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/",
+    "d": "2026-12-07",
+    "t": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "u": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
     "s": "blog"
    },
    {
-    "d": "2026-12-03",
-    "t": "Try Pillowfort, an experimental game creation tool built with game creators",
-    "u": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+    "d": "2026-12-07",
+    "t": "Fitbit Edge adds smarter workout controls, automatic bedtime mode, and more.",
+    "u": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-edge-december-2026-update/",
     "s": "blog"
    },
    {
-    "d": "2026-12-03",
-    "t": "Introducing mid-conversation instructions in the Gemini API",
-    "u": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "d": "2026-12-07",
+    "t": "Pomelli can now turn your photos and video clips into short promo videos.",
+    "u": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/",
     "s": "blog"
    }
   ],
