@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T19:02:56Z",
+ "generated_at": "2026-12-09T11:58:19Z",
  "ok": 18,
  "fail": 3,
  "sources": [
@@ -30,7 +30,7 @@
    "s": "blog",
    "feed": "https://www.langchain.com/blog/rss.xml",
    "ok": true,
-   "count": 99
+   "count": 98
   },
   {
    "n": "Jan Leike",

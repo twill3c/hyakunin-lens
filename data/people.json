@@ -75,6 +75,12 @@
   "bio": "深層学習の三巨頭の一人で、Mila（モントリオール学習アルゴリズム研究所）を世界最大級のアカデミックAI研究拠点に育てた。近年は研究の軸足を安全性に移し、2025年に非営利のLawZeroを設立して「行動しないAI（Scientist AI）」による監視という独自の路線を提示。国際AI安全報告書の議長として各国政府への影響力も大きい。",
   "own": [
    {
+    "d": "2026-12-08",
+    "t": "Current AI agents have a motive to escape our control. Soon they could have the means.",
+    "u": "https://yoshuabengio.org/en",
+    "s": "blog"
+   },
+   {
     "d": "2026-10-08",
     "t": "Bengio: ‘If you prioritize safety, leave frontier AI companies’",
     "u": "https://yoshuabengio.org/en/blog/bengio-if-you-prioritize-safety-leave-frontier-ai-companies",
@@ -84,12 +90,6 @@
     "d": "2026-10-05",
     "t": "The dangerous myth behind AI agent hacks",
     "u": "https://yoshuabengio.org/en/blog/dangerous-myth-behind-ai-agent-hacks",
-    "s": "blog"
-   },
-   {
-    "d": "2026-09-23",
-    "t": "Professor Yoshua Bengio’s speech at the UN Security Council",
-    "u": "https://yoshuabengio.org/en/blog/professor-yoshua-bengios-speech-un-security-council",
     "s": "blog"
    }
   ],
@@ -4033,21 +4033,21 @@
   "bio": "LangChainを作り、LLMアプリ開発の裾野を一気に広げた。抽象化への批判も受けてきたが、LangGraphでの再設計や評価基盤LangSmithで応え続けている。エージェント構築の勘所を言語化する発信量は業界随一。",
   "own": [
    {
-    "d": "2026-12-08",
-    "t": "Toward goal-oriented agent improvement with LangSmith Engine",
-    "u": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-08",
-    "t": "LangSmith Tool Gateway: Secure, governed tool use for agents",
-    "u": "https://www.langchain.com/blog/langsmith-tool-gateway",
+    "d": "2026-12-09",
+    "t": "The Citizen Evaluator: the missing half of the Citizen Developer",
+    "u": "https://www.langchain.com/blog/citizen-evaluator-developer",
     "s": "blog"
    },
    {
     "d": "2026-12-08",
     "t": "Building Persistent Agents",
     "u": "https://www.langchain.com/blog/building-persistent-agents",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-08",
+    "t": "Toward goal-oriented agent improvement with LangSmith Engine",
+    "u": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
     "s": "blog"
    }
   ],
@@ -4532,21 +4532,21 @@
   "bio": "Djangoの共同作者で、現在はLLMを実際に使い倒した記録を毎日のように書き続けている。プロンプトインジェクションの危険性を早くから警告し、エージェントのセキュリティ議論を実務レベルに引き下げた。実装者にとって最も参照される一次情報源の一つ。",
   "own": [
    {
-    "d": "2026-12-07",
-    "t": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-    "u": "https://simonwillison.net/2026/Dec/7/llm/",
+    "d": "2026-12-09",
+    "t": "datasette 1.0a48",
+    "u": "https://simonwillison.net/2026/Dec/9/datasette/",
     "s": "blog"
    },
    {
-    "d": "2026-12-07",
-    "t": "A web app for running live transcription through Cohere Transcribe 2",
-    "u": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+    "d": "2026-12-09",
+    "t": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+    "u": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
     "s": "blog"
    },
    {
-    "d": "2026-12-07",
-    "t": "datasette-llm 0.3a0",
-    "u": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+    "d": "2026-12-08",
+    "t": "The Datasette JSON API (Datasette Advent Day 8)",
+    "u": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
     "s": "blog"
    }
   ],
