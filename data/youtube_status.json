@@ -1,258 +1,258 @@
 {
- "bucket": 0,
- "ok": 39,
+ "bucket": 1,
+ "ok": 40,
  "attempted": 50,
  "people": [
   {
-   "n": "Geoffrey Hinton",
+   "n": "Yoshua Bengio",
    "ok": true,
-   "count": 7
+   "count": 15
   },
   {
-   "n": "Yann LeCun",
+   "n": "Jürgen Schmidhuber",
    "ok": true,
-   "count": 16
+   "count": 14
   },
   {
-   "n": "Richard Sutton",
+   "n": "Michael I. Jordan",
    "ok": true,
-   "count": 17
+   "count": 5
   },
   {
-   "n": "Judea Pearl",
+   "n": "Andrew Ng",
    "ok": true,
-   "count": 10
+   "count": 23
   },
   {
-   "n": "Demis Hassabis",
+   "n": "Koray Kavukcuoglu",
    "ok": true,
-   "count": 16
+   "count": 2
   },
   {
-   "n": "Jeff Dean",
-   "ok": true,
-   "count": 9
-  },
-  {
-   "n": "Dario Amodei",
-   "ok": true,
-   "count": 17
-  },
-  {
-   "n": "Chris Olah",
+   "n": "Shane Legg",
    "ok": false,
    "count": 0
   },
   {
-   "n": "Mira Murati",
+   "n": "Jared Kaplan",
    "ok": true,
    "count": 3
   },
   {
-   "n": "Mark Chen",
+   "n": "Ilya Sutskever",
    "ok": true,
    "count": 18
   },
   {
-   "n": "Noam Shazeer",
+   "n": "Jakub Pachocki",
+   "ok": true,
+   "count": 2
+  },
+  {
+   "n": "Mustafa Suleyman",
+   "ok": true,
+   "count": 17
+  },
+  {
+   "n": "Ashish Vaswani",
+   "ok": true,
+   "count": 2
+  },
+  {
+   "n": "Alec Radford",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "n": "John Schulman",
+   "ok": true,
+   "count": 1
+  },
+  {
+   "n": "Oriol Vinyals",
+   "ok": true,
+   "count": 3
+  },
+  {
+   "n": "Liang Wenfeng 梁文锋",
+   "ok": true,
+   "count": 12
+  },
+  {
+   "n": "Arthur Mensch",
    "ok": true,
    "count": 6
   },
   {
-   "n": "Aidan Gomez",
-   "ok": true,
-   "count": 4
-  },
-  {
-   "n": "Andrej Karpathy",
-   "ok": true,
-   "count": 22
-  },
-  {
-   "n": "Jason Wei",
+   "n": "Shunyu Yao 姚順雨",
    "ok": false,
    "count": 0
   },
   {
-   "n": "Quoc Le",
+   "n": "John Yang",
+   "ok": true,
+   "count": 12
+  },
+  {
+   "n": "Noah Shinn",
    "ok": true,
    "count": 3
   },
   {
-   "n": "Guillaume Lample",
+   "n": "Omar Khattab",
    "ok": false,
    "count": 0
   },
   {
-   "n": "Jerry Tworek",
-   "ok": true,
-   "count": 7
-  },
-  {
-   "n": "Ofir Press",
+   "n": "Graham Neubig",
    "ok": true,
    "count": 2
   },
   {
-   "n": "Karthik Narasimhan",
-   "ok": true,
-   "count": 1
-  },
-  {
-   "n": "Lilian Weng",
-   "ok": true,
-   "count": 5
-  },
-  {
-   "n": "Matei Zaharia",
-   "ok": true,
-   "count": 11
-  },
-  {
-   "n": "Boris Cherny",
-   "ok": true,
-   "count": 13
-  },
-  {
-   "n": "Michael Truell",
-   "ok": true,
-   "count": 4
-  },
-  {
-   "n": "Scott Wu",
-   "ok": true,
-   "count": 13
-  },
-  {
-   "n": "Varun Mohan",
-   "ok": false,
-   "count": 0
-  },
-  {
-   "n": "Paul Gauthier",
+   "n": "Cat Wu",
    "ok": true,
    "count": 3
   },
   {
-   "n": "Amjad Masad",
-   "ok": true,
-   "count": 18
-  },
-  {
-   "n": "Guillermo Rauch",
-   "ok": true,
-   "count": 18
-  },
-  {
-   "n": "Isa Fulford",
+   "n": "Aman Sanger",
    "ok": false,
    "count": 0
   },
   {
-   "n": "Justin Spahr-Summers",
-   "ok": false,
-   "count": 0
-  },
-  {
-   "n": "Jerry Liu",
-   "ok": true,
-   "count": 5
-  },
-  {
-   "n": "Chi Wang",
-   "ok": true,
-   "count": 10
-  },
-  {
-   "n": "Yohei Nakajima",
-   "ok": true,
-   "count": 4
-  },
-  {
-   "n": "Simon Willison",
-   "ok": true,
-   "count": 9
-  },
-  {
-   "n": "Tri Dao",
-   "ok": true,
-   "count": 7
-  },
-  {
-   "n": "Woosuk Kwon",
-   "ok": false,
-   "count": 0
-  },
-  {
-   "n": "Georgi Gerganov",
+   "n": "Walden Yan",
    "ok": true,
    "count": 1
   },
   {
-   "n": "Kaiming He 何愷明",
-   "ok": true,
-   "count": 1
-  },
-  {
-   "n": "Ian Goodfellow",
-   "ok": true,
-   "count": 5
-  },
-  {
-   "n": "Sergey Levine",
-   "ok": true,
-   "count": 7
-  },
-  {
-   "n": "Karol Hausman",
+   "n": "Xingyao Wang",
    "ok": false,
    "count": 0
   },
   {
-   "n": "Anima Anandkumar",
+   "n": "Saoud Rizwan",
+   "ok": false,
+   "count": 0
+  },
+  {
+   "n": "Eric Simons",
+   "ok": true,
+   "count": 8
+  },
+  {
+   "n": "Bret Taylor",
+   "ok": true,
+   "count": 8
+  },
+  {
+   "n": "David Soria Parra",
+   "ok": true,
+   "count": 3
+  },
+  {
+   "n": "Harrison Chase",
+   "ok": true,
+   "count": 12
+  },
+  {
+   "n": "João Moura",
+   "ok": true,
+   "count": 6
+  },
+  {
+   "n": "Toran Bruce Richards",
+   "ok": false,
+   "count": 0
+  },
+  {
+   "n": "Thomas Wolf",
+   "ok": true,
+   "count": 15
+  },
+  {
+   "n": "Magnus Müller",
+   "ok": true,
+   "count": 2
+  },
+  {
+   "n": "Ion Stoica",
    "ok": true,
    "count": 9
   },
   {
-   "n": "Pushmeet Kohli",
+   "n": "Joseph E. Gonzalez",
+   "ok": true,
+   "count": 5
+  },
+  {
+   "n": "Fei-Fei Li 李飛飛",
+   "ok": true,
+   "count": 17
+  },
+  {
+   "n": "Jitendra Malik",
+   "ok": true,
+   "count": 2
+  },
+  {
+   "n": "Pieter Abbeel",
+   "ok": true,
+   "count": 2
+  },
+  {
+   "n": "Chelsea Finn",
    "ok": true,
    "count": 4
   },
   {
-   "n": "Been Kim",
+   "n": "Jim Fan 范麟熙",
+   "ok": false,
+   "count": 0
+  },
+  {
+   "n": "John Jumper",
    "ok": true,
    "count": 10
   },
   {
-   "n": "Percy Liang",
+   "n": "Regina Barzilay",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
-   "n": "Timnit Gebru",
+   "n": "Stuart Russell",
    "ok": true,
-   "count": 7
+   "count": 16
   },
   {
-   "n": "Beth Barnes",
-   "ok": true,
-   "count": 2
-  },
-  {
-   "n": "Llion Jones",
+   "n": "Sara Hooker",
    "ok": false,
    "count": 0
   },
   {
-   "n": "秋葉拓哉",
+   "n": "Jan Leike",
    "ok": false,
    "count": 0
   },
   {
-   "n": "Junyang Lin 林俊旸",
-   "ok": false,
-   "count": 0
+   "n": "松尾豊",
+   "ok": true,
+   "count": 3
+  },
+  {
+   "n": "David Ha",
+   "ok": true,
+   "count": 5
+  },
+  {
+   "n": "岡野原大輔",
+   "ok": true,
+   "count": 5
+  },
+  {
+   "n": "Yang Zhilin 楊植麟",
+   "ok": true,
+   "count": 6
   }
  ],
- "generated_at": "2026-12-08T06:24:45Z"
+ "generated_at": "2026-12-09T04:04:12Z"
 }

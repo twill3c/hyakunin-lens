@@ -1405,11 +1405,18 @@
   ],
   "yt": [
    {
-    "d": "2026-12-02",
-    "t": "Microsoft AI CEO Mustafa Suleyman on AI risks, Hackers and Nvidia’s power | The Axios Show",
-    "u": "https://www.youtube.com/watch?v=-IHgoWzVN2U",
+    "d": "2026-12-08",
+    "t": "How AI Hacked the Mind of its Creators with Mustafa Suleyman",
+    "u": "https://www.youtube.com/watch?v=253B4CVtxys",
     "s": "yt",
-    "o": "Axios"
+    "o": "On with Kara Swisher"
+   },
+   {
+    "d": "2026-12-08",
+    "t": "Microsoft AI CEO, Mustafa Suleyman, on Superintelligence Making us Richer",
+    "u": "https://www.youtube.com/watch?v=cLQgneOPsGs",
+    "s": "yt",
+    "o": "Fortune Daily"
    },
    {
     "d": "2026-12-02",
@@ -1417,13 +1424,6 @@
     "u": "https://www.youtube.com/watch?v=M1X-1Pi7t6s",
     "s": "yt",
     "o": "Machine Reverse"
-   },
-   {
-    "d": "2026-11-29",
-    "t": "The Future of Humanity | Yuval Noah Harari & Mustafa Suleyman Podcast Hindi",
-    "u": "https://www.youtube.com/watch?v=Q3AKlj3YJzc",
-    "s": "yt",
-    "o": "BookVaaniWithBhushan"
    }
   ],
   "note": "blogs.microsoft.com の著者ページは直近記事が列挙されず。",
@@ -2433,7 +2433,14 @@
   ],
   "yt": [
    {
-    "d": "2026-12-05",
+    "d": "2026-12-08",
+    "t": "Cerita Egi John yang Kini Banting Stir Dari Aktor ke Driver Taksi Online! - NO SECRET (7/12/26)",
+    "u": "https://www.youtube.com/watch?v=jWLWsLGddyg",
+    "s": "yt",
+    "o": "TRANS TV Official"
+   },
+   {
+    "d": "2026-12-07",
     "t": "HarvestLA 2026 1206 [  Taking Part in God's Economy  ]  John Yang",
     "u": "https://www.youtube.com/watch?v=H4ZcXko55o0",
     "s": "yt",
@@ -2443,13 +2450,6 @@
     "d": "2026-12-03",
     "t": "How Coding Agents Work: SWE-agent & Claude Code | Stanford CS329Z Lecture 15 with John Yang",
     "u": "https://www.youtube.com/watch?v=kx6314HoVPI",
-    "s": "yt",
-    "o": "Stanford Online"
-   },
-   {
-    "d": "2026-11-30",
-    "t": "How SWE-bench Was Built | Stanford CS329Z Guest Lecture with Carlos Jimenez, Alex Wettig & John Yang",
-    "u": "https://www.youtube.com/watch?v=heiGKFgvJvk",
     "s": "yt",
     "o": "Stanford Online"
    }
@@ -5065,6 +5065,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-07",
+    "t": "Teaching Machines to See: Fei-Fei Li, ImageNet and the Deep Learning Revolution, Explained Live",
+    "u": "https://www.youtube.com/watch?v=3QteqqofNHM",
+    "s": "yt",
+    "o": "Back To Code"
+   },
+   {
     "d": "2026-12-01",
     "t": "What Is Spatial Intelligence? Fei-Fei Li on World Models and Robotics",
     "u": "https://www.youtube.com/watch?v=S76poWRwgtE",
@@ -5077,13 +5084,6 @@
     "u": "https://www.youtube.com/watch?v=hORDMRY_bZ0",
     "s": "yt",
     "o": "Welch Labs"
-   },
-   {
-    "d": "2026-11-19",
-    "t": "AMD被做空暴跌！蘇姿丰（Lisa Su）也有中國問題？Hunterbrook報告說了什麼？李飛飛（Fei-Fei Li）是王牌還是變數？#鵬觀天下 11.19.2026",
-    "u": "https://www.youtube.com/watch?v=mU4INzNq12k",
-    "s": "yt",
-    "o": "鵬觀天下 秦鵬"
    }
   ],
   "note": "Substackと X の両方で発信。",
