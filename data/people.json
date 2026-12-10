@@ -351,11 +351,11 @@
     "o": "Linder Road Church of Christ"
    },
    {
-    "d": "2026-11-25",
-    "t": "Kevin Coyne: From a troubled youth to building a global business | Shift Happens with Richard Sutton",
-    "u": "https://www.youtube.com/watch?v=IzKNiCQJEOU",
+    "d": "2026-11-30",
+    "t": "Sunday AM Worship - Richard Sutton - 11/29/2026",
+    "u": "https://www.youtube.com/watch?v=qgwImTc_eNU",
     "s": "yt",
-    "o": "Shift Happens Podcast with Richard Sutton"
+    "o": "Linder Road Church of Christ"
    }
   ],
   "note": "incompleteideas.net に直近24か月の新規記事は確認できず。",
@@ -625,25 +625,25 @@
   ],
   "yt": [
    {
-    "d": "2026-12-03",
-    "t": "Demis Hassabis CAMBRIDGE AI",
-    "u": "https://www.youtube.com/watch?v=B75NqEUjAnA",
+    "d": "2026-12-08",
+    "t": "Demis Hassabis in Conversation with MIT President Sally Kornbluth (December, 2026)",
+    "u": "https://www.youtube.com/watch?v=G7MF3xXwti8",
     "s": "yt",
-    "o": "Jose Mendoza"
+    "o": "McGovern Institute"
    },
    {
     "d": "2026-12-03",
     "t": "Google DeepMind CEO Demis Hassabis: The Full Story (Documentary)",
     "u": "https://www.youtube.com/watch?v=9WddkRWONDA",
     "s": "yt",
-    "o": "AI.Creative.Studios"
+    "o": "Watch The Rundown"
    },
    {
-    "d": "2026-11-30",
-    "t": "The Man Who Knew Too Much: Sebastian Mallaby on Demis Hassabis and His Infinity Machine",
-    "u": "https://www.youtube.com/watch?v=B14CQ7J-XVQ",
+    "d": "2026-12-03",
+    "t": "Demis Hassabis CAMBRIDGE AI",
+    "u": "https://www.youtube.com/watch?v=B75NqEUjAnA",
     "s": "yt",
-    "o": "Keen On"
+    "o": "Jose Mendoza"
    }
   ],
   "note": "",
@@ -1186,6 +1186,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-10",
+    "t": "MIRA MURATI: Từ Kiến Trúc Sư ChatGPT Đến Canh Bạc AI 50 Tỷ USD",
+    "u": "https://www.youtube.com/watch?v=Qh6QVq1dvug",
+    "s": "yt",
+    "o": "Ván Cờ Kinh Tế"
+   },
+   {
     "d": "2026-07-29",
     "t": "China Broke the Servers & Mira Murati's First Model",
     "u": "https://www.youtube.com/watch?v=AJPAzc-EVu0",
@@ -1198,13 +1205,6 @@
     "u": "https://www.youtube.com/watch?v=bAoXVyibE6Q",
     "s": "yt",
     "o": "Peter H. Diamandis"
-   },
-   {
-    "d": "2026-07-09",
-    "t": "Mira Murati, the Quiet Superpower in the AI Race",
-    "u": "https://www.youtube.com/watch?v=XgwG_V_b1u0",
-    "s": "yt",
-    "o": "In The Blink of AI"
    }
   ],
   "note": "Thinking Machines Lab公式ブログに本人著者の記事は確認できず。",
@@ -1338,15 +1338,15 @@
    },
    {
     "d": "2026-10-10",
-    "t": "Strengthening the Faith of a Servant | Exodus 4:1-31 | Pastor Mark Chen",
-    "u": "https://www.youtube.com/watch?v=4VPMGBUCSLw",
+    "t": "The Battle Belongs to the Lord | Exodus 5:1-17 | Pastor Mark Chen",
+    "u": "https://www.youtube.com/watch?v=gXi2fPgsGJE",
     "s": "yt",
     "o": "Covenant Grace Church, Penang"
    },
    {
     "d": "2026-10-10",
-    "t": "The Battle Belongs to the Lord | Exodus 5:1-17 | Pastor Mark Chen",
-    "u": "https://www.youtube.com/watch?v=gXi2fPgsGJE",
+    "t": "Strengthening the Faith of a Servant | Exodus 4:1-31 | Pastor Mark Chen",
+    "u": "https://www.youtube.com/watch?v=4VPMGBUCSLw",
     "s": "yt",
     "o": "Covenant Grace Church, Penang"
    }
@@ -2924,6 +2924,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-09",
+    "t": "Head of Claude Code: What happens after coding is solved | Boris Cherny",
+    "u": "https://www.youtube.com/watch?v=5C0mBroiArw",
+    "s": "yt",
+    "o": "When Life Gives You Lemons"
+   },
+   {
     "d": "2026-11-22",
     "t": "Claude Code: 7 Tips From Its Creator (Boris Cherny)",
     "u": "https://www.youtube.com/watch?v=zjIj6XP8RGM",
@@ -2936,13 +2943,6 @@
     "u": "https://www.youtube.com/watch?v=HSqlwWspNdQ",
     "s": "yt",
     "o": "Deep Dharia"
-   },
-   {
-    "d": "2026-10-06",
-    "t": "Boris Cherny on Anthropic & Claude Code | Computer History Museum",
-    "u": "https://www.youtube.com/watch?v=6AemxX9k0eU",
-    "s": "yt",
-    "o": "AgentGlass, Inc."
    }
   ],
   "note": "本人名義のブログ記事は確認できず、X投稿のみ。",
@@ -3602,6 +3602,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-09",
+    "t": "The Battle Between Open Models And Frontier Labs, with Replit’s Amjad Masad | Future Proof",
+    "u": "https://www.youtube.com/watch?v=y2AE_XfmGLk",
+    "s": "yt",
+    "o": "Semafor"
+   },
+   {
     "d": "2026-11-25",
     "t": "Beyond Vibe Coding: 2-Minute Recap + Full Conversation | Amjad Masad",
     "u": "https://www.youtube.com/watch?v=RBjlzTT6O6g",
@@ -3614,13 +3621,6 @@
     "u": "https://www.youtube.com/watch?v=7m1ncnoFre4",
     "s": "yt",
     "o": "Network State Podcast"
-   },
-   {
-    "d": "2026-11-20",
-    "t": "Acquired Live: Amjad Masad (Co-Founder & CEO, Replit) with Ben & David from Acquired",
-    "u": "https://www.youtube.com/watch?v=UmAVl6wW1HY",
-    "s": "yt",
-    "o": "WeAreDevelopers"
    }
   ],
   "note": "個人ブログ最新は2025-10-24。X日付は未確認。",
