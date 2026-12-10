@@ -75,8 +75,8 @@
   "bio": "深層学習の三巨頭の一人で、Mila（モントリオール学習アルゴリズム研究所）を世界最大級のアカデミックAI研究拠点に育てた。近年は研究の軸足を安全性に移し、2025年に非営利のLawZeroを設立して「行動しないAI（Scientist AI）」による監視という独自の路線を提示。国際AI安全報告書の議長として各国政府への影響力も大きい。",
   "own": [
    {
-    "d": "2026-12-08",
-    "t": "Current AI agents have a motive to escape our control. Soon they could have the means.",
+    "d": "2026-12-09",
+    "t": "Current AI agents have a motive to escape our control. Soon they could have the means. Part 2",
     "u": "https://yoshuabengio.org/en",
     "s": "blog"
    },
@@ -4034,20 +4034,20 @@
   "own": [
    {
     "d": "2026-12-09",
+    "t": "Build persistent agents with LangSmith Managed Agents",
+    "u": "https://www.langchain.com/blog/langsmith-managed-agents",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-09",
     "t": "The Citizen Evaluator: the missing half of the Citizen Developer",
     "u": "https://www.langchain.com/blog/citizen-evaluator-developer",
     "s": "blog"
    },
    {
-    "d": "2026-12-08",
+    "d": "2026-12-09",
     "t": "Building Persistent Agents",
     "u": "https://www.langchain.com/blog/building-persistent-agents",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-08",
-    "t": "Toward goal-oriented agent improvement with LangSmith Engine",
-    "u": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
     "s": "blog"
    }
   ],
@@ -4533,20 +4533,20 @@
   "own": [
    {
     "d": "2026-12-09",
-    "t": "datasette 1.0a48",
-    "u": "https://simonwillison.net/2026/Dec/9/datasette/",
+    "t": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+    "u": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
     "s": "blog"
    },
    {
     "d": "2026-12-09",
-    "t": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
-    "u": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+    "t": "datasette-llama-server-mac 1.1.1a0",
+    "u": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
     "s": "blog"
    },
    {
-    "d": "2026-12-08",
-    "t": "The Datasette JSON API (Datasette Advent Day 8)",
-    "u": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+    "d": "2026-12-09",
+    "t": "datasette-llama-server 0.1a0",
+    "u": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
     "s": "blog"
    }
   ],
@@ -5767,21 +5767,21 @@
   "bio": "Google DeepMindの科学部門を統括し、AlphaFold、AlphaTensor、GNoME、AlphaEvolveなど「AIで科学を解く」プロジェクト群を横断的に率いる。研究成果を実際の産業・数学教育へ橋渡しする役割も担っている。",
   "own": [
    {
-    "d": "2026-12-08",
-    "t": "Bringing Nano Banana 3 to Google Flow",
-    "u": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
+    "d": "2026-12-09",
+    "t": "Partnering with scientists and clinicians to advance cancer research",
+    "u": "https://blog.google/innovation-and-ai/technology/health/ai-cancer-research-partnerships/",
     "s": "blog"
    },
    {
-    "d": "2026-12-08",
-    "t": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-    "u": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "d": "2026-12-09",
+    "t": "We’re co-designing an AI research assistant for policymakers.",
+    "u": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
     "s": "blog"
    },
    {
-    "d": "2026-12-08",
-    "t": "Create comics with Gemini Notebook.",
-    "u": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
+    "d": "2026-12-09",
+    "t": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
+    "u": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/",
     "s": "blog"
    }
   ],
