@@ -981,6 +981,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-10",
+    "t": "Frontier AI: Navigating the Next Challenge | Jared Kaplan (Anthropic) at ETH Zurich",
+    "u": "https://www.youtube.com/watch?v=s0Pu4pS1v-I",
+    "s": "yt",
+    "o": "ETH Zürich"
+   },
+   {
     "d": "2026-12-04",
     "t": "Measuring model capabilities for pacing the frontier - By Jared Kaplan",
     "u": "https://www.youtube.com/watch?v=MC4j-0iIiXQ",
@@ -993,13 +1000,6 @@
     "u": "https://www.youtube.com/watch?v=ybbWnD0QhHY",
     "s": "yt",
     "o": "Care Shift with Vik"
-   },
-   {
-    "d": "2026-09-29",
-    "t": "Jared Kaplan Anthropic Hubspot 2023 keynote",
-    "u": "https://www.youtube.com/watch?v=Vp6ocPlYsKY",
-    "s": "yt",
-    "o": "CONTEXT🎸🤖JAMMING"
    }
   ],
   "note": "検索でヒットするのは第三者の引用・インタビューのみ。本人発信として確認できるものが0件。",
@@ -1118,6 +1118,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-07",
+    "t": "Hij begon het AI-tijdperk en zoekt nu hoe hij mensen ertegen BESCHERMT | Ilya Sutskever",
+    "u": "https://www.youtube.com/watch?v=IXvWqyPudwg",
+    "s": "yt",
+    "o": "De Grens van Kennis"
+   },
+   {
     "d": "2026-11-27",
     "t": "The Bet on Scale: Everything Ilya Sutskever Built, Explained Live (AlexNet, Seq2seq, GPT)",
     "u": "https://www.youtube.com/watch?v=hDMQJfjdRqQ",
@@ -1130,13 +1137,6 @@
     "u": "https://www.youtube.com/watch?v=gPL7H6O1P_0",
     "s": "yt",
     "o": "Víctor Dinamita"
-   },
-   {
-    "d": "2026-10-23",
-    "t": "Ilya Sutskever：ChatGPT创造者讲透AI理解世界的惊人真相",
-    "u": "https://www.youtube.com/watch?v=68g5XHsqlak",
-    "s": "yt",
-    "o": "Joy AI"
    }
   ],
   "note": "SSI公式サイトに本人名義の新規ブログ記事は確認できず。",
@@ -1405,6 +1405,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-09",
+    "t": "Mustafa Suleyman: Yapay Zekâ Kontrolden Çıkarsa? | Türkçe Dublaj",
+    "u": "https://www.youtube.com/watch?v=QamPFxDtXbE",
+    "s": "yt",
+    "o": "Loselips"
+   },
+   {
     "d": "2026-12-08",
     "t": "How AI Hacked the Mind of its Creators with Mustafa Suleyman",
     "u": "https://www.youtube.com/watch?v=253B4CVtxys",
@@ -1417,13 +1424,6 @@
     "u": "https://www.youtube.com/watch?v=cLQgneOPsGs",
     "s": "yt",
     "o": "Fortune Daily"
-   },
-   {
-    "d": "2026-12-02",
-    "t": "Mustafa Suleyman of Microsoft Warns We Are Crossing a THRESHOLD",
-    "u": "https://www.youtube.com/watch?v=M1X-1Pi7t6s",
-    "s": "yt",
-    "o": "Machine Reverse"
    }
   ],
   "note": "blogs.microsoft.com の著者ページは直近記事が列挙されず。",
@@ -2447,11 +2447,11 @@
     "o": "efcla"
    },
    {
-    "d": "2026-12-03",
-    "t": "How Coding Agents Work: SWE-agent & Claude Code | Stanford CS329Z Lecture 15 with John Yang",
-    "u": "https://www.youtube.com/watch?v=kx6314HoVPI",
+    "d": "2026-12-06",
+    "t": "16* Merampok Kereta Bersama John yang Cerdas * Masacare of Van der Linde * Red Dead Redemption 2",
+    "u": "https://www.youtube.com/watch?v=gHF5bgQrbhI",
     "s": "yt",
-    "o": "Stanford Online"
+    "o": "Kitab Gaming"
    }
   ],
   "note": "個人サイトのブログ一覧で日付を確認。",
@@ -2556,25 +2556,25 @@
   ],
   "yt": [
    {
+    "d": "2026-12-10",
+    "t": "Instinct’s Noah Shinn on releasing an app and partnering with Google",
+    "u": "https://www.youtube.com/watch?v=MfE0eOAo1CI",
+    "s": "yt",
+    "o": "Sources Podcast"
+   },
+   {
+    "d": "2026-12-10",
+    "t": "Instinct bắt đầu từ tin nhắn — Noah Shinn × David Senra | Thuyết minh Việt",
+    "u": "https://www.youtube.com/watch?v=dX1YtB0tBH8",
+    "s": "yt",
+    "o": "5 Phút Công Nghệ & AI"
+   },
+   {
     "d": "2026-12-02",
     "t": "Building a $10B AI Startup In Less Than A Year | Noah Shinn, Instinct",
     "u": "https://www.youtube.com/watch?v=nhFOmdl9X60",
     "s": "yt",
     "o": "David Senra"
-   },
-   {
-    "d": "2026-10-17",
-    "t": "Instinct創辦人Noah Shinn傳奇之路 #Meta Muse #OpenAI #Instinct #Noah Shinn #估值100亿",
-    "u": "https://www.youtube.com/watch?v=BPNP_4uuihk",
-    "s": "yt",
-    "o": "HUSTLE STORIES 搞錢故事會"
-   },
-   {
-    "d": "2026-09-29",
-    "t": "회사 설립 5개월차, 기업가치 14조원 (Instinct 창업자 Noah Shinn)",
-    "u": "https://www.youtube.com/watch?v=baCAzi2kTXQ",
-    "s": "yt",
-    "o": "파운더스 컨텍스트 | Founders' Context"
    }
   ],
   "note": "個人サイトにブログ一覧はなく、自著リンクはSubstack1件のみ。",
@@ -3821,6 +3821,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-10",
+    "t": "Bret Taylor & Matthieu Caillat at Adopt AI 2026 - From One AI Project to the Whole Journey",
+    "u": "https://www.youtube.com/watch?v=ApJLG0ys3QY",
+    "s": "yt",
+    "o": "Adopt AI - Grand Palais"
+   },
+   {
     "d": "2026-10-25",
     "t": "Build and Scale: Saul Van Beurden and Bret Taylor at CNBC AI Forum",
     "u": "https://www.youtube.com/watch?v=yejeQG2hnA4",
@@ -3833,13 +3840,6 @@
     "u": "https://www.youtube.com/watch?v=YKB69rWPnvM",
     "s": "yt",
     "o": "ICONIQ"
-   },
-   {
-    "d": "2026-09-24",
-    "t": "OpenAI Chair Bret Taylor: Superintelligence Is Coming",
-    "u": "https://www.youtube.com/watch?v=Idb6s66kK_c",
-    "s": "yt",
-    "o": "McKinsey & Company"
    }
   ],
   "note": "Sierra公式の本人名義記事は確認できず。日付はいずれも未確認。",
@@ -4226,6 +4226,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-10",
+    "t": "224-O fim das religiões - palestrante João Moura",
+    "u": "https://www.youtube.com/watch?v=wzS3nFT4zeo",
+    "s": "yt",
+    "o": "IEBAP Amor e Paz"
+   },
+   {
     "d": "2026-12-03",
     "t": "223-O mundo acordou - palestrante João Moura",
     "u": "https://www.youtube.com/watch?v=4GwZWq5TKGE",
@@ -4238,13 +4245,6 @@
     "u": "https://www.youtube.com/watch?v=T64bttljQy8",
     "s": "yt",
     "o": "IEBAP Amor e Paz"
-   },
-   {
-    "d": "2026-11-13",
-    "t": "Ação de Vendas Matice João Moura | 12/11/2026",
-    "u": "https://www.youtube.com/watch?v=yNhcoYO9YaI",
-    "s": "yt",
-    "o": "Canal do Boi - Oficial "
    }
   ],
   "note": "本人名義のブログ記事は確認できず。",
@@ -5866,6 +5866,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-07",
+    "t": "KDD 2026 - KDD 2026 - Keynote Speaker: Regina Barzilay",
+    "u": "https://www.youtube.com/watch?v=SYyO-nZtn3A",
+    "s": "yt",
+    "o": "Association for Computing Machinery (ACM)"
+   },
+   {
     "d": "2026-10-29",
     "t": "Regina Barzilay: Turning Breast Cancer Into a Mission for AI in Medicine | 100 Women in AI",
     "u": "https://www.youtube.com/watch?v=fFti16y1-Dc",
@@ -5878,13 +5885,6 @@
     "u": "https://www.youtube.com/watch?v=h3LrEqWPsew",
     "s": "yt",
     "o": "Zenvora Productions"
-   },
-   {
-    "d": "2026-07-09",
-    "t": "Regina Barzilay | Can ML methods design drugs?",
-    "u": "https://www.youtube.com/watch?v=mIA4yknV1d8",
-    "s": "yt",
-    "o": "Harvard CMSA"
    }
   ],
   "note": "本人サイトのNewsは第三者報道のみ。本人執筆記事・SNS投稿は確認できず0件。",
@@ -5963,6 +5963,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-09",
+    "t": "The Man Who Wrote the AI Textbook Says the Labs Are Terrified | Interview with Stuart Russell",
+    "u": "https://www.youtube.com/watch?v=Ml923aDSTBU",
+    "s": "yt",
+    "o": "Novara Media"
+   },
+   {
     "d": "2026-12-01",
     "t": "Stuart Russell: Why We Can't Control Superintelligent AI - Chris Williamson",
     "u": "https://www.youtube.com/watch?v=k_5nYe7V5aM",
@@ -5975,13 +5982,6 @@
     "u": "https://www.youtube.com/watch?v=XNd5xDVYLCQ",
     "s": "yt",
     "o": "NDTV"
-   },
-   {
-    "d": "2026-11-23",
-    "t": "Stuart Russell On Opportunities & Dangers Of AI, Road To AGI, Cyber & Bioweapon Threats | HTLS 2026",
-    "u": "https://www.youtube.com/watch?v=DYxfUkG44MI",
-    "s": "yt",
-    "o": "Hindustan Times"
    }
   ],
   "note": "個人サイトは講演動画中心で最新は2023年。CHAIのニュース欄にも本人著者記事なし。X の同名アカウントは別人。0件。",
@@ -6654,6 +6654,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-10",
+    "t": "AIにまかせたら、私に何が残る？｜『ヒトとAI』図解・完全要約（岡野原大輔）",
+    "u": "https://www.youtube.com/watch?v=rElwIfNPPhI",
+    "s": "yt",
+    "o": "本魂 (ほんだま)"
+   },
+   {
     "d": "2026-10-11",
     "t": "#8・AIに計算を任せた後、FP&Aは何を担うのか：岡野原大輔『ヒトとAI』",
     "u": "https://www.youtube.com/watch?v=PE5uEYgdpF8",
@@ -6666,13 +6673,6 @@
     "u": "https://www.youtube.com/watch?v=hzcXU7IlIaQ",
     "s": "yt",
     "o": "ポッドキャスト　げらやく"
-   },
-   {
-    "d": "2026-09-08",
-    "t": "【Claude・Kimi・GPTは“社外秘”の最強AIが作る】「ループが回り始めた」Preferred Networks社長・岡野原大輔／国産AI「Noetra」に社員派遣の理由【1on1 Tech】",
-    "u": "https://www.youtube.com/watch?v=j6hdakNkiXk",
-    "s": "yt",
-    "o": "TBS CROSS DIG with Bloomberg"
    }
   ],
   "note": "PFN公式の本人名義連載「岡野原大輔のランチタイムトーク」。日本語で最も安定して発信している一人。",
