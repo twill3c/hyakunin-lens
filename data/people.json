@@ -4033,21 +4033,21 @@
   "bio": "LangChainを作り、LLMアプリ開発の裾野を一気に広げた。抽象化への批判も受けてきたが、LangGraphでの再設計や評価基盤LangSmithで応え続けている。エージェント構築の勘所を言語化する発信量は業界随一。",
   "own": [
    {
+    "d": "2026-12-12",
+    "t": "December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases",
+    "u": "https://www.langchain.com/blog/december-2026-langchain-newsletter",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-12",
+    "t": "November 2026 LangChain Newsletter: Our $300M Series C and what's next for agents",
+    "u": "https://www.langchain.com/blog/november-2026-langchain-newsletter",
+    "s": "blog"
+   },
+   {
     "d": "2026-12-09",
     "t": "Build persistent agents with LangSmith Managed Agents",
     "u": "https://www.langchain.com/blog/langsmith-managed-agents",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-09",
-    "t": "The Citizen Evaluator: the missing half of the Citizen Developer",
-    "u": "https://www.langchain.com/blog/citizen-evaluator-developer",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-09",
-    "t": "Building Persistent Agents",
-    "u": "https://www.langchain.com/blog/building-persistent-agents",
     "s": "blog"
    }
   ],
@@ -4533,20 +4533,20 @@
   "own": [
    {
     "d": "2026-12-11",
-    "t": "Unpatched critical vulnerabilities in orjson",
-    "u": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+    "t": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+    "u": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
     "s": "blog"
    },
    {
-    "d": "2026-12-10",
-    "t": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
-    "u": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+    "d": "2026-12-11",
+    "t": "GPT-6.3 Astra",
+    "u": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
     "s": "blog"
    },
    {
-    "d": "2026-12-10",
-    "t": "sqlite-utils 4.3",
-    "u": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+    "d": "2026-12-11",
+    "t": "datasette-graphql 3.2a0",
+    "u": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
     "s": "blog"
    }
   ],
@@ -5767,21 +5767,21 @@
   "bio": "Google DeepMindの科学部門を統括し、AlphaFold、AlphaTensor、GNoME、AlphaEvolveなど「AIで科学を解く」プロジェクト群を横断的に率いる。研究成果を実際の産業・数学教育へ橋渡しする役割も担っている。",
   "own": [
    {
+    "d": "2026-12-11",
+    "t": "10 years of showing our work in health and AI",
+    "u": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-11",
+    "t": "Dispatch, REPLACED, OKU, and more indie games launch on Googlebooks and more devices.",
+    "u": "https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games/",
+    "s": "blog"
+   },
+   {
     "d": "2026-12-10",
     "t": "Fitbit Air adds 12 new workouts, swim heart rate tracking, and more",
     "u": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-december-updates/",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-10",
-    "t": "Get more done in Chrome with 3 updates to skills",
-    "u": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-10",
-    "t": "Accurate, robust transcription for real-world audio",
-    "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
     "s": "blog"
    }
   ],
