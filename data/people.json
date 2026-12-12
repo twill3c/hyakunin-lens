@@ -625,25 +625,25 @@
   ],
   "yt": [
    {
+    "d": "2026-12-10",
+    "t": "Why Demis Hassabis Left Google DeepMind | Sebastian Mallaby",
+    "u": "https://www.youtube.com/watch?v=-mfB-VV5t8Q",
+    "s": "yt",
+    "o": "MTS "
+   },
+   {
+    "d": "2026-12-10",
+    "t": "Demis Hassabis: Google Invented 90% of Today's AI. OpenAI Scaled It.",
+    "u": "https://www.youtube.com/watch?v=U6PNWT8GHhM",
+    "s": "yt",
+    "o": "DigitalFoundry"
+   },
+   {
     "d": "2026-12-08",
     "t": "Demis Hassabis in Conversation with MIT President Sally Kornbluth (December, 2026)",
     "u": "https://www.youtube.com/watch?v=G7MF3xXwti8",
     "s": "yt",
     "o": "McGovern Institute"
-   },
-   {
-    "d": "2026-12-03",
-    "t": "Google DeepMind CEO Demis Hassabis: The Full Story (Documentary)",
-    "u": "https://www.youtube.com/watch?v=9WddkRWONDA",
-    "s": "yt",
-    "o": "Watch The Rundown"
-   },
-   {
-    "d": "2026-12-03",
-    "t": "Demis Hassabis CAMBRIDGE AI",
-    "u": "https://www.youtube.com/watch?v=B75NqEUjAnA",
-    "s": "yt",
-    "o": "Jose Mendoza"
    }
   ],
   "note": "",
@@ -925,25 +925,25 @@
   ],
   "yt": [
    {
+    "d": "2026-12-11",
+    "t": "Dario Amodei named TIME's Person of the Year",
+    "u": "https://www.youtube.com/watch?v=OLoBIaOemFI",
+    "s": "yt",
+    "o": "Morning Brew Daily"
+   },
+   {
+    "d": "2026-12-10",
+    "t": "Dario Amodei Is TIME’s 2026 Person of the Year",
+    "u": "https://www.youtube.com/watch?v=owfR2IAV-dk",
+    "s": "yt",
+    "o": "TIME"
+   },
+   {
     "d": "2026-11-28",
     "t": "Anthropic CEO: \"You Have NO Idea What They're Building\" - Dario Amodei",
     "u": "https://www.youtube.com/watch?v=kvA9AzJZKPw",
     "s": "yt",
     "o": "Beyond AI"
-   },
-   {
-    "d": "2026-11-25",
-    "t": "Dario Amodei Said \"We Will Not Bend.\" Then He Sold $280 Million at $83",
-    "u": "https://www.youtube.com/watch?v=qw7ClBg2BX8",
-    "s": "yt",
-    "o": "The Room of Founders"
-   },
-   {
-    "d": "2026-11-23",
-    "t": "Sam Altman, Dario Amodei & Yoshua Bengio Warn UN Security Council of Catastrophic AI Risks",
-    "u": "https://www.youtube.com/watch?v=5R7FTecLbo0",
-    "s": "yt",
-    "o": "ET Now World"
    }
   ],
   "note": "エッセイの日付はページ上で月単位表記。",
@@ -1338,15 +1338,15 @@
    },
    {
     "d": "2026-10-10",
-    "t": "The Battle Belongs to the Lord | Exodus 5:1-17 | Pastor Mark Chen",
-    "u": "https://www.youtube.com/watch?v=gXi2fPgsGJE",
+    "t": "Strengthening the Faith of a Servant | Exodus 4:1-31 | Pastor Mark Chen",
+    "u": "https://www.youtube.com/watch?v=4VPMGBUCSLw",
     "s": "yt",
     "o": "Covenant Grace Church, Penang"
    },
    {
     "d": "2026-10-10",
-    "t": "Strengthening the Faith of a Servant | Exodus 4:1-31 | Pastor Mark Chen",
-    "u": "https://www.youtube.com/watch?v=4VPMGBUCSLw",
+    "t": "The Battle Belongs to the Lord | Exodus 5:1-17 | Pastor Mark Chen",
+    "u": "https://www.youtube.com/watch?v=gXi2fPgsGJE",
     "s": "yt",
     "o": "Covenant Grace Church, Penang"
    }
@@ -1734,18 +1734,18 @@
     "o": "DigitalFoundry"
    },
    {
+    "d": "2026-12-04",
+    "t": "Andrej Karpathy: You Can Outsource Thinking, Not Understanding",
+    "u": "https://www.youtube.com/watch?v=4odWgEAr0L0",
+    "s": "yt",
+    "o": "DigitalFoundry"
+   },
+   {
     "d": "2026-11-28",
     "t": "Andrej Karpathy, co founder of OpenAI   2026 11 27",
     "u": "https://www.youtube.com/watch?v=gnK9HfNpVSM",
     "s": "yt",
     "o": "TheUfamax"
-   },
-   {
-    "d": "2026-11-21",
-    "t": "Learn How to use AI from OpenAI co-founder Andrej Karpathy",
-    "u": "https://www.youtube.com/watch?v=dxaMsucZSL8",
-    "s": "yt",
-    "o": "X路边社"
    }
   ],
   "note": "bearblogは403のため2つの独立アグリゲータで相互確認。",
@@ -2624,6 +2624,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-12",
+    "t": "翁荔 SGLang 峰会重磅对谈：递归自我改进被过度炒作，为什么 AI 会写代码却还提不出好问题？Lilian Weng Recursive Self Improvement AI Research",
+    "u": "https://www.youtube.com/watch?v=vERj3YC-1Rg",
+    "s": "yt",
+    "o": "10baggers"
+   },
+   {
     "d": "2026-12-02",
     "t": "Lilian Weng on Recursive Self-Improvement & the Future of AI Research | SGLang Summit 2026",
     "u": "https://www.youtube.com/watch?v=un-SX0Egcb8",
@@ -2636,13 +2643,6 @@
     "u": "https://www.youtube.com/watch?v=S8VsASdPQL4",
     "s": "yt",
     "o": "NeoTridhi"
-   },
-   {
-    "d": "2026-09-12",
-    "t": "前 OpenAI / 頂尖學者 Lilian Weng 最新研究：AI 自我進化的最後一塊拼圖",
-    "u": "https://www.youtube.com/watch?v=q0Yllj6d8gw",
-    "s": "yt",
-    "o": "NickBrainEvo"
    }
   ],
   "note": "Lil'Log を直接確認。エージェント設計の解説として最も参照される連載。",
@@ -3217,6 +3217,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-12",
+    "t": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
+    "u": "https://www.youtube.com/watch?v=K-7ml6dpVJo",
+    "s": "yt",
+    "o": "No Priors: AI, Machine Learning, Tech, & Startups"
+   },
+   {
     "d": "2026-12-07",
     "t": "從數學天才到780億美元AI公司創辦人：Scott Wu揭示AI產業殘酷的生存法則！未來不是歸零就是萬億？",
     "u": "https://www.youtube.com/watch?v=fnyi6bXTZTQ",
@@ -3229,13 +3236,6 @@
     "u": "https://www.youtube.com/watch?v=y-Z2YeXnMWw",
     "s": "yt",
     "o": "David Senra"
-   },
-   {
-    "d": "2026-11-21",
-    "t": "Scott Wu: Inside Devin, the AI Software Engineer | TomorrowX Summit",
-    "u": "https://www.youtube.com/watch?v=_VKPpXgi-k0",
-    "s": "yt",
-    "o": "iConnections"
    }
   ],
   "note": "ブログはbylineと日付を確認。",
