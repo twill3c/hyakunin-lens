@@ -4034,6 +4034,12 @@
   "own": [
    {
     "d": "2026-12-12",
+    "t": "What It Actually Takes to Build on the Second Frontier of Intelligence",
+    "u": "https://www.langchain.com/blog/second-frontier-of-intelligence",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-12",
     "t": "December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases",
     "u": "https://www.langchain.com/blog/december-2026-langchain-newsletter",
     "s": "blog"
@@ -4042,12 +4048,6 @@
     "d": "2026-12-12",
     "t": "November 2026 LangChain Newsletter: Our $300M Series C and what's next for agents",
     "u": "https://www.langchain.com/blog/november-2026-langchain-newsletter",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-09",
-    "t": "Build persistent agents with LangSmith Managed Agents",
-    "u": "https://www.langchain.com/blog/langsmith-managed-agents",
     "s": "blog"
    }
   ],
@@ -4532,21 +4532,21 @@
   "bio": "Djangoの共同作者で、現在はLLMを実際に使い倒した記録を毎日のように書き続けている。プロンプトインジェクションの危険性を早くから警告し、エージェントのセキュリティ議論を実務レベルに引き下げた。実装者にとって最も参照される一次情報源の一つ。",
   "own": [
    {
+    "d": "2026-12-12",
+    "t": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+    "u": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-12",
+    "t": "datasette-auth-atproto 0.1",
+    "u": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+    "s": "blog"
+   },
+   {
     "d": "2026-12-11",
     "t": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
     "u": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-11",
-    "t": "GPT-6.3 Astra",
-    "u": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-11",
-    "t": "datasette-graphql 3.2a0",
-    "u": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
     "s": "blog"
    }
   ],
@@ -5768,6 +5768,12 @@
   "own": [
    {
     "d": "2026-12-11",
+    "t": "14 of the top Nano Banana trends of 2026",
+    "u": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-11",
     "t": "10 years of showing our work in health and AI",
     "u": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/",
     "s": "blog"
@@ -5776,12 +5782,6 @@
     "d": "2026-12-11",
     "t": "Dispatch, REPLACED, OKU, and more indie games launch on Googlebooks and more devices.",
     "u": "https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games/",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-10",
-    "t": "Fitbit Air adds 12 new workouts, swim heart rate tracking, and more",
-    "u": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-december-updates/",
     "s": "blog"
    }
   ],
