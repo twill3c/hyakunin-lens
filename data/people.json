@@ -557,18 +557,18 @@
     "o": "Stanford Online"
    },
    {
+    "d": "2026-11-27",
+    "t": "Stop Using AI Wrong: Andrew Ng’s Full Course for Everyday People",
+    "u": "https://www.youtube.com/watch?v=J4IbYidLxbA",
+    "s": "yt",
+    "o": "Ai Course Library"
+   },
+   {
     "d": "2026-11-12",
     "t": "Live from NODES 2026 - Fireside Chat with Andrew Ng and Emil Eifrém",
     "u": "https://www.youtube.com/watch?v=Q9SFGkVO8mo",
     "s": "yt",
     "o": "Neo4j"
-   },
-   {
-    "d": "2026-11-05",
-    "t": "教了 800 萬人 AI 的 Andrew Ng，對「用 AI 學習」說了一句重話：作業分數更高，長期卻更糟｜真實訪談精選、單字解釋、雙語字幕",
-    "u": "https://www.youtube.com/watch?v=NYGHGDSzWek",
-    "s": "yt",
-    "o": "一句英文 One Sentence English"
    }
   ],
   "note": "The Batch の本人執筆レターを一覧ページで確認。最も発信頻度が高い一人。",
@@ -981,6 +981,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-11",
+    "t": "Anthropic 联合创始人Jared Kaplan ETH Zurich 万言演讲：AI 科研已提速 2 倍，但人类根本还没准备好！",
+    "u": "https://www.youtube.com/watch?v=DZgvgp5qpqU",
+    "s": "yt",
+    "o": "10baggers"
+   },
+   {
     "d": "2026-12-10",
     "t": "Frontier AI: Navigating the Next Challenge | Jared Kaplan (Anthropic) at ETH Zurich",
     "u": "https://www.youtube.com/watch?v=s0Pu4pS1v-I",
@@ -993,13 +1000,6 @@
     "u": "https://www.youtube.com/watch?v=MC4j-0iIiXQ",
     "s": "yt",
     "o": "AskwhoCasts AI"
-   },
-   {
-    "d": "2026-11-11",
-    "t": "Why Medical Malpractice Is the Best Boring Industry to Disrupt | Jared Kaplan, CEO of Indigo",
-    "u": "https://www.youtube.com/watch?v=ybbWnD0QhHY",
-    "s": "yt",
-    "o": "Care Shift with Vik"
    }
   ],
   "note": "検索でヒットするのは第三者の引用・インタビューのみ。本人発信として確認できるものが0件。",
@@ -1119,24 +1119,24 @@
   "yt": [
    {
     "d": "2026-12-07",
+    "t": "Ha avviato l'era dell'IA e ora cerca come PROTEGGERE le persone da essa | Ilya Sutskever",
+    "u": "https://www.youtube.com/watch?v=o7jP7B9d1a8",
+    "s": "yt",
+    "o": "Il Confine della Conoscenza"
+   },
+   {
+    "d": "2026-12-07",
+    "t": "Er begann das KI-Zeitalter und sucht nun, wie er die Menschen davor SCHÜTZT | Ilya Sutskever",
+    "u": "https://www.youtube.com/watch?v=yfhM8VWwxmU",
+    "s": "yt",
+    "o": "GrenzeDesWissens"
+   },
+   {
+    "d": "2026-12-07",
     "t": "Hij begon het AI-tijdperk en zoekt nu hoe hij mensen ertegen BESCHERMT | Ilya Sutskever",
     "u": "https://www.youtube.com/watch?v=IXvWqyPudwg",
     "s": "yt",
     "o": "De Grens van Kennis"
-   },
-   {
-    "d": "2026-11-27",
-    "t": "The Bet on Scale: Everything Ilya Sutskever Built, Explained Live (AlexNet, Seq2seq, GPT)",
-    "u": "https://www.youtube.com/watch?v=hDMQJfjdRqQ",
-    "s": "yt",
-    "o": "Back To Code"
-   },
-   {
-    "d": "2026-11-10",
-    "t": "Google Chronicles: Ilya Sutskever El Místico de Silicon Valley #gemini #googleai #google",
-    "u": "https://www.youtube.com/watch?v=gPL7H6O1P_0",
-    "s": "yt",
-    "o": "Víctor Dinamita"
    }
   ],
   "note": "SSI公式サイトに本人名義の新規ブログ記事は確認できず。",
@@ -1405,6 +1405,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-11",
+    "t": "Microsoft AI CEO Mustafa Suleyman Talks Limits on AI Development | Bloomberg Talks",
+    "u": "https://www.youtube.com/watch?v=kT0DvRoL9cY",
+    "s": "yt",
+    "o": "Bloomberg Podcasts"
+   },
+   {
     "d": "2026-12-09",
     "t": "Mustafa Suleyman: Yapay Zekâ Kontrolden Çıkarsa? | Türkçe Dublaj",
     "u": "https://www.youtube.com/watch?v=QamPFxDtXbE",
@@ -1417,13 +1424,6 @@
     "u": "https://www.youtube.com/watch?v=253B4CVtxys",
     "s": "yt",
     "o": "On with Kara Swisher"
-   },
-   {
-    "d": "2026-12-08",
-    "t": "Microsoft AI CEO, Mustafa Suleyman, on Superintelligence Making us Richer",
-    "u": "https://www.youtube.com/watch?v=cLQgneOPsGs",
-    "s": "yt",
-    "o": "Fortune Daily"
    }
   ],
   "note": "blogs.microsoft.com の著者ページは直近記事が列挙されず。",
@@ -5736,17 +5736,17 @@
   "yt": [
    {
     "d": "2026-11-22",
-    "t": "Highly accurate protein structure prediction with AlphaFold — John Jumper et al.",
-    "u": "https://www.youtube.com/watch?v=sEwM7La7IQI",
-    "s": "yt",
-    "o": "Neural Casts"
-   },
-   {
-    "d": "2026-11-22",
     "t": "Building chemical and biological intuition into protein structure prediction (John Jumper)",
     "u": "https://www.youtube.com/watch?v=B6unIKx41Sc",
     "s": "yt",
     "o": "Thien Nguyen"
+   },
+   {
+    "d": "2026-11-22",
+    "t": "Highly accurate protein structure prediction with AlphaFold — John Jumper et al.",
+    "u": "https://www.youtube.com/watch?v=sEwM7La7IQI",
+    "s": "yt",
+    "o": "Neural Casts"
    },
    {
     "d": "2026-11-17",
@@ -5963,6 +5963,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-11",
+    "t": "Inside CVC | Stuart Russell on Why Europe Lost the AI Race and the Poisonous Logic of \"But China\"",
+    "u": "https://www.youtube.com/watch?v=KN4YoFpdKMY",
+    "s": "yt",
+    "o": "Inside CVC by u-path"
+   },
+   {
     "d": "2026-12-09",
     "t": "The Man Who Wrote the AI Textbook Says the Labs Are Terrified | Interview with Stuart Russell",
     "u": "https://www.youtube.com/watch?v=Ml923aDSTBU",
@@ -5975,13 +5982,6 @@
     "u": "https://www.youtube.com/watch?v=k_5nYe7V5aM",
     "s": "yt",
     "o": "Modern Wisdom Essentials"
-   },
-   {
-    "d": "2026-11-24",
-    "t": "Superintelligent AI: Why Stuart Russell Wants Urgent Government Action",
-    "u": "https://www.youtube.com/watch?v=XNd5xDVYLCQ",
-    "s": "yt",
-    "o": "NDTV"
    }
   ],
   "note": "個人サイトは講演動画中心で最新は2023年。CHAIのニュース欄にも本人著者記事なし。X の同名アカウントは別人。0件。",
