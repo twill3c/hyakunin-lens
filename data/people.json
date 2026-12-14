@@ -193,6 +193,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-13",
+    "t": "48 Hours in New York: A Keynote, a Podcast and Yann LeCun",
+    "u": "https://www.youtube.com/watch?v=HyVHcSsG9C4",
+    "s": "yt",
+    "o": "Richmond Alake"
+   },
+   {
     "d": "2026-11-27",
     "t": "Learning to See: Everything Yann LeCun Built, Explained (Convolutional Nets, LeNet, MNIST, JEPA)",
     "u": "https://www.youtube.com/watch?v=Lp5TNFmPAjw",
@@ -203,13 +210,6 @@
     "d": "2026-11-26",
     "t": "Yann LeCun et Mark Zuckerberg - LE CODE QUE TOUT LE MONDE PEUT LIRE Livre 6 - Partie 01",
     "u": "https://www.youtube.com/watch?v=HsYEBnxYy5Y",
-    "s": "yt",
-    "o": "Ministry of Spark"
-   },
-   {
-    "d": "2026-11-26",
-    "t": "Yann LeCun et Mark Zuckerberg - LE CODE QUE TOUT LE MONDE PEUT LIRE Livre 6 - Partie 02",
-    "u": "https://www.youtube.com/watch?v=C0WZtp6z9dA",
     "s": "yt",
     "o": "Ministry of Spark"
    }
@@ -775,6 +775,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-07",
+    "t": "KDD 2026 - Keynote Speaker: Jeff Dean",
+    "u": "https://www.youtube.com/watch?v=aeCGs83J4HQ",
+    "s": "yt",
+    "o": "Association for Computing Machinery (ACM)"
+   },
+   {
     "d": "2026-11-04",
     "t": "Confronting Our AI Future: Closing Keynote \"Discovery Loop\" with Jeff Dean and Fei-Fei Li",
     "u": "https://www.youtube.com/watch?v=ooGKNwJWdb8",
@@ -787,13 +794,6 @@
     "u": "https://www.youtube.com/watch?v=gTfgbqqL3J0",
     "s": "yt",
     "o": "RahulMCA"
-   },
-   {
-    "d": "2026-09-15",
-    "t": "Fireside Chat with Jeff Dean",
-    "u": "https://www.youtube.com/watch?v=BVQSWeK2Nrw",
-    "s": "yt",
-    "o": "OpenXLA"
    }
   ],
   "note": "2026-08-05にDiscovery Loop創業を発表するスレッド。個人ブログは確認できず。",
@@ -925,25 +925,25 @@
   ],
   "yt": [
    {
+    "d": "2026-12-14",
+    "t": "Extended Interview: Anthropic CEO Dario Amodei",
+    "u": "https://www.youtube.com/watch?v=drOg1MMECHI",
+    "s": "yt",
+    "o": "60 Minutes"
+   },
+   {
+    "d": "2026-12-13",
+    "t": "力壓馬斯克同黃仁勳！收Nvidia百億又促封鎖晶片！《時代》年度人物Dario Amodei專訪拆解【YOLO街】【廣東話/ 粵語配音】",
+    "u": "https://www.youtube.com/watch?v=MCxLLR5yK-A",
+    "s": "yt",
+    "o": "Yolo 街  "
+   },
+   {
     "d": "2026-12-11",
     "t": "Dario Amodei named TIME's Person of the Year",
     "u": "https://www.youtube.com/watch?v=OLoBIaOemFI",
     "s": "yt",
     "o": "Morning Brew Daily"
-   },
-   {
-    "d": "2026-12-10",
-    "t": "Dario Amodei Is TIME’s 2026 Person of the Year",
-    "u": "https://www.youtube.com/watch?v=owfR2IAV-dk",
-    "s": "yt",
-    "o": "TIME"
-   },
-   {
-    "d": "2026-11-28",
-    "t": "Anthropic CEO: \"You Have NO Idea What They're Building\" - Dario Amodei",
-    "u": "https://www.youtube.com/watch?v=kvA9AzJZKPw",
-    "s": "yt",
-    "o": "Beyond AI"
    }
   ],
   "note": "エッセイの日付はページ上で月単位表記。",
@@ -1330,6 +1330,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-13",
+    "t": "The Gracious God Revealed Himself to His People | Exodus 19:1–25; 20:18–26 | Pastor Mark Chen",
+    "u": "https://www.youtube.com/watch?v=Lyyf8Aa808I",
+    "s": "yt",
+    "o": "Covenant Grace Church, Penang"
+   },
+   {
     "d": "2026-11-24",
     "t": "Faith in the Stiller of Waters | Pastor Mark Chen | Exo 13:17–14:31",
     "u": "https://www.youtube.com/watch?v=6rOo7DC4QBU",
@@ -1340,13 +1347,6 @@
     "d": "2026-10-10",
     "t": "Strengthening the Faith of a Servant | Exodus 4:1-31 | Pastor Mark Chen",
     "u": "https://www.youtube.com/watch?v=4VPMGBUCSLw",
-    "s": "yt",
-    "o": "Covenant Grace Church, Penang"
-   },
-   {
-    "d": "2026-10-10",
-    "t": "The Battle Belongs to the Lord | Exodus 5:1-17 | Pastor Mark Chen",
-    "u": "https://www.youtube.com/watch?v=gXi2fPgsGJE",
     "s": "yt",
     "o": "Covenant Grace Church, Penang"
    }
@@ -1727,6 +1727,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-14",
+    "t": "Andrej Karpathy's AI Habits Are INSANE! 🤯",
+    "u": "https://www.youtube.com/watch?v=VtVfp3iYZUs",
+    "s": "yt",
+    "o": "AI News Today | Julian Goldie Podcast"
+   },
+   {
     "d": "2026-12-05",
     "t": "Andrej Karpathy: A 10,000-Line Diff Is Not Useful to Me",
     "u": "https://www.youtube.com/watch?v=ZAaIbDKU5Fk",
@@ -1739,13 +1746,6 @@
     "u": "https://www.youtube.com/watch?v=4odWgEAr0L0",
     "s": "yt",
     "o": "DigitalFoundry"
-   },
-   {
-    "d": "2026-11-28",
-    "t": "Andrej Karpathy, co founder of OpenAI   2026 11 27",
-    "u": "https://www.youtube.com/watch?v=gnK9HfNpVSM",
-    "s": "yt",
-    "o": "TheUfamax"
    }
   ],
   "note": "bearblogは403のため2つの独立アグリゲータで相互確認。",
@@ -5247,21 +5247,21 @@
     "t": "Sách nói Deep Learning – Tập 1/3 | Ian Goodfellow, Yoshua Bengio, Aaron Courville",
     "u": "https://www.youtube.com/watch?v=skzHC-9TdYE",
     "s": "yt",
-    "o": "THƯ VIỆN MỞ"
+    "o": "THƯ VIỆN MỞ – 1500+ Sách Nói"
    },
    {
     "d": "2026-11-29",
     "t": "Sách nói Deep Learning – Tập 2/3 | Ian Goodfellow, Yoshua Bengio, Aaron Courville",
     "u": "https://www.youtube.com/watch?v=2rJevbi4kf0",
     "s": "yt",
-    "o": "THƯ VIỆN MỞ"
+    "o": "THƯ VIỆN MỞ – 1500+ Sách Nói"
    },
    {
     "d": "2026-11-29",
     "t": "Sách nói Deep Learning – Tập 3/3 | Ian Goodfellow, Yoshua Bengio, Aaron Courville",
     "u": "https://www.youtube.com/watch?v=7l4BKDzpRHc",
     "s": "yt",
-    "o": "THƯ VIỆN MỞ"
+    "o": "THƯ VIỆN MỞ – 1500+ Sách Nói"
    }
   ],
   "note": "本人名義のブログ・Substackは確認できず。",
@@ -6170,15 +6170,15 @@
    },
    {
     "d": "2026-12-07",
-    "t": "Big Tech is Lying to You w/ Timnit Gebru (E235)",
-    "u": "https://www.youtube.com/watch?v=Bur6NiejkYY",
+    "t": "Timnit Gebru: Big Tech is Lying to You (E235)",
+    "u": "https://www.youtube.com/watch?v=1KwHop1B6EU",
     "s": "yt",
     "o": "The Fire These Times"
    },
    {
     "d": "2026-12-07",
-    "t": "Timnit Gebru: Big Tech is Lying to You (E235)",
-    "u": "https://www.youtube.com/watch?v=1KwHop1B6EU",
+    "t": "Big Tech is Lying to You w/ Timnit Gebru (E235)",
+    "u": "https://www.youtube.com/watch?v=Bur6NiejkYY",
     "s": "yt",
     "o": "The Fire These Times"
    }
