@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-14T14:53:18Z",
- "ok": 17,
- "fail": 4,
+ "generated_at": "2026-12-15T14:24:48Z",
+ "ok": 18,
+ "fail": 3,
  "sources": [
   {
    "n": "Andrej Karpathy",
@@ -136,9 +136,8 @@
    "n": "Yohei Nakajima",
    "s": "blog",
    "feed": "https://yoheinakajima.com/feed/",
-   "ok": false,
-   "count": 0,
-   "error": "URLError: <urlopen error timed out>"
+   "ok": true,
+   "count": 10
   },
   {
    "n": "Yoshua Bengio",
