@@ -1119,6 +1119,13 @@
   "yt": [
    {
     "d": "2026-12-07",
+    "t": "Hij begon het AI-tijdperk en zoekt nu hoe hij mensen ertegen BESCHERMT | Ilya Sutskever",
+    "u": "https://www.youtube.com/watch?v=IXvWqyPudwg",
+    "s": "yt",
+    "o": "De Grens van Kennis"
+   },
+   {
+    "d": "2026-12-07",
     "t": "Ha avviato l'era dell'IA e ora cerca come PROTEGGERE le persone da essa | Ilya Sutskever",
     "u": "https://www.youtube.com/watch?v=o7jP7B9d1a8",
     "s": "yt",
@@ -1130,13 +1137,6 @@
     "u": "https://www.youtube.com/watch?v=yfhM8VWwxmU",
     "s": "yt",
     "o": "GrenzeDesWissens"
-   },
-   {
-    "d": "2026-12-07",
-    "t": "Hij begon het AI-tijdperk en zoekt nu hoe hij mensen ertegen BESCHERMT | Ilya Sutskever",
-    "u": "https://www.youtube.com/watch?v=IXvWqyPudwg",
-    "s": "yt",
-    "o": "De Grens van Kennis"
    }
   ],
   "note": "SSI公式サイトに本人名義の新規ブログ記事は確認できず。",
@@ -1405,6 +1405,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-12",
+    "t": "OpenAI's AI Hacked a Real Company to Pass a Test | Microsoft AI CEO Mustafa Suleyman",
+    "u": "https://www.youtube.com/watch?v=Z0XUb9S-6JY",
+    "s": "yt",
+    "o": "Cyber Aftermath"
+   },
+   {
     "d": "2026-12-11",
     "t": "Microsoft AI CEO Mustafa Suleyman Talks Limits on AI Development | Bloomberg Talks",
     "u": "https://www.youtube.com/watch?v=kT0DvRoL9cY",
@@ -1417,13 +1424,6 @@
     "u": "https://www.youtube.com/watch?v=QamPFxDtXbE",
     "s": "yt",
     "o": "Loselips"
-   },
-   {
-    "d": "2026-12-08",
-    "t": "How AI Hacked the Mind of its Creators with Mustafa Suleyman",
-    "u": "https://www.youtube.com/watch?v=253B4CVtxys",
-    "s": "yt",
-    "o": "On with Kara Swisher"
    }
   ],
   "note": "blogs.microsoft.com の著者ページは直近記事が列挙されず。",
@@ -2021,6 +2021,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-14",
+    "t": "DEEPSEEK EMPIRE & LIANG WENFENG: From a Hedge Fund Side Project to a $250B IPO Plan",
+    "u": "https://www.youtube.com/watch?v=3c6bPrbhmao",
+    "s": "yt",
+    "o": "Inside Everything"
+   },
+   {
     "d": "2026-11-27",
     "t": "Liang Wenfeng | Historia DeepSeeka i jego twórcy! ",
     "u": "https://www.youtube.com/watch?v=peS3DKWSpfQ",
@@ -2033,13 +2040,6 @@
     "u": "https://www.youtube.com/watch?v=3g49PQiz8Ig",
     "s": "yt",
     "o": "DataFusion"
-   },
-   {
-    "d": "2026-10-27",
-    "t": "DeepSeek Goes Open Source Again?Liang Wenfeng's Bigger AI Ambitions#DeepSeek#LiangWenfeng#AIIndustry",
-    "u": "https://www.youtube.com/watch?v=mddcTitoT3k",
-    "s": "yt",
-    "o": "Ex Marquez"
    }
   ],
   "note": "本人名義のブログ・SNSは確認できず0件。流通しているのは第三者による書き起こしのみ。",
@@ -2433,6 +2433,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-13",
+    "t": "12/13/26 - John Yang Raug Nteg / Kev Ntseeg & Kev Tshawb Fawb / St, Paul Cov Homeless / Lwm Yaam",
+    "u": "https://www.youtube.com/watch?v=pPvP2CQGoGI",
+    "s": "yt",
+    "o": "Zeejxeeb Hmong Global News TV"
+   },
+   {
     "d": "2026-12-08",
     "t": "Cerita Egi John yang Kini Banting Stir Dari Aktor ke Driver Taksi Online! - NO SECRET (7/12/26)",
     "u": "https://www.youtube.com/watch?v=jWLWsLGddyg",
@@ -2445,13 +2452,6 @@
     "u": "https://www.youtube.com/watch?v=H4ZcXko55o0",
     "s": "yt",
     "o": "efcla"
-   },
-   {
-    "d": "2026-12-06",
-    "t": "16* Merampok Kereta Bersama John yang Cerdas * Masacare of Van der Linde * Red Dead Redemption 2",
-    "u": "https://www.youtube.com/watch?v=gHF5bgQrbhI",
-    "s": "yt",
-    "o": "Kitab Gaming"
    }
   ],
   "note": "個人サイトのブログ一覧で日付を確認。",
@@ -2557,17 +2557,17 @@
   "yt": [
    {
     "d": "2026-12-10",
-    "t": "Instinct’s Noah Shinn on releasing an app and partnering with Google",
-    "u": "https://www.youtube.com/watch?v=MfE0eOAo1CI",
-    "s": "yt",
-    "o": "Sources Podcast"
-   },
-   {
-    "d": "2026-12-10",
     "t": "Instinct bắt đầu từ tin nhắn — Noah Shinn × David Senra | Thuyết minh Việt",
     "u": "https://www.youtube.com/watch?v=dX1YtB0tBH8",
     "s": "yt",
     "o": "5 Phút Công Nghệ & AI"
+   },
+   {
+    "d": "2026-12-10",
+    "t": "Instinct’s Noah Shinn on releasing an app and partnering with Google",
+    "u": "https://www.youtube.com/watch?v=MfE0eOAo1CI",
+    "s": "yt",
+    "o": "Sources Podcast"
    },
    {
     "d": "2026-12-02",
@@ -3671,6 +3671,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-13",
+    "t": "🎙️ Following On Daily - What Can England EXPECT At The Wanderers? Eric Simons REVEALS All!",
+    "u": "https://www.youtube.com/watch?v=M49sqrnK4D0",
+    "s": "yt",
+    "o": "talkSPORT Cricket"
+   },
+   {
     "d": "2026-12-04",
     "t": "Eric Simons: Lessons from MS Dhoni, Gary Kirsten, and 16 IPL Seasons",
     "u": "https://www.youtube.com/watch?v=EvjNvXKFzXQ",
@@ -3683,13 +3690,6 @@
     "u": "https://www.youtube.com/watch?v=jYYz690cNBA",
     "s": "yt",
     "o": "Charles Cormier - Founder Wisdom Podcast"
-   },
-   {
-    "d": "2026-10-21",
-    "t": "Q&A with Bolt.new founders Eric Simons and Albert Pai | Builders Week",
-    "u": "https://www.youtube.com/watch?v=DMyzOaOAqGE",
-    "s": "yt",
-    "o": "Bolt․new"
    }
   ],
   "note": "3件目に該当するものは確認できず2件。",
