@@ -4033,21 +4033,21 @@
   "bio": "LangChainを作り、LLMアプリ開発の裾野を一気に広げた。抽象化への批判も受けてきたが、LangGraphでの再設計や評価基盤LangSmithで応え続けている。エージェント構築の勘所を言語化する発信量は業界随一。",
   "own": [
    {
-    "d": "2026-12-14",
-    "t": "Polly is generally available everywhere you work in LangSmith",
-    "u": "https://www.langchain.com/blog/polly-langsmith-ga",
+    "d": "2026-12-15",
+    "t": "Protein binder design with Deep Agents and open-weight models",
+    "u": "https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models",
     "s": "blog"
    },
    {
-    "d": "2026-12-14",
+    "d": "2026-12-15",
+    "t": "Build persistent agents with LangSmith Managed Agents",
+    "u": "https://www.langchain.com/blog/langsmith-managed-agents",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-15",
     "t": "Introducing Polly: Your AI Agent Engineer",
     "u": "https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-14",
-    "t": "November 2026 LangChain Newsletter: Our $300M Series C and what's next for agents",
-    "u": "https://www.langchain.com/blog/november-2026-langchain-newsletter",
     "s": "blog"
    }
   ],
@@ -4532,21 +4532,21 @@
   "bio": "Djangoの共同作者で、現在はLLMを実際に使い倒した記録を毎日のように書き続けている。プロンプトインジェクションの危険性を早くから警告し、エージェントのセキュリティ議論を実務レベルに引き下げた。実装者にとって最も参照される一次情報源の一つ。",
   "own": [
    {
-    "d": "2026-12-14",
-    "t": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
-    "u": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+    "d": "2026-12-16",
+    "t": "datasette 1.0a49",
+    "u": "https://simonwillison.net/2026/Dec/16/datasette/",
     "s": "blog"
    },
    {
-    "d": "2026-12-14",
-    "t": "Quoting Sarah Drasner",
-    "u": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+    "d": "2026-12-15",
+    "t": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+    "u": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
     "s": "blog"
    },
    {
-    "d": "2026-12-14",
-    "t": "sqlite-utils 4.4",
-    "u": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+    "d": "2026-12-15",
+    "t": "datasette-agent-sandbox-sprites 0.1a0",
+    "u": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
     "s": "blog"
    }
   ],
@@ -5022,6 +5022,12 @@
   "bio": "ImageNetを構築して深層学習革命の引き金を引いた。Stanford HAIを共同で率い、AIと人間中心設計・政策をつなぐ活動も続ける。現在はWorld Labsで「空間知能」を掲げ、言語の次に来るものとして3D世界の理解に取り組んでいる。",
   "own": [
    {
+    "d": "2026-12-15",
+    "t": "Could You Patent the Sun? Why AI Must Remain an Open Science, Especially Now",
+    "u": "https://drfeifei.substack.com/p/could-you-patent-the-sun-why-ai-must",
+    "s": "substack"
+   },
+   {
     "d": "2026-09-28",
     "t": "To Seek a Newer World",
     "u": "https://drfeifei.substack.com/p/worldlabs-joining-amd",
@@ -5031,12 +5037,6 @@
     "d": "2026-08-10",
     "t": "「すべての道具は人間のエージェンシーを拡張するためにある。AIも同じだ」",
     "u": "https://x.com/drfeifei/status/2086912906969719062",
-    "s": "x"
-   },
-   {
-    "d": "2026-07-28",
-    "t": "「SceniXがWorld Labsに加わって以来のビジョンの初期成果：ロボットを訓練する世界を作る」",
-    "u": "https://x.com/drfeifei/status/2082137335052075298",
     "s": "x"
    }
   ],
@@ -5767,21 +5767,21 @@
   "bio": "Google DeepMindの科学部門を統括し、AlphaFold、AlphaTensor、GNoME、AlphaEvolveなど「AIで科学を解く」プロジェクト群を横断的に率いる。研究成果を実際の産業・数学教育へ橋渡しする役割も担っている。",
   "own": [
    {
-    "d": "2026-12-14",
-    "t": "Meet the new Gemini agent, built to stay steps ahead",
-    "u": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+    "d": "2026-12-15",
+    "t": "A more helpful creative agent in Google Flow",
+    "u": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
     "s": "blog"
    },
    {
-    "d": "2026-12-14",
-    "t": "The biggest upgrade to Gemini Live yet",
-    "u": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+    "d": "2026-12-15",
+    "t": "Lyria 4: Evolving music generation into co-production",
+    "u": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
     "s": "blog"
    },
    {
-    "d": "2026-12-14",
-    "t": "How the UK searched for love IRL in 2026",
-    "u": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/year-in-search-2026-uk-irl-dating-trends/",
+    "d": "2026-12-15",
+    "t": "Introducing Lyria 4 in Google Flow Music",
+    "u": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
     "s": "blog"
    }
   ],
