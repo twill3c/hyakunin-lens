@@ -4533,20 +4533,20 @@
   "own": [
    {
     "d": "2026-12-16",
-    "t": "datasette 1.0a49",
-    "u": "https://simonwillison.net/2026/Dec/16/datasette/",
+    "t": "Datasette Enrichments (Datasette Advent Day 16)",
+    "u": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
     "s": "blog"
    },
    {
-    "d": "2026-12-15",
-    "t": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-    "u": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+    "d": "2026-12-16",
+    "t": "xkcd 3338: Internet Friends",
+    "u": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
     "s": "blog"
    },
    {
-    "d": "2026-12-15",
-    "t": "datasette-agent-sandbox-sprites 0.1a0",
-    "u": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+    "d": "2026-12-16",
+    "t": "California Brown Pelican",
+    "u": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
     "s": "blog"
    }
   ],
@@ -5768,6 +5768,12 @@
   "own": [
    {
     "d": "2026-12-16",
+    "t": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-16",
     "t": "Balance lead volume and lead quality in your Google Ads campaigns.",
     "u": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
     "s": "blog"
@@ -5776,12 +5782,6 @@
     "d": "2026-12-16",
     "t": "Generate more AI videos in Google Vids through January 31",
     "u": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-16",
-    "t": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
-    "u": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
     "s": "blog"
    }
   ],
