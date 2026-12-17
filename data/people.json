@@ -4532,21 +4532,21 @@
   "bio": "Djangoの共同作者で、現在はLLMを実際に使い倒した記録を毎日のように書き続けている。プロンプトインジェクションの危険性を早くから警告し、エージェントのセキュリティ議論を実務レベルに引き下げた。実装者にとって最も参照される一次情報源の一つ。",
   "own": [
    {
-    "d": "2026-12-16",
-    "t": "Datasette Enrichments (Datasette Advent Day 16)",
-    "u": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+    "d": "2026-12-17",
+    "t": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+    "u": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
     "s": "blog"
    },
    {
-    "d": "2026-12-16",
-    "t": "xkcd 3338: Internet Friends",
-    "u": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+    "d": "2026-12-17",
+    "t": "datasette-enrichments-re2 0.2a0",
+    "u": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
     "s": "blog"
    },
    {
-    "d": "2026-12-16",
-    "t": "California Brown Pelican",
-    "u": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+    "d": "2026-12-17",
+    "t": "re2-pyodide v1.1.20261208",
+    "u": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
     "s": "blog"
    }
   ],
