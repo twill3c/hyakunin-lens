@@ -268,6 +268,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-15",
+    "t": "Curiosity and Boredom in Model-Building Neural Controllers (Jürgen Schmidhuber)",
+    "u": "https://www.youtube.com/watch?v=dKPsTS5oAP0",
+    "s": "yt",
+    "o": "Marginalia"
+   },
+   {
     "d": "2026-12-03",
     "t": "Wer jetzt 1000 Milliarden investiert, verliert 900 – der Erfinder warnt (Jürgen Schmidhuber)",
     "u": "https://www.youtube.com/watch?v=6TNOCDqdvqo",
@@ -280,13 +287,6 @@
     "u": "https://www.youtube.com/watch?v=GmHOzIcCDEI",
     "s": "yt",
     "o": "Fit mit Kopf Charly"
-   },
-   {
-    "d": "2026-11-22",
-    "t": "Jürgen Schmidhuber – Keynote | Sakana AI Symposium 2026",
-    "u": "https://www.youtube.com/watch?v=wgD6EJmRpWg",
-    "s": "yt",
-    "o": "Sakana AI"
    }
   ],
   "note": "本人サイトのAI Blogは2021年以降更新確認できず。",
@@ -400,6 +400,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-16",
+    "t": "Berkeley AI Pioneer Michael Jordan: The Big AI Labs Could Fail",
+    "u": "https://www.youtube.com/watch?v=c9SXKuHFQg4",
+    "s": "yt",
+    "o": "51 Insights"
+   },
+   {
     "d": "2026-11-30",
     "t": "Michael I. Jordan on AI’s Knowledge Problem",
     "u": "https://www.youtube.com/watch?v=yx1aGAUbUew",
@@ -412,13 +419,6 @@
     "u": "https://www.youtube.com/watch?v=UX29l4CFvQU",
     "s": "yt",
     "o": "ICookedUp"
-   },
-   {
-    "d": "2026-11-11",
-    "t": "Latent dirichlet allocation — David M. Blei, Andrew Y. Ng, and Michael I. Jordan",
-    "u": "https://www.youtube.com/watch?v=pJxwbajfgUg",
-    "s": "yt",
-    "o": "Neural Casts"
    }
   ],
   "note": "Mediumは2018年が最新。直近24か月の本人発信は0件（近作はarXiv論文のみで対象外）。",
@@ -550,6 +550,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-16",
+    "t": "Why Andrew Ng Thinks Voice AI Is the Next Big Interface",
+    "u": "https://www.youtube.com/watch?v=GKYRc6yxhsI",
+    "s": "yt",
+    "o": "Vocal Bridge"
+   },
+   {
     "d": "2026-11-27",
     "t": "Andrew Ng on Building AI Agents | Stanford CS329Z Fireside Chat with Andrew Ng & Diyi Yang",
     "u": "https://www.youtube.com/watch?v=aDHf1r6ZZRA",
@@ -562,13 +569,6 @@
     "u": "https://www.youtube.com/watch?v=J4IbYidLxbA",
     "s": "yt",
     "o": "Ai Course Library"
-   },
-   {
-    "d": "2026-11-12",
-    "t": "Live from NODES 2026 - Fireside Chat with Andrew Ng and Emil Eifrém",
-    "u": "https://www.youtube.com/watch?v=Q9SFGkVO8mo",
-    "s": "yt",
-    "o": "Neo4j"
    }
   ],
   "note": "The Batch の本人執筆レターを一覧ページで確認。最も発信頻度が高い一人。",
@@ -1405,6 +1405,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-16",
+    "t": "Managing AI risk for the future of humanity with Mustafa Suleyman | The We Society S12 Ep7",
+    "u": "https://www.youtube.com/watch?v=XRfaTggFkmk",
+    "s": "yt",
+    "o": "Academy of Social Sciences"
+   },
+   {
     "d": "2026-12-12",
     "t": "OpenAI's AI Hacked a Real Company to Pass a Test | Microsoft AI CEO Mustafa Suleyman",
     "u": "https://www.youtube.com/watch?v=Z0XUb9S-6JY",
@@ -1417,13 +1424,6 @@
     "u": "https://www.youtube.com/watch?v=kT0DvRoL9cY",
     "s": "yt",
     "o": "Bloomberg Podcasts"
-   },
-   {
-    "d": "2026-12-09",
-    "t": "Mustafa Suleyman: Yapay Zekâ Kontrolden Çıkarsa? | Türkçe Dublaj",
-    "u": "https://www.youtube.com/watch?v=QamPFxDtXbE",
-    "s": "yt",
-    "o": "Loselips"
    }
   ],
   "note": "blogs.microsoft.com の著者ページは直近記事が列挙されず。",
@@ -2021,6 +2021,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-16",
+    "t": "How Liang Wenfeng Built DeepSeek and Shook Wall Street",
+    "u": "https://www.youtube.com/watch?v=JNpsRXW2PI4",
+    "s": "yt",
+    "o": "The Invisible Price"
+   },
+   {
     "d": "2026-12-14",
     "t": "DEEPSEEK EMPIRE & LIANG WENFENG: From a Hedge Fund Side Project to a $250B IPO Plan",
     "u": "https://www.youtube.com/watch?v=3c6bPrbhmao",
@@ -2033,13 +2040,6 @@
     "u": "https://www.youtube.com/watch?v=peS3DKWSpfQ",
     "s": "yt",
     "o": "Co przyniesie przyszłość?"
-   },
-   {
-    "d": "2026-11-25",
-    "t": "Liang Wenfeng — The Man Behind DeepSeek is a Meme",
-    "u": "https://www.youtube.com/watch?v=3g49PQiz8Ig",
-    "s": "yt",
-    "o": "DataFusion"
    }
   ],
   "note": "本人名義のブログ・SNSは確認できず0件。流通しているのは第三者による書き起こしのみ。",
@@ -2146,25 +2146,25 @@
   ],
   "yt": [
    {
+    "d": "2026-12-16",
+    "t": "Arthur Mensch: Who Will Control Europe's AI? | Podcast | In Good Company",
+    "u": "https://www.youtube.com/watch?v=GJPP6OCKa4U",
+    "s": "yt",
+    "o": "Norges Bank Investment Management"
+   },
+   {
+    "d": "2026-12-16",
+    "t": "Why Sovereign AI Isn't Just a European Idea | Arthur Mensch, Mistral",
+    "u": "https://www.youtube.com/watch?v=Yk6K9hBuvbE",
+    "s": "yt",
+    "o": "Lightspeed"
+   },
+   {
     "d": "2026-11-23",
     "t": "Parlons de l’épisode entre Jensen Huang et Arthur Mensch",
     "u": "https://www.youtube.com/watch?v=nI2Kw2oTJ14",
     "s": "yt",
     "o": "Hugo de Paganis France"
-   },
-   {
-    "d": "2026-10-09",
-    "t": "\"Notre nouveau modèle va sécuriser l'Etat\" Arthur Mensch  CEO de Mistral",
-    "u": "https://www.youtube.com/watch?v=2OisPqIXCqc",
-    "s": "yt",
-    "o": "fantadmin"
-   },
-   {
-    "d": "2026-10-05",
-    "t": "MLSS 2026 — Bernhard Schölkopf and Arthur Mensch — From language models to causal world models",
-    "u": "https://www.youtube.com/watch?v=Md0eOak0-W8",
-    "s": "yt",
-    "o": "Max Planck Institute for Intelligent Systems"
    }
   ],
   "note": "LinkedInはフェッチ不可。投稿の存在のみ確認、本文・日付は未確認。",
