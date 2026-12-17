@@ -4076,6 +4076,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-17",
+    "t": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+    "u": "https://www.youtube.com/watch?v=SX1e13JPYvA",
+    "s": "yt",
+    "o": "Latent Space"
+   },
+   {
     "d": "2026-12-01",
     "t": "Building Proactive, Goal Oriented, Always-On Agents | Harrison Chase, CEO LangChain | VapiCon 2026",
     "u": "https://www.youtube.com/watch?v=7-VM5rSXCDM",
@@ -4088,13 +4095,6 @@
     "u": "https://www.youtube.com/watch?v=GojQtxCT3dg",
     "s": "yt",
     "o": "LangChain"
-   },
-   {
-    "d": "2026-11-18",
-    "t": "Harrison Chase: what changes from 1 agent to 10,000",
-    "u": "https://www.youtube.com/watch?v=Bc4Jub2oX4k",
-    "s": "yt",
-    "o": "AgentGlass, Inc."
    }
   ],
   "note": "本人コラム「Harrison's In the Loop」名義。著者と日付を確認。",
@@ -5963,6 +5963,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-17",
+    "t": "Prove It's Safe Before You Build It — Stuart Russell on Self-Improving AI and Killer Drones",
+    "u": "https://www.youtube.com/watch?v=ArKlAwW0POY",
+    "s": "yt",
+    "o": "Suffering and Social Change Podcast"
+   },
+   {
     "d": "2026-12-11",
     "t": "Inside CVC | Stuart Russell on Why Europe Lost the AI Race and the Poisonous Logic of \"But China\"",
     "u": "https://www.youtube.com/watch?v=KN4YoFpdKMY",
@@ -5975,13 +5982,6 @@
     "u": "https://www.youtube.com/watch?v=Ml923aDSTBU",
     "s": "yt",
     "o": "Novara Media"
-   },
-   {
-    "d": "2026-12-01",
-    "t": "Stuart Russell: Why We Can't Control Superintelligent AI - Chris Williamson",
-    "u": "https://www.youtube.com/watch?v=k_5nYe7V5aM",
-    "s": "yt",
-    "o": "Modern Wisdom Essentials"
    }
   ],
   "note": "個人サイトは講演動画中心で最新は2023年。CHAIのニュース欄にも本人著者記事なし。X の同名アカウントは別人。0件。",
