@@ -4533,20 +4533,20 @@
   "own": [
    {
     "d": "2026-12-18",
+    "t": "Quoting Hang Xu",
+    "u": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-18",
+    "t": "llm-openai-via-codex 0.1a1",
+    "u": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-18",
     "t": "Quoting Gilad Edelman",
     "u": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-17",
-    "t": "UK mountains in the Grand Canyon",
-    "u": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-17",
-    "t": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
-    "u": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
     "s": "blog"
    }
   ],
