@@ -4034,20 +4034,20 @@
   "own": [
    {
     "d": "2026-12-18",
-    "t": "Building a CLI for coding agents",
-    "u": "https://www.langchain.com/blog/building-a-cli-for-coding-agents",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-16",
-    "t": "How we built raven-1 to evaluate million-token agent trajectories",
-    "u": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-16",
     "t": "raven-1: a model for evaluating agent trajectories",
     "u": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-18",
+    "t": "Agents Are Going Async",
+    "u": "https://www.langchain.com/blog/agents-are-going-async",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-18",
+    "t": "Building Persistent Agents",
+    "u": "https://www.langchain.com/blog/building-persistent-agents",
     "s": "blog"
    }
   ],
@@ -4533,6 +4533,12 @@
   "own": [
    {
     "d": "2026-12-18",
+    "t": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+    "u": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-18",
     "t": "Quoting Hang Xu",
     "u": "https://simonwillison.net/2026/Dec/18/hang-xu/",
     "s": "blog"
@@ -4541,12 +4547,6 @@
     "d": "2026-12-18",
     "t": "llm-openai-via-codex 0.1a1",
     "u": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-18",
-    "t": "Quoting Gilad Edelman",
-    "u": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
     "s": "blog"
    }
   ],
