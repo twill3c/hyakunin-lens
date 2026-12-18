@@ -4033,6 +4033,12 @@
   "bio": "LangChainを作り、LLMアプリ開発の裾野を一気に広げた。抽象化への批判も受けてきたが、LangGraphでの再設計や評価基盤LangSmithで応え続けている。エージェント構築の勘所を言語化する発信量は業界随一。",
   "own": [
    {
+    "d": "2026-12-18",
+    "t": "Building a CLI for coding agents",
+    "u": "https://www.langchain.com/blog/building-a-cli-for-coding-agents",
+    "s": "blog"
+   },
+   {
     "d": "2026-12-16",
     "t": "How we built raven-1 to evaluate million-token agent trajectories",
     "u": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
@@ -4042,12 +4048,6 @@
     "d": "2026-12-16",
     "t": "raven-1: a model for evaluating agent trajectories",
     "u": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-16",
-    "t": "Protein binder design with Deep Agents and open-weight models",
-    "u": "https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models",
     "s": "blog"
    }
   ],
@@ -4532,21 +4532,21 @@
   "bio": "Djangoの共同作者で、現在はLLMを実際に使い倒した記録を毎日のように書き続けている。プロンプトインジェクションの危険性を早くから警告し、エージェントのセキュリティ議論を実務レベルに引き下げた。実装者にとって最も参照される一次情報源の一つ。",
   "own": [
    {
+    "d": "2026-12-18",
+    "t": "Quoting Gilad Edelman",
+    "u": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-17",
+    "t": "UK mountains in the Grand Canyon",
+    "u": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+    "s": "blog"
+   },
+   {
     "d": "2026-12-17",
     "t": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
     "u": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-17",
-    "t": "datasette-enrichments-re2 0.2a0",
-    "u": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-17",
-    "t": "re2-pyodide v1.1.20261208",
-    "u": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
     "s": "blog"
    }
   ],
@@ -5767,21 +5767,21 @@
   "bio": "Google DeepMindの科学部門を統括し、AlphaFold、AlphaTensor、GNoME、AlphaEvolveなど「AIで科学を解く」プロジェクト群を横断的に率いる。研究成果を実際の産業・数学教育へ橋渡しする役割も担っている。",
   "own": [
    {
-    "d": "2026-12-16",
-    "t": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-    "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "d": "2026-12-17",
+    "t": "Here’s how we help cities time traffic lights to cut emissions.",
+    "u": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video/",
     "s": "blog"
    },
    {
-    "d": "2026-12-16",
-    "t": "Balance lead volume and lead quality in your Google Ads campaigns.",
-    "u": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
+    "d": "2026-12-17",
+    "t": "Google.org supports pediatric literacy in Georgia.",
+    "u": "https://blog.google/company-news/outreach-and-initiatives/google-org/wellstar-small-talk-georgia-literacy/",
     "s": "blog"
    },
    {
-    "d": "2026-12-16",
-    "t": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
-    "u": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/",
+    "d": "2026-12-17",
+    "t": "Inside our project to curb stop-and-go traffic",
+    "u": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/",
     "s": "blog"
    }
   ],
