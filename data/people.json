@@ -4539,14 +4539,14 @@
    },
    {
     "d": "2026-12-18",
-    "t": "Quoting Hang Xu",
-    "u": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+    "t": "datasette-import-from-url 0.1a1",
+    "u": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
     "s": "blog"
    },
    {
     "d": "2026-12-18",
-    "t": "llm-openai-via-codex 0.1a1",
-    "u": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+    "t": "datasette-open-data-search 0.1a0",
+    "u": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
     "s": "blog"
    }
   ],
@@ -5767,21 +5767,21 @@
   "bio": "Google DeepMindの科学部門を統括し、AlphaFold、AlphaTensor、GNoME、AlphaEvolveなど「AIで科学を解く」プロジェクト群を横断的に率いる。研究成果を実際の産業・数学教育へ橋渡しする役割も担っている。",
   "own": [
    {
+    "d": "2026-12-18",
+    "t": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "u": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-18",
+    "t": "Introducing Gemini Helium",
+    "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "s": "blog"
+   },
+   {
     "d": "2026-12-17",
     "t": "Here’s how we help cities time traffic lights to cut emissions.",
     "u": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video/",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-17",
-    "t": "Google.org supports pediatric literacy in Georgia.",
-    "u": "https://blog.google/company-news/outreach-and-initiatives/google-org/wellstar-small-talk-georgia-literacy/",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-17",
-    "t": "Inside our project to curb stop-and-go traffic",
-    "u": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/",
     "s": "blog"
    }
   ],
