@@ -4532,21 +4532,21 @@
   "bio": "Djangoの共同作者で、現在はLLMを実際に使い倒した記録を毎日のように書き続けている。プロンプトインジェクションの危険性を早くから警告し、エージェントのセキュリティ議論を実務レベルに引き下げた。実装者にとって最も参照される一次情報源の一つ。",
   "own": [
    {
+    "d": "2026-12-19",
+    "t": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+    "u": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-19",
+    "t": "Quoting Maciej Cegłowski",
+    "u": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+    "s": "blog"
+   },
+   {
     "d": "2026-12-18",
     "t": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
     "u": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-18",
-    "t": "datasette-import-from-url 0.1a1",
-    "u": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-18",
-    "t": "datasette-open-data-search 0.1a0",
-    "u": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
     "s": "blog"
    }
   ],
