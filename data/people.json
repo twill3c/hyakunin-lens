@@ -4033,6 +4033,12 @@
   "bio": "LangChainを作り、LLMアプリ開発の裾野を一気に広げた。抽象化への批判も受けてきたが、LangGraphでの再設計や評価基盤LangSmithで応え続けている。エージェント構築の勘所を言語化する発信量は業界随一。",
   "own": [
    {
+    "d": "2026-12-20",
+    "t": "How current models misbehave",
+    "u": "https://www.langchain.com/blog/how-current-models-misbehave",
+    "s": "blog"
+   },
+   {
     "d": "2026-12-19",
     "t": "Patterns for building persistent agents",
     "u": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
@@ -4042,12 +4048,6 @@
     "d": "2026-12-18",
     "t": "raven-1: a model for evaluating agent trajectories",
     "u": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-18",
-    "t": "Agents Are Going Async",
-    "u": "https://www.langchain.com/blog/agents-are-going-async",
     "s": "blog"
    }
   ],
