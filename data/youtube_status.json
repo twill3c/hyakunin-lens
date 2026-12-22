@@ -1,27 +1,27 @@
 {
  "bucket": 0,
- "ok": 40,
+ "ok": 39,
  "attempted": 50,
  "people": [
   {
    "n": "Geoffrey Hinton",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "n": "Yann LeCun",
    "ok": true,
-   "count": 16
+   "count": 14
   },
   {
    "n": "Richard Sutton",
    "ok": true,
-   "count": 13
+   "count": 14
   },
   {
    "n": "Judea Pearl",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "n": "Demis Hassabis",
@@ -36,7 +36,7 @@
   {
    "n": "Dario Amodei",
    "ok": true,
-   "count": 17
+   "count": 19
   },
   {
    "n": "Chris Olah",
@@ -46,7 +46,7 @@
   {
    "n": "Mira Murati",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "n": "Mark Chen",
@@ -56,7 +56,7 @@
   {
    "n": "Noam Shazeer",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "n": "Aidan Gomez",
@@ -66,7 +66,7 @@
   {
    "n": "Andrej Karpathy",
    "ok": true,
-   "count": 22
+   "count": 21
   },
   {
    "n": "Jason Wei",
@@ -106,17 +106,17 @@
   {
    "n": "Matei Zaharia",
    "ok": true,
-   "count": 11
+   "count": 8
   },
   {
    "n": "Boris Cherny",
    "ok": true,
-   "count": 9
+   "count": 13
   },
   {
    "n": "Michael Truell",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "count": 0
   },
   {
    "n": "Scott Wu",
@@ -136,7 +136,7 @@
   {
    "n": "Amjad Masad",
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "n": "Guillermo Rauch",
@@ -161,7 +161,7 @@
   {
    "n": "Chi Wang",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "n": "Yohei Nakajima",
@@ -176,7 +176,7 @@
   {
    "n": "Tri Dao",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "n": "Woosuk Kwon",
@@ -254,5 +254,5 @@
    "count": 0
   }
  ],
- "generated_at": "2026-12-20T22:18:00Z"
+ "generated_at": "2026-12-22T01:20:12Z"
 }
