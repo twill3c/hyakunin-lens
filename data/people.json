@@ -51,17 +51,17 @@
    },
    {
     "d": "2026-11-24",
-    "t": "The “Godfather of AI” on the Risks That Worry Him Most | Geoffrey Hinton | TED",
-    "u": "https://www.youtube.com/watch?v=L8HdlknRkA4",
-    "s": "yt",
-    "o": "TED"
-   },
-   {
-    "d": "2026-11-24",
     "t": "The Most Productive Hour You’ll Spend on AI, Its Dangers, and Potential Solutions | Geoffrey Hinton",
     "u": "https://www.youtube.com/watch?v=KPELRl6y7vY",
     "s": "yt",
     "o": "Sinead Bovell"
+   },
+   {
+    "d": "2026-11-24",
+    "t": "The “Godfather of AI” on the Risks That Worry Him Most | Geoffrey Hinton | TED",
+    "u": "https://www.youtube.com/watch?v=L8HdlknRkA4",
+    "s": "yt",
+    "o": "TED"
    }
   ],
   "note": "個人ブログなし。X投稿のみ。",
@@ -5386,6 +5386,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-22",
+    "t": "Are the big labs about to eat robotics? – Sergey Levine",
+    "u": "https://www.youtube.com/watch?v=ZEheHVY89Iw",
+    "s": "yt",
+    "o": "Dwarkesh Patel"
+   },
+   {
     "d": "2026-11-11",
     "t": "Physical Intelligence Co-Founder Sergey Levine - Keynote at Cal Hacks",
     "u": "https://www.youtube.com/watch?v=QLPTP_PwF4g",
@@ -5398,13 +5405,6 @@
     "u": "https://www.youtube.com/watch?v=-kdR4p3XkWs",
     "s": "yt",
     "o": "The House Fund"
-   },
-   {
-    "d": "2026-10-22",
-    "t": "How Close Are We to Robots That Can Do Anything? | Sergey Levine, Physical Intelligence",
-    "u": "https://www.youtube.com/watch?v=5X166Fead8o",
-    "s": "yt",
-    "o": "South Park Commons"
    }
   ],
   "note": "個人Substackの最新は2025-07-21。pi.website は本人が著者に含まれる記事のみ採用。",

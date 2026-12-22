@@ -6,7 +6,7 @@
   {
    "n": "Geoffrey Hinton",
    "ok": true,
-   "count": 8
+   "count": 6
   },
   {
    "n": "Yann LeCun",
@@ -21,17 +21,17 @@
   {
    "n": "Judea Pearl",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "n": "Demis Hassabis",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "n": "Jeff Dean",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "n": "Dario Amodei",
@@ -111,7 +111,7 @@
   {
    "n": "Boris Cherny",
    "ok": true,
-   "count": 13
+   "count": 10
   },
   {
    "n": "Michael Truell",
@@ -161,7 +161,7 @@
   {
    "n": "Chi Wang",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "n": "Yohei Nakajima",
@@ -176,7 +176,7 @@
   {
    "n": "Tri Dao",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "n": "Woosuk Kwon",
@@ -201,7 +201,7 @@
   {
    "n": "Sergey Levine",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "n": "Karol Hausman",
@@ -254,5 +254,5 @@
    "count": 0
   }
  ],
- "generated_at": "2026-12-22T01:20:12Z"
+ "generated_at": "2026-12-22T23:47:25Z"
 }
