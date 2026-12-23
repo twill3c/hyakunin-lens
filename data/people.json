@@ -4033,6 +4033,12 @@
   "bio": "LangChainを作り、LLMアプリ開発の裾野を一気に広げた。抽象化への批判も受けてきたが、LangGraphでの再設計や評価基盤LangSmithで応え続けている。エージェント構築の勘所を言語化する発信量は業界随一。",
   "own": [
    {
+    "d": "2026-12-23",
+    "t": "Building Persistent Agents",
+    "u": "https://www.langchain.com/blog/building-persistent-agents",
+    "s": "blog"
+   },
+   {
     "d": "2026-12-22",
     "t": "How to Build a Company Coding Agent with LangSmith",
     "u": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
@@ -4042,12 +4048,6 @@
     "d": "2026-12-21",
     "t": "Patterns for building persistent agents",
     "u": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-20",
-    "t": "Building a CLI for coding agents",
-    "u": "https://www.langchain.com/blog/building-a-cli-for-coding-agents",
     "s": "blog"
    }
   ],
@@ -4532,21 +4532,21 @@
   "bio": "Djangoの共同作者で、現在はLLMを実際に使い倒した記録を毎日のように書き続けている。プロンプトインジェクションの危険性を早くから警告し、エージェントのセキュリティ議論を実務レベルに引き下げた。実装者にとって最も参照される一次情報源の一つ。",
   "own": [
    {
-    "d": "2026-12-21",
-    "t": "Quoting Artificial Analysis",
-    "u": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+    "d": "2026-12-22",
+    "t": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+    "u": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
     "s": "blog"
    },
    {
-    "d": "2026-12-21",
-    "t": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-    "u": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "d": "2026-12-22",
+    "t": "datasette-export-database 0.3a3",
+    "u": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
     "s": "blog"
    },
    {
-    "d": "2026-12-21",
-    "t": "Datasette Files (Datasette Advent Day 21)",
-    "u": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+    "d": "2026-12-22",
+    "t": "llm-anthropic 0.32",
+    "u": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
     "s": "blog"
    }
   ],
@@ -5767,6 +5767,12 @@
   "bio": "Google DeepMindの科学部門を統括し、AlphaFold、AlphaTensor、GNoME、AlphaEvolveなど「AIで科学を解く」プロジェクト群を横断的に率いる。研究成果を実際の産業・数学教育へ橋渡しする役割も担っている。",
   "own": [
    {
+    "d": "2026-12-23",
+    "t": "How we’re partnering with Japan’s creative community to build AI responsibly",
+    "u": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/",
+    "s": "blog"
+   },
+   {
     "d": "2026-12-22",
     "t": "How we got Gemini back to the frontier",
     "u": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
@@ -5776,12 +5782,6 @@
     "d": "2026-12-22",
     "t": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
     "u": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-22",
-    "t": "Bringing real-time security oversight to AI agents",
-    "u": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
     "s": "blog"
    }
   ],
@@ -6393,6 +6393,12 @@
   "bio": "Transformer論文の共著者の一人で、現在は東京を拠点にSakana AIを共同創業。「Transformerにはもううんざりだ」と公言し、進化的手法や連続思考機械など次のアーキテクチャを探している。日本を拠点に選んだ数少ないトップ研究者。",
   "own": [
    {
+    "d": "2026-12-23",
+    "t": "「AIオールイン」のDeNAは、なぜSakana Marlinを選んだのか",
+    "u": "https://sakana.ai/dena-marlin/",
+    "s": "blog"
+   },
+   {
     "d": "2026-12-15",
     "t": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
     "u": "https://sakana.ai/sakana-code-release/",
@@ -6402,12 +6408,6 @@
     "d": "2026-12-11",
     "t": "日立製作所と、サイバーセキュリティとソブリンAIの分野で戦略的アライアンスを締結",
     "u": "https://sakana.ai/hitachi-sakanaai/",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-03",
-    "t": "スタートアップ向け「Sakana Startup Program」を開始、Antlerが初のエコシステムパートナーに",
-    "u": "https://sakana.ai/startup-program/",
     "s": "blog"
    }
   ],
