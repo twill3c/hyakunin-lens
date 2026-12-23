@@ -4034,20 +4034,20 @@
   "own": [
    {
     "d": "2026-12-23",
+    "t": "Everything You Need to Take an Agent to Production",
+    "u": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-23",
     "t": "What classic machine learning finds in your eval scores",
     "u": "https://www.langchain.com/blog/machine-learning-eval-scores",
     "s": "blog"
    },
    {
     "d": "2026-12-23",
-    "t": "Building Persistent Agents",
-    "u": "https://www.langchain.com/blog/building-persistent-agents",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-22",
-    "t": "How to Build a Company Coding Agent with LangSmith",
-    "u": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
+    "t": "How current models misbehave",
+    "u": "https://www.langchain.com/blog/how-current-models-misbehave",
     "s": "blog"
    }
   ],
