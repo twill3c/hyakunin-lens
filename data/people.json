@@ -4034,6 +4034,12 @@
   "own": [
    {
     "d": "2026-12-23",
+    "t": "What classic machine learning finds in your eval scores",
+    "u": "https://www.langchain.com/blog/machine-learning-eval-scores",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-23",
     "t": "Building Persistent Agents",
     "u": "https://www.langchain.com/blog/building-persistent-agents",
     "s": "blog"
@@ -4042,12 +4048,6 @@
     "d": "2026-12-22",
     "t": "How to Build a Company Coding Agent with LangSmith",
     "u": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-21",
-    "t": "Patterns for building persistent agents",
-    "u": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
     "s": "blog"
    }
   ],
@@ -4532,6 +4532,12 @@
   "bio": "Djangoの共同作者で、現在はLLMを実際に使い倒した記録を毎日のように書き続けている。プロンプトインジェクションの危険性を早くから警告し、エージェントのセキュリティ議論を実務レベルに引き下げた。実装者にとって最も参照される一次情報源の一つ。",
   "own": [
    {
+    "d": "2026-12-23",
+    "t": "Quoting Boris Cherny",
+    "u": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+    "s": "blog"
+   },
+   {
     "d": "2026-12-22",
     "t": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
     "u": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
@@ -4541,12 +4547,6 @@
     "d": "2026-12-22",
     "t": "datasette-export-database 0.3a3",
     "u": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-22",
-    "t": "llm-anthropic 0.32",
-    "u": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
     "s": "blog"
    }
   ],
