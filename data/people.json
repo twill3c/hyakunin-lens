@@ -981,6 +981,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-22",
+    "t": "Jared Kaplan and Dianne Penn: Building for the next model",
+    "u": "https://www.youtube.com/watch?v=pApih-JI1hE",
+    "s": "yt",
+    "o": "Claude"
+   },
+   {
     "d": "2026-12-11",
     "t": "Anthropic 联合创始人Jared Kaplan ETH Zurich 万言演讲：AI 科研已提速 2 倍，但人类根本还没准备好！",
     "u": "https://www.youtube.com/watch?v=DZgvgp5qpqU",
@@ -993,13 +1000,6 @@
     "u": "https://www.youtube.com/watch?v=s0Pu4pS1v-I",
     "s": "yt",
     "o": "ETH Zürich"
-   },
-   {
-    "d": "2026-12-04",
-    "t": "Measuring model capabilities for pacing the frontier - By Jared Kaplan",
-    "u": "https://www.youtube.com/watch?v=MC4j-0iIiXQ",
-    "s": "yt",
-    "o": "AskwhoCasts AI"
    }
   ],
   "note": "検索でヒットするのは第三者の引用・インタビューのみ。本人発信として確認できるものが0件。",
@@ -1255,6 +1255,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-20",
+    "t": "Sam Altman & Jakub Pachocki on Superintelligence, $1.4T Compute & New Structure",
+    "u": "https://www.youtube.com/watch?v=L0DheGs9jrw",
+    "s": "yt",
+    "o": "Cent Capital"
+   },
+   {
     "d": "2026-09-07",
     "t": "An Alien Mind: Jakub Pachocki Warns Us",
     "u": "https://www.youtube.com/watch?v=sM1FORt-3Z8",
@@ -1267,13 +1274,6 @@
     "u": "https://www.youtube.com/watch?v=VBiRnlxydu0",
     "s": "yt",
     "o": "AskwhoCasts AI"
-   },
-   {
-    "d": "不明",
-    "t": "OpenAI's Chief Scientist on Continual Learning Hype, RL Beyond Code, & Alignment",
-    "u": "https://www.youtube.com/watch?v=vK1qEF3a3WM",
-    "s": "yt",
-    "o": "Unsupervised Learning: With Jacob Effron"
    }
   ],
   "note": "2026-08-18の投稿もあるが本文未確認のため除外。",
@@ -2025,7 +2025,7 @@
     "t": "How Liang Wenfeng Built DeepSeek and Shook Wall Street",
     "u": "https://www.youtube.com/watch?v=JNpsRXW2PI4",
     "s": "yt",
-    "o": "The Invisible Price"
+    "o": "Broadsheet Stories"
    },
    {
     "d": "2026-12-14",
@@ -2146,6 +2146,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-23",
+    "t": "欧洲Mistral挑战美国闭源：AI大模型回报在企业落地 | Arthur Mensch 阿瑟·门施 [中文配音]",
+    "u": "https://www.youtube.com/watch?v=XS3nA9cw7o0",
+    "s": "yt",
+    "o": "投资兵法"
+   },
+   {
     "d": "2026-12-16",
     "t": "Arthur Mensch: Who Will Control Europe's AI? | Podcast | In Good Company",
     "u": "https://www.youtube.com/watch?v=GJPP6OCKa4U",
@@ -2158,13 +2165,6 @@
     "u": "https://www.youtube.com/watch?v=Yk6K9hBuvbE",
     "s": "yt",
     "o": "Lightspeed"
-   },
-   {
-    "d": "2026-11-23",
-    "t": "Parlons de l’épisode entre Jensen Huang et Arthur Mensch",
-    "u": "https://www.youtube.com/watch?v=nI2Kw2oTJ14",
-    "s": "yt",
-    "o": "Hugo de Paganis France"
    }
   ],
   "note": "LinkedInはフェッチ不可。投稿の存在のみ確認、本文・日付は未確認。",
@@ -3671,6 +3671,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-23",
+    "t": "England's BEST overseas win since...? The influence of Eric Simons & second Test selection headaches",
+    "u": "https://www.youtube.com/watch?v=hXAlLYatmV8",
+    "s": "yt",
+    "o": "The State of Cricket"
+   },
+   {
     "d": "2026-12-13",
     "t": "🎙️ Following On Daily - What Can England EXPECT At The Wanderers? Eric Simons REVEALS All!",
     "u": "https://www.youtube.com/watch?v=M49sqrnK4D0",
@@ -3683,13 +3690,6 @@
     "u": "https://www.youtube.com/watch?v=EvjNvXKFzXQ",
     "s": "yt",
     "o": "Personal Best"
-   },
-   {
-    "d": "2026-10-24",
-    "t": "Eric Simons and Bolt: How a Founder Who Lived Inside AOL Hit $20M in Two Months",
-    "u": "https://www.youtube.com/watch?v=jYYz690cNBA",
-    "s": "yt",
-    "o": "Charles Cormier - Founder Wisdom Podcast"
    }
   ],
   "note": "3件目に該当するものは確認できず2件。",
@@ -3821,6 +3821,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-22",
+    "t": "Bret Taylor's View from the Top",
+    "u": "https://www.youtube.com/watch?v=agNNalW-dfM",
+    "s": "yt",
+    "o": "HumanX"
+   },
+   {
     "d": "2026-12-10",
     "t": "Bret Taylor & Matthieu Caillat at Adopt AI 2026 - From One AI Project to the Whole Journey",
     "u": "https://www.youtube.com/watch?v=ApJLG0ys3QY",
@@ -3833,13 +3840,6 @@
     "u": "https://www.youtube.com/watch?v=yejeQG2hnA4",
     "s": "yt",
     "o": "Wells Fargo"
-   },
-   {
-    "d": "2026-10-08",
-    "t": "Bret Taylor on applied AI, tokens, renting intelligence and owning the context",
-    "u": "https://www.youtube.com/watch?v=YKB69rWPnvM",
-    "s": "yt",
-    "o": "ICONIQ"
    }
   ],
   "note": "Sierra公式の本人名義記事は確認できず。日付はいずれも未確認。",
@@ -5065,6 +5065,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-21",
+    "t": "Fei-Fei Li | The Coat and the Claim Ticket | Immimentary Archive",
+    "u": "https://www.youtube.com/watch?v=k7C-P06WJzQ",
+    "s": "yt",
+    "o": "IMMIMENTARY"
+   },
+   {
     "d": "2026-12-07",
     "t": "Teaching Machines to See: Fei-Fei Li, ImageNet and the Deep Learning Revolution, Explained Live",
     "u": "https://www.youtube.com/watch?v=3QteqqofNHM",
@@ -5077,13 +5084,6 @@
     "u": "https://www.youtube.com/watch?v=S76poWRwgtE",
     "s": "yt",
     "o": "The Builders with Walter Isaacson"
-   },
-   {
-    "d": "2026-11-20",
-    "t": "Fei-Fei Li’s $8B World Model",
-    "u": "https://www.youtube.com/watch?v=hORDMRY_bZ0",
-    "s": "yt",
-    "o": "Welch Labs"
    }
   ],
   "note": "Substackと X の両方で発信。",
@@ -6361,11 +6361,11 @@
   ],
   "yt": [
    {
-    "d": "2026-08-30",
-    "t": "2026年8月6日　世界一流に学ぶAIスキル〜東大大学院教授・松尾豊〜#01",
-    "u": "https://www.youtube.com/watch?v=lOlsgsX_G1s",
+    "d": "2026-12-22",
+    "t": "松尾豊 × 藤井聡太 - AI時代に人類は何を探求するのか？",
+    "u": "https://www.youtube.com/watch?v=jBNw6ojz_Ps",
     "s": "yt",
-    "o": "Yoshi Nakayama"
+    "o": "Newton / ニュートン"
    },
    {
     "d": "2026-08-30",
@@ -6375,11 +6375,11 @@
     "o": "Yoshi Nakayama"
    },
    {
-    "d": "2026-08-17",
-    "t": "【松尾豊×小島瑠璃子】知らないと取り残される。AIが「恐ろしい速度」で引き起こす社会の地殻変動とは？｜",
-    "u": "https://www.youtube.com/watch?v=PRLg0QB_eXw",
+    "d": "2026-08-30",
+    "t": "2026年8月6日　世界一流に学ぶAIスキル〜東大大学院教授・松尾豊〜#01",
+    "u": "https://www.youtube.com/watch?v=lOlsgsX_G1s",
     "s": "yt",
-    "o": "AI | INSIDEOUT"
+    "o": "Yoshi Nakayama"
    }
   ],
   "note": "個人サイトに日付付き記事なし。研究室サイトのニュースは研究室名義。X(@ymatsuo)は取得不可。0件。",
