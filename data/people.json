@@ -4532,6 +4532,12 @@
   "bio": "Djangoの共同作者で、現在はLLMを実際に使い倒した記録を毎日のように書き続けている。プロンプトインジェクションの危険性を早くから警告し、エージェントのセキュリティ議論を実務レベルに引き下げた。実装者にとって最も参照される一次情報源の一つ。",
   "own": [
    {
+    "d": "2026-12-24",
+    "t": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+    "u": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+    "s": "blog"
+   },
+   {
     "d": "2026-12-23",
     "t": "Datasette Edit (Datasette Advent Day 23)",
     "u": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
@@ -4541,12 +4547,6 @@
     "d": "2026-12-23",
     "t": "Quoting Boris Cherny",
     "u": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-22",
-    "t": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-    "u": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
     "s": "blog"
    }
   ],
@@ -6393,21 +6393,21 @@
   "bio": "Transformer論文の共著者の一人で、現在は東京を拠点にSakana AIを共同創業。「Transformerにはもううんざりだ」と公言し、進化的手法や連続思考機械など次のアーキテクチャを探している。日本を拠点に選んだ数少ないトップ研究者。",
   "own": [
    {
-    "d": "2026-12-23",
-    "t": "「AIオールイン」のDeNAは、なぜSakana Marlinを選んだのか",
-    "u": "https://sakana.ai/dena-marlin/",
+    "d": "2026-12-28",
+    "t": "防衛分野で、AIにできることを形にする：Sakana AI、Applied Research Engineer インタビュー",
+    "u": "https://sakana.ai/defense-are-interview-2026/",
     "s": "blog"
    },
    {
-    "d": "2026-12-15",
-    "t": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
-    "u": "https://sakana.ai/sakana-code-release/",
+    "d": "2026-12-25",
+    "t": "Sakana AI、経済産業省・NEDOの研究開発事業に採択〜「Sakana Sawara」開発を加速〜",
+    "u": "https://sakana.ai/nedo-sawara/",
     "s": "blog"
    },
    {
-    "d": "2026-12-11",
-    "t": "日立製作所と、サイバーセキュリティとソブリンAIの分野で戦略的アライアンスを締結",
-    "u": "https://sakana.ai/hitachi-sakanaai/",
+    "d": "2026-12-25",
+    "t": "国立情報学研究所とSakana AIがAI開発に向けた協定書を締結",
+    "u": "https://sakana.ai/nii-press-release/",
     "s": "blog"
    }
   ],
