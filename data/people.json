@@ -2154,17 +2154,17 @@
    },
    {
     "d": "2026-12-16",
-    "t": "Arthur Mensch: Who Will Control Europe's AI? | Podcast | In Good Company",
-    "u": "https://www.youtube.com/watch?v=GJPP6OCKa4U",
-    "s": "yt",
-    "o": "Norges Bank Investment Management"
-   },
-   {
-    "d": "2026-12-16",
     "t": "Why Sovereign AI Isn't Just a European Idea | Arthur Mensch, Mistral",
     "u": "https://www.youtube.com/watch?v=Yk6K9hBuvbE",
     "s": "yt",
     "o": "Lightspeed"
+   },
+   {
+    "d": "2026-12-16",
+    "t": "Arthur Mensch: Who Will Control Europe's AI? | Podcast | In Good Company",
+    "u": "https://www.youtube.com/watch?v=GJPP6OCKa4U",
+    "s": "yt",
+    "o": "Norges Bank Investment Management"
    }
   ],
   "note": "LinkedInはフェッチ不可。投稿の存在のみ確認、本文・日付は未確認。",
@@ -4500,6 +4500,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-25",
+    "t": "Heiligabendgottesdienst| Thomas Wolf | 24.12.2026",
+    "u": "https://www.youtube.com/watch?v=n7iMm93Q_CY",
+    "s": "yt",
+    "o": "ChristusGemeinde Flein"
+   },
+   {
     "d": "2026-11-25",
     "t": "Open Source, Closed Deal | Thomas Wolf (Hugging Face) & Jeannette zu Fürstenberg (General Catalyst)",
     "u": "https://www.youtube.com/watch?v=1UfaJJg3_FU",
@@ -4512,13 +4519,6 @@
     "u": "https://www.youtube.com/watch?v=ZhIa5WXsNyk",
     "s": "yt",
     "o": "Point Alpha"
-   },
-   {
-    "d": "2026-11-12",
-    "t": "Is America Handing China an AI Advantage? | Thomas Wolf",
-    "u": "https://www.youtube.com/watch?v=mb2HLZNwErw",
-    "s": "yt",
-    "o": "Deirdre Bosa"
    }
   ],
   "note": "個人ブログ最新は2025-05-14のためX投稿を採用。",
@@ -5736,17 +5736,17 @@
   "yt": [
    {
     "d": "2026-11-22",
-    "t": "Building chemical and biological intuition into protein structure prediction (John Jumper)",
-    "u": "https://www.youtube.com/watch?v=B6unIKx41Sc",
-    "s": "yt",
-    "o": "Thien Nguyen"
-   },
-   {
-    "d": "2026-11-22",
     "t": "Highly accurate protein structure prediction with AlphaFold — John Jumper et al.",
     "u": "https://www.youtube.com/watch?v=sEwM7La7IQI",
     "s": "yt",
     "o": "Neural Casts"
+   },
+   {
+    "d": "2026-11-22",
+    "t": "Building chemical and biological intuition into protein structure prediction (John Jumper)",
+    "u": "https://www.youtube.com/watch?v=B6unIKx41Sc",
+    "s": "yt",
+    "o": "Thien Nguyen"
    },
    {
     "d": "2026-11-17",
@@ -5963,6 +5963,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-24",
+    "t": "CSCML 2026 Keynote: Stuart Russell",
+    "u": "https://www.youtube.com/watch?v=KUMiG_3s31M",
+    "s": "yt",
+    "o": "CSCML"
+   },
+   {
     "d": "2026-12-17",
     "t": "Prove It's Safe Before You Build It — Stuart Russell on Self-Improving AI and Killer Drones",
     "u": "https://www.youtube.com/watch?v=ArKlAwW0POY",
@@ -5975,13 +5982,6 @@
     "u": "https://www.youtube.com/watch?v=KN4YoFpdKMY",
     "s": "yt",
     "o": "Inside CVC by u-path"
-   },
-   {
-    "d": "2026-12-09",
-    "t": "The Man Who Wrote the AI Textbook Says the Labs Are Terrified | Interview with Stuart Russell",
-    "u": "https://www.youtube.com/watch?v=Ml923aDSTBU",
-    "s": "yt",
-    "o": "Novara Media"
    }
   ],
   "note": "個人サイトは講演動画中心で最新は2023年。CHAIのニュース欄にも本人著者記事なし。X の同名アカウントは別人。0件。",
@@ -6369,15 +6369,15 @@
    },
    {
     "d": "2026-08-30",
-    "t": "2026年8月15日　世界一流に学ぶAIスキル〜東大大学院教授・松尾豊〜#02",
-    "u": "https://www.youtube.com/watch?v=mhZxdqfFYxw",
+    "t": "2026年8月6日　世界一流に学ぶAIスキル〜東大大学院教授・松尾豊〜#01",
+    "u": "https://www.youtube.com/watch?v=lOlsgsX_G1s",
     "s": "yt",
     "o": "Yoshi Nakayama"
    },
    {
     "d": "2026-08-30",
-    "t": "2026年8月6日　世界一流に学ぶAIスキル〜東大大学院教授・松尾豊〜#01",
-    "u": "https://www.youtube.com/watch?v=lOlsgsX_G1s",
+    "t": "2026年8月15日　世界一流に学ぶAIスキル〜東大大学院教授・松尾豊〜#02",
+    "u": "https://www.youtube.com/watch?v=mhZxdqfFYxw",
     "s": "yt",
     "o": "Yoshi Nakayama"
    }
