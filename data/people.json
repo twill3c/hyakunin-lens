@@ -43,6 +43,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-23",
+    "t": "AI Godfather WARNS: AI Will Take Down Major Banks - Geoffrey Hinton",
+    "u": "https://www.youtube.com/watch?v=QHDwDVpZelc",
+    "s": "yt",
+    "o": "Neural Nutshell"
+   },
+   {
     "d": "2026-12-18",
     "t": "How AI could destroy jobs, destabilise society and threaten humanity - Geoffrey Hinton",
     "u": "https://www.youtube.com/watch?v=wG8EX33ue9g",
@@ -55,13 +62,6 @@
     "u": "https://www.youtube.com/watch?v=L8HdlknRkA4",
     "s": "yt",
     "o": "TED"
-   },
-   {
-    "d": "2026-11-24",
-    "t": "The Most Productive Hour You’ll Spend on AI, Its Dangers, and Potential Solutions | Geoffrey Hinton",
-    "u": "https://www.youtube.com/watch?v=KPELRl6y7vY",
-    "s": "yt",
-    "o": "Sinead Bovell"
    }
   ],
   "note": "個人ブログなし。X投稿のみ。",
@@ -775,6 +775,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-26",
+    "t": "Jeff Dean Christmas message 12-25-26",
+    "u": "https://www.youtube.com/watch?v=S5MuKnNSHus",
+    "s": "yt",
+    "o": "Pastor Habib Ditta"
+   },
+   {
     "d": "2026-12-17",
     "t": "Jeff Dean: la LEYENDA que Google no pudo retener",
     "u": "https://www.youtube.com/watch?v=UUjxCkLQQn4",
@@ -787,13 +794,6 @@
     "u": "https://www.youtube.com/watch?v=aeCGs83J4HQ",
     "s": "yt",
     "o": "Association for Computing Machinery (ACM)"
-   },
-   {
-    "d": "2026-11-04",
-    "t": "Confronting Our AI Future: Closing Keynote \"Discovery Loop\" with Jeff Dean and Fei-Fei Li",
-    "u": "https://www.youtube.com/watch?v=ooGKNwJWdb8",
-    "s": "yt",
-    "o": "Stanford HAI"
    }
   ],
   "note": "2026-08-05にDiscovery Loop創業を発表するスレッド。個人ブログは確認できず。",
@@ -925,6 +925,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-25",
+    "t": "Dario Amodei关于AI这段话火了…",
+    "u": "https://www.youtube.com/watch?v=TB4BAVGd81A",
+    "s": "yt",
+    "o": "霍比特小灰"
+   },
+   {
     "d": "2026-12-20",
     "t": "Dario Amodei: \"Yapay Zekânın İçinde Ne Olduğunu Tam Bilmiyoruz\"",
     "u": "https://www.youtube.com/watch?v=p1zSoN6w7rw",
@@ -932,18 +939,11 @@
     "o": "Çiçek ile Teknoloji"
    },
    {
-    "d": "2026-12-17",
-    "t": "Big New Announcement with Dario Amodei (EXCLUSIVE)",
-    "u": "https://www.youtube.com/watch?v=GZ5yON9Bhpk",
+    "d": "2026-12-19",
+    "t": "Anthropic CEO Dario Amodei 在 60 minutes 的訪問",
+    "u": "https://www.youtube.com/watch?v=SnZcjk62lA0",
     "s": "yt",
-    "o": "Cleo Abram"
-   },
-   {
-    "d": "2026-12-17",
-    "t": "Dario Amodei; Cocaine Wars; The Louvre Lift | 60 Minutes Full Broadcast",
-    "u": "https://www.youtube.com/watch?v=LouMWXf4ZwQ",
-    "s": "yt",
-    "o": "60 Minutes"
+    "o": "rogerutb"
    }
   ],
   "note": "エッセイの日付はページ上で月単位表記。",
@@ -1727,6 +1727,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-25",
+    "t": "Andrej Karpathy: From Vibe Coding to Agentic Engineering, Explained (Software 3.0)",
+    "u": "https://www.youtube.com/watch?v=GvUunKxb5OI",
+    "s": "yt",
+    "o": "The AI Toolbox"
+   },
+   {
     "d": "2026-12-24",
     "t": "The Death of Manual Coding? Andrej Karpathy on Agentic Engineering",
     "u": "https://www.youtube.com/watch?v=QM-74law-vc",
@@ -1739,13 +1746,6 @@
     "u": "https://www.youtube.com/watch?v=VtVfp3iYZUs",
     "s": "yt",
     "o": "AI News Today | Julian Goldie Podcast"
-   },
-   {
-    "d": "2026-12-13",
-    "t": "Andrej Karpathy Just Exposed the Future of Coding",
-    "u": "https://www.youtube.com/watch?v=4mAdE7D_pDM",
-    "s": "yt",
-    "o": "Solomon Alfred"
    }
   ],
   "note": "bearblogは403のため2つの独立アグリゲータで相互確認。",
@@ -2924,6 +2924,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-26",
+    "t": "2026년 마지막! Boris Cherny(클로드 코드 창시자)의 핵심 사용법 12가지",
+    "u": "https://www.youtube.com/watch?v=XIILq9fflPE",
+    "s": "yt",
+    "o": "StefanCho With AI (스테판초)"
+   },
+   {
     "d": "2026-12-22",
     "t": "Claude Code Writes Itself: What's Left for Engineers (Boris Cherny)",
     "u": "https://www.youtube.com/watch?v=enRr5sW91uk",
@@ -2936,13 +2943,6 @@
     "u": "https://www.youtube.com/watch?v=5C0mBroiArw",
     "s": "yt",
     "o": "When Life Gives You Lemons"
-   },
-   {
-    "d": "2026-11-22",
-    "t": "Claude Code: 7 Tips From Its Creator (Boris Cherny)",
-    "u": "https://www.youtube.com/watch?v=zjIj6XP8RGM",
-    "s": "yt",
-    "o": "Ron Meijer"
    }
   ],
   "note": "本人名義のブログ記事は確認できず、X投稿のみ。",
@@ -5386,11 +5386,11 @@
   ],
   "yt": [
    {
-    "d": "2026-12-24",
-    "t": "Sergey Levine Gives Robots One Year. Here's the Catch",
-    "u": "https://www.youtube.com/watch?v=dlSM3RV87_k",
+    "d": "2026-12-26",
+    "t": "機器人組IKEA一年內可行？萊文：大實驗室吃不掉機器人【AI專訪深度解說 32】| Sergey Levine: Robots in a Year?",
+    "u": "https://www.youtube.com/watch?v=13iya5DEiD0",
     "s": "yt",
-    "o": "Jack Nyange | Robotics"
+    "o": "人物專訪深度解析"
    },
    {
     "d": "2026-12-24",
@@ -5400,11 +5400,11 @@
     "o": "世界前沿笔记"
    },
    {
-    "d": "2026-12-22",
-    "t": "Are the big labs about to eat robotics? – Sergey Levine",
-    "u": "https://www.youtube.com/watch?v=ZEheHVY89Iw",
+    "d": "2026-12-24",
+    "t": "Sergey Levine Gives Robots One Year. Here's the Catch",
+    "u": "https://www.youtube.com/watch?v=dlSM3RV87_k",
     "s": "yt",
-    "o": "Dwarkesh Patel"
+    "o": "Jack Nyange | Robotics"
    }
   ],
   "note": "個人Substackの最新は2025-07-21。pi.website は本人が著者に含まれる記事のみ採用。",
