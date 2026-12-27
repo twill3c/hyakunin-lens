@@ -981,6 +981,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-27",
+    "t": "Holding Back Growth to Drive Profitability | Jared Kaplan, Indigo",
+    "u": "https://www.youtube.com/watch?v=wtTlmW_AHXU",
+    "s": "yt",
+    "o": "InsurTech:me"
+   },
+   {
     "d": "2026-12-22",
     "t": "Jared Kaplan and Dianne Penn: Building for the next model",
     "u": "https://www.youtube.com/watch?v=pApih-JI1hE",
@@ -993,13 +1000,6 @@
     "u": "https://www.youtube.com/watch?v=DZgvgp5qpqU",
     "s": "yt",
     "o": "10baggers"
-   },
-   {
-    "d": "2026-12-10",
-    "t": "Frontier AI: Navigating the Next Challenge | Jared Kaplan (Anthropic) at ETH Zurich",
-    "u": "https://www.youtube.com/watch?v=s0Pu4pS1v-I",
-    "s": "yt",
-    "o": "ETH Zürich"
    }
   ],
   "note": "検索でヒットするのは第三者の引用・インタビューのみ。本人発信として確認できるものが0件。",
@@ -1118,6 +1118,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-26",
+    "t": "METR's Anthropic Report, AI Weddings, GPT-Ada, Ilya Sutskever & More | This Week in AI LIVE",
+    "u": "https://www.youtube.com/watch?v=ZYEZHXGF6tk",
+    "s": "yt",
+    "o": "AI Copium"
+   },
+   {
     "d": "2026-12-07",
     "t": "Hij begon het AI-tijdperk en zoekt nu hoe hij mensen ertegen BESCHERMT | Ilya Sutskever",
     "u": "https://www.youtube.com/watch?v=IXvWqyPudwg",
@@ -1130,13 +1137,6 @@
     "u": "https://www.youtube.com/watch?v=o7jP7B9d1a8",
     "s": "yt",
     "o": "Il Confine della Conoscenza"
-   },
-   {
-    "d": "2026-12-07",
-    "t": "Er begann das KI-Zeitalter und sucht nun, wie er die Menschen davor SCHÜTZT | Ilya Sutskever",
-    "u": "https://www.youtube.com/watch?v=yfhM8VWwxmU",
-    "s": "yt",
-    "o": "GrenzeDesWissens"
    }
   ],
   "note": "SSI公式サイトに本人名義の新規ブログ記事は確認できず。",
@@ -2154,17 +2154,17 @@
    },
    {
     "d": "2026-12-16",
-    "t": "Why Sovereign AI Isn't Just a European Idea | Arthur Mensch, Mistral",
-    "u": "https://www.youtube.com/watch?v=Yk6K9hBuvbE",
-    "s": "yt",
-    "o": "Lightspeed"
-   },
-   {
-    "d": "2026-12-16",
     "t": "Arthur Mensch: Who Will Control Europe's AI? | Podcast | In Good Company",
     "u": "https://www.youtube.com/watch?v=GJPP6OCKa4U",
     "s": "yt",
     "o": "Norges Bank Investment Management"
+   },
+   {
+    "d": "2026-12-16",
+    "t": "Why Sovereign AI Isn't Just a European Idea | Arthur Mensch, Mistral",
+    "u": "https://www.youtube.com/watch?v=Yk6K9hBuvbE",
+    "s": "yt",
+    "o": "Lightspeed"
    }
   ],
   "note": "LinkedInはフェッチ不可。投稿の存在のみ確認、本文・日付は未確認。",
@@ -3821,6 +3821,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-27",
+    "t": "How to Compete & Win in the Age of AI | Bret Taylor, Sierra",
+    "u": "https://www.youtube.com/watch?v=SqWNNX5L-mA",
+    "s": "yt",
+    "o": "David Senra"
+   },
+   {
     "d": "2026-12-22",
     "t": "Bret Taylor's View from the Top",
     "u": "https://www.youtube.com/watch?v=agNNalW-dfM",
@@ -3833,13 +3840,6 @@
     "u": "https://www.youtube.com/watch?v=ApJLG0ys3QY",
     "s": "yt",
     "o": "Adopt AI - Grand Palais"
-   },
-   {
-    "d": "2026-10-25",
-    "t": "Build and Scale: Saul Van Beurden and Bret Taylor at CNBC AI Forum",
-    "u": "https://www.youtube.com/watch?v=yejeQG2hnA4",
-    "s": "yt",
-    "o": "Wells Fargo"
    }
   ],
   "note": "Sierra公式の本人名義記事は確認できず。日付はいずれも未確認。",
@@ -5736,17 +5736,17 @@
   "yt": [
    {
     "d": "2026-11-22",
-    "t": "Highly accurate protein structure prediction with AlphaFold — John Jumper et al.",
-    "u": "https://www.youtube.com/watch?v=sEwM7La7IQI",
-    "s": "yt",
-    "o": "Neural Casts"
-   },
-   {
-    "d": "2026-11-22",
     "t": "Building chemical and biological intuition into protein structure prediction (John Jumper)",
     "u": "https://www.youtube.com/watch?v=B6unIKx41Sc",
     "s": "yt",
     "o": "Thien Nguyen"
+   },
+   {
+    "d": "2026-11-22",
+    "t": "Highly accurate protein structure prediction with AlphaFold — John Jumper et al.",
+    "u": "https://www.youtube.com/watch?v=sEwM7La7IQI",
+    "s": "yt",
+    "o": "Neural Casts"
    },
    {
     "d": "2026-11-17",
@@ -6361,6 +6361,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-27",
+    "t": "閑話505　藤井聡太竜王名人が松尾豊東大教授と対談",
+    "u": "https://www.youtube.com/watch?v=UAhF6Zhdg0o",
+    "s": "yt",
+    "o": "将棋の神様"
+   },
+   {
     "d": "2026-12-22",
     "t": "松尾豊 × 藤井聡太 - AI時代に人類は何を探求するのか？",
     "u": "https://www.youtube.com/watch?v=jBNw6ojz_Ps",
@@ -6371,13 +6378,6 @@
     "d": "2026-08-30",
     "t": "2026年8月6日　世界一流に学ぶAIスキル〜東大大学院教授・松尾豊〜#01",
     "u": "https://www.youtube.com/watch?v=lOlsgsX_G1s",
-    "s": "yt",
-    "o": "Yoshi Nakayama"
-   },
-   {
-    "d": "2026-08-30",
-    "t": "2026年8月15日　世界一流に学ぶAIスキル〜東大大学院教授・松尾豊〜#02",
-    "u": "https://www.youtube.com/watch?v=mhZxdqfFYxw",
     "s": "yt",
     "o": "Yoshi Nakayama"
    }
