@@ -5767,6 +5767,12 @@
   "bio": "Google DeepMindの科学部門を統括し、AlphaFold、AlphaTensor、GNoME、AlphaEvolveなど「AIで科学を解く」プロジェクト群を横断的に率いる。研究成果を実際の産業・数学教育へ橋渡しする役割も担っている。",
   "own": [
    {
+    "d": "2026-12-28",
+    "t": "6 ways to stick to your 2027 resolutions with Search",
+    "u": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "s": "blog"
+   },
+   {
     "d": "2026-12-23",
     "t": "How we’re partnering with Japan’s creative community to build AI responsibly",
     "u": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/",
@@ -5776,12 +5782,6 @@
     "d": "2026-12-22",
     "t": "How we got Gemini back to the frontier",
     "u": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-22",
-    "t": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
-    "u": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
     "s": "blog"
    }
   ],
