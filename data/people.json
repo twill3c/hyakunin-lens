@@ -118,6 +118,13 @@
   ],
   "yt": [
    {
+    "d": "2026-11-29",
+    "t": "Sách nói Deep Learning – Tập 1/3 | Ian Goodfellow, Yoshua Bengio, Aaron Courville",
+    "u": "https://www.youtube.com/watch?v=skzHC-9TdYE",
+    "s": "yt",
+    "o": "THƯ VIỆN MỞ – 1500+ Sách Nói"
+   },
+   {
     "d": "2026-11-27",
     "t": "Learning to Ask Why: All of Yoshua Bengio Built (Vanishing Gradients, Word Vectors, GANs, Attention)",
     "u": "https://www.youtube.com/watch?v=_AmBVt4SKME",
@@ -130,13 +137,6 @@
     "u": "https://www.youtube.com/watch?v=5R7FTecLbo0",
     "s": "yt",
     "o": "ET Now World"
-   },
-   {
-    "d": "2026-11-13",
-    "t": "Yoshua Bengio & Cristina Criddle on Correcting the Current AI Trajectory | The Curve 2026",
-    "u": "https://www.youtube.com/watch?v=XYoHOsn-jV0",
-    "s": "yt",
-    "o": "Golden Gate Institute for AI"
    }
   ],
   "note": "本人ブログを直接確認。2025年6月以降の新規投稿なし。",
@@ -3821,25 +3821,25 @@
   ],
   "yt": [
    {
+    "d": "2026-12-28",
+    "t": "Why OpenAI Could Buy Sierra and Make Bret Taylor CEO & Anthropic 2027 Predictions",
+    "u": "https://www.youtube.com/watch?v=_PUsftghvZY",
+    "s": "yt",
+    "o": "The Information"
+   },
+   {
+    "d": "2026-12-28",
+    "t": "Bret Taylor & Matthieu Caillat at Adopt AI 2026 - From One AI Project to the Whole Journey",
+    "u": "https://www.youtube.com/watch?v=ceZnYaGaA20",
+    "s": "yt",
+    "o": "ARTEFACT"
+   },
+   {
     "d": "2026-12-27",
     "t": "How to Compete & Win in the Age of AI | Bret Taylor, Sierra",
     "u": "https://www.youtube.com/watch?v=SqWNNX5L-mA",
     "s": "yt",
     "o": "David Senra"
-   },
-   {
-    "d": "2026-12-22",
-    "t": "Bret Taylor's View from the Top",
-    "u": "https://www.youtube.com/watch?v=agNNalW-dfM",
-    "s": "yt",
-    "o": "HumanX"
-   },
-   {
-    "d": "2026-12-10",
-    "t": "Bret Taylor & Matthieu Caillat at Adopt AI 2026 - From One AI Project to the Whole Journey",
-    "u": "https://www.youtube.com/watch?v=ApJLG0ys3QY",
-    "s": "yt",
-    "o": "Adopt AI - Grand Palais"
    }
   ],
   "note": "Sierra公式の本人名義記事は確認できず。日付はいずれも未確認。",

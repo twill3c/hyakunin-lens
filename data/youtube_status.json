@@ -6,7 +6,7 @@
   {
    "n": "Yoshua Bengio",
    "ok": true,
-   "count": 15
+   "count": 16
   },
   {
    "n": "Jürgen Schmidhuber",
@@ -21,7 +21,7 @@
   {
    "n": "Andrew Ng",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "n": "Koray Kavukcuoglu",
@@ -41,12 +41,12 @@
   {
    "n": "Ilya Sutskever",
    "ok": true,
-   "count": 20
+   "count": 21
   },
   {
    "n": "Jakub Pachocki",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "n": "Mustafa Suleyman",
@@ -91,7 +91,7 @@
   {
    "n": "John Yang",
    "ok": true,
-   "count": 10
+   "count": 13
   },
   {
    "n": "Noah Shinn",
@@ -141,7 +141,7 @@
   {
    "n": "Bret Taylor",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "n": "David Soria Parra",
@@ -156,7 +156,7 @@
   {
    "n": "João Moura",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "n": "Toran Bruce Richards",
@@ -166,7 +166,7 @@
   {
    "n": "Thomas Wolf",
    "ok": true,
-   "count": 16
+   "count": 14
   },
   {
    "n": "Magnus Müller",
@@ -191,7 +191,7 @@
   {
    "n": "Jitendra Malik",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "n": "Pieter Abbeel",
@@ -211,7 +211,7 @@
   {
    "n": "John Jumper",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "n": "Regina Barzilay",
@@ -221,7 +221,7 @@
   {
    "n": "Stuart Russell",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "n": "Sara Hooker",
@@ -241,7 +241,7 @@
   {
    "n": "David Ha",
    "ok": true,
-   "count": 5
+   "count": 8
   },
   {
    "n": "岡野原大輔",
@@ -254,5 +254,5 @@
    "count": 5
   }
  ],
- "generated_at": "2026-12-27T22:50:17Z"
+ "generated_at": "2026-12-29T02:20:21Z"
 }
