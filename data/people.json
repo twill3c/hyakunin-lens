@@ -4033,7 +4033,7 @@
   "bio": "LangChainを作り、LLMアプリ開発の裾野を一気に広げた。抽象化への批判も受けてきたが、LangGraphでの再設計や評価基盤LangSmithで応え続けている。エージェント構築の勘所を言語化する発信量は業界随一。",
   "own": [
    {
-    "d": "2026-12-29",
+    "d": "2026-12-30",
     "t": "5 Questions Engineering Leaders Should Ask to Drive ROI",
     "u": "https://www.langchain.com/blog/engineering-leaders-roi",
     "s": "blog"
@@ -4533,6 +4533,12 @@
   "own": [
    {
     "d": "2026-12-30",
+    "t": "Quoting Helen Toner",
+    "u": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+    "s": "blog"
+   },
+   {
+    "d": "2026-12-30",
     "t": "Jarvis",
     "u": "https://simonwillison.net/2026/Dec/30/jarvis/",
     "s": "blog"
@@ -4541,12 +4547,6 @@
     "d": "2026-12-30",
     "t": "Quoting Amos Wenger",
     "u": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-29",
-    "t": "Datasette video advent calendar retrospective",
-    "u": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
     "s": "blog"
    }
   ],
