@@ -193,6 +193,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-28",
+    "t": "Turing Winner Yann LeCun: Why LLMs Can't Reach AGI & How Video AI Learns Physics",
+    "u": "https://www.youtube.com/watch?v=pTgo3dLKBfQ",
+    "s": "yt",
+    "o": "Outlier Tape"
+   },
+   {
     "d": "2026-12-19",
     "t": "Why Everyone Suddenly Cares About Yann LeCun's JEPA (2023 to 2027)",
     "u": "https://www.youtube.com/watch?v=eVI9cKFtUjc",
@@ -205,13 +212,6 @@
     "u": "https://www.youtube.com/watch?v=Dqw5PFu24H4",
     "s": "yt",
     "o": "MAIN Conference"
-   },
-   {
-    "d": "2026-12-14",
-    "t": "AI Predictions Put to the Test – Bill Gates, Ray Kurzweil, Geoffrey Hinton and Yann LeCun",
-    "u": "https://www.youtube.com/watch?v=gCc3C27GrAM",
-    "s": "yt",
-    "o": "Taylor Tailored"
    }
   ],
   "note": "AMI Labs公式ブログの本人記事は確認できず。",
@@ -775,6 +775,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-28",
+    "t": "Jeff Dean Exploited Again: Judy Garland, Liza Minnelli, and Ethel Gumm",
+    "u": "https://www.youtube.com/watch?v=7FnIOIom2Sk",
+    "s": "yt",
+    "o": "Jeff Dean"
+   },
+   {
     "d": "2026-12-26",
     "t": "Jeff Dean Christmas message 12-25-26",
     "u": "https://www.youtube.com/watch?v=S5MuKnNSHus",
@@ -787,13 +794,6 @@
     "u": "https://www.youtube.com/watch?v=UUjxCkLQQn4",
     "s": "yt",
     "o": "iabro"
-   },
-   {
-    "d": "2026-12-07",
-    "t": "KDD 2026 - Keynote Speaker: Jeff Dean",
-    "u": "https://www.youtube.com/watch?v=aeCGs83J4HQ",
-    "s": "yt",
-    "o": "Association for Computing Machinery (ACM)"
    }
   ],
   "note": "2026-08-05にDiscovery Loop創業を発表するスレッド。個人ブログは確認できず。",
@@ -2924,6 +2924,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-29",
+    "t": "12 Tipps von Boris Cherny (Head of Claude Code)",
+    "u": "https://www.youtube.com/watch?v=80GIU4OBW8Q",
+    "s": "yt",
+    "o": "AI Fabio"
+   },
+   {
     "d": "2026-12-26",
     "t": "2026년 마지막! Boris Cherny(클로드 코드 창시자)의 핵심 사용법 12가지",
     "u": "https://www.youtube.com/watch?v=XIILq9fflPE",
@@ -2936,13 +2943,6 @@
     "u": "https://www.youtube.com/watch?v=enRr5sW91uk",
     "s": "yt",
     "o": "Build Wiz AI Show"
-   },
-   {
-    "d": "2026-12-09",
-    "t": "Head of Claude Code: What happens after coding is solved | Boris Cherny",
-    "u": "https://www.youtube.com/watch?v=5C0mBroiArw",
-    "s": "yt",
-    "o": "When Life Gives You Lemons"
    }
   ],
   "note": "本人名義のブログ記事は確認できず、X投稿のみ。",
@@ -3746,8 +3746,15 @@
   ],
   "yt": [
    {
+    "d": "2026-12-29",
+    "t": "🚀 GUILLERMO RAUCH y la filosofía detrás de VERCEL: cómo construir productos a la velocidad de la IA",
+    "u": "https://www.youtube.com/watch?v=tckQ11pcDHQ",
+    "s": "yt",
+    "o": "RADAR"
+   },
+   {
     "d": "2026-12-17",
-    "t": "The AI is smart enough. So why doesn't it work? (w/ Guillermo Rauch, Vercel)",
+    "t": "Vercel CEO: The AI is smart enough. So why doesn't it work | Guillermo Rauch",
     "u": "https://www.youtube.com/watch?v=6nbKV3XznMQ",
     "s": "yt",
     "o": "Technically"
@@ -3758,13 +3765,6 @@
     "u": "https://www.youtube.com/watch?v=OZFUNwtFCnE",
     "s": "yt",
     "o": "Vapi"
-   },
-   {
-    "d": "2026-11-24",
-    "t": "AI Expert: You’re Using AI Wrong (Here’s Where the REAL Money Is) | Guillermo Rauch",
-    "u": "https://www.youtube.com/watch?v=qO_dA52Z5e0",
-    "s": "yt",
-    "o": "BigDeal by Codie Sanchez "
    }
   ],
   "note": "個人サイト最新は2025-10-17。X日付は未確認。",
@@ -5386,6 +5386,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-29",
+    "t": "谢尔盖·莱文：通用机器人会在2027年迎来突破吗｜大语言模型、强化学习与机器人规模化（2万字完整精译）Sergey Levine General Purpose Robotics 2027",
+    "u": "https://www.youtube.com/watch?v=a1p2cTARaTg",
+    "s": "yt",
+    "o": "10baggers"
+   },
+   {
     "d": "2026-12-26",
     "t": "機器人組IKEA一年內可行？萊文：大實驗室吃不掉機器人【AI專訪深度解說 32】| Sergey Levine: Robots in a Year?",
     "u": "https://www.youtube.com/watch?v=13iya5DEiD0",
@@ -5398,13 +5405,6 @@
     "u": "https://www.youtube.com/watch?v=qllkSEuojf4",
     "s": "yt",
     "o": "世界前沿笔记"
-   },
-   {
-    "d": "2026-12-24",
-    "t": "Sergey Levine Gives Robots One Year. Here's the Catch",
-    "u": "https://www.youtube.com/watch?v=dlSM3RV87_k",
-    "s": "yt",
-    "o": "Jack Nyange | Robotics"
    }
   ],
   "note": "個人Substackの最新は2025-07-21。pi.website は本人が著者に含まれる記事のみ採用。",
