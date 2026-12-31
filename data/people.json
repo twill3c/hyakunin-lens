@@ -981,7 +981,7 @@
   ],
   "yt": [
    {
-    "d": "2026-12-27",
+    "d": "2026-12-30",
     "t": "Holding Back Growth to Drive Profitability | Jared Kaplan, Indigo",
     "u": "https://www.youtube.com/watch?v=wtTlmW_AHXU",
     "s": "yt",
@@ -1259,7 +1259,7 @@
     "t": "Sam Altman & Jakub Pachocki on Superintelligence, $1.4T Compute & New Structure",
     "u": "https://www.youtube.com/watch?v=L0DheGs9jrw",
     "s": "yt",
-    "o": "Cent Capital"
+    "o": "Finpedia | Cent Capital"
    },
    {
     "d": "2026-09-07",
@@ -1405,6 +1405,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-30",
+    "t": "Mustafa Suleyman's 15 Predictions for 2027",
+    "u": "https://www.youtube.com/watch?v=kqimU5VZ4Fw",
+    "s": "yt",
+    "o": "David Shapiro"
+   },
+   {
     "d": "2026-12-16",
     "t": "Managing AI risk for the future of humanity with Mustafa Suleyman | The We Society S12 Ep7",
     "u": "https://www.youtube.com/watch?v=XRfaTggFkmk",
@@ -1417,13 +1424,6 @@
     "u": "https://www.youtube.com/watch?v=Z0XUb9S-6JY",
     "s": "yt",
     "o": "Cyber Aftermath"
-   },
-   {
-    "d": "2026-12-11",
-    "t": "Microsoft AI CEO Mustafa Suleyman Talks Limits on AI Development | Bloomberg Talks",
-    "u": "https://www.youtube.com/watch?v=kT0DvRoL9cY",
-    "s": "yt",
-    "o": "Bloomberg Podcasts"
    }
   ],
   "note": "blogs.microsoft.com の著者ページは直近記事が列挙されず。",
@@ -2556,6 +2556,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-30",
+    "t": "Instincts Noah Shinn on releasing an app and partnering with Google grabmp4",
+    "u": "https://www.youtube.com/watch?v=V4d7vT4MoU0",
+    "s": "yt",
+    "o": "CeaserGwada"
+   },
+   {
     "d": "2026-12-10",
     "t": "Instinct bắt đầu từ tin nhắn — Noah Shinn × David Senra | Thuyết minh Việt",
     "u": "https://www.youtube.com/watch?v=dX1YtB0tBH8",
@@ -2568,13 +2575,6 @@
     "u": "https://www.youtube.com/watch?v=MfE0eOAo1CI",
     "s": "yt",
     "o": "Sources Podcast"
-   },
-   {
-    "d": "2026-12-02",
-    "t": "Building a $10B AI Startup In Less Than A Year | Noah Shinn, Instinct",
-    "u": "https://www.youtube.com/watch?v=nhFOmdl9X60",
-    "s": "yt",
-    "o": "David Senra"
    }
   ],
   "note": "個人サイトにブログ一覧はなく、自著リンクはSubstack1件のみ。",
@@ -3671,6 +3671,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-29",
+    "t": "Their last idea before shutting down hit $20M ARR in 2 months | Eric Simons, CEO of Bolt.new",
+    "u": "https://www.youtube.com/watch?v=F_I1i6eQUIo",
+    "s": "yt",
+    "o": "TNW"
+   },
+   {
     "d": "2026-12-23",
     "t": "England's BEST overseas win since...? The influence of Eric Simons & second Test selection headaches",
     "u": "https://www.youtube.com/watch?v=hXAlLYatmV8",
@@ -3683,13 +3690,6 @@
     "u": "https://www.youtube.com/watch?v=M49sqrnK4D0",
     "s": "yt",
     "o": "talkSPORT Cricket"
-   },
-   {
-    "d": "2026-12-04",
-    "t": "Eric Simons: Lessons from MS Dhoni, Gary Kirsten, and 16 IPL Seasons",
-    "u": "https://www.youtube.com/watch?v=EvjNvXKFzXQ",
-    "s": "yt",
-    "o": "Personal Best"
    }
   ],
   "note": "3件目に該当するものは確認できず2件。",
@@ -3821,7 +3821,7 @@
   ],
   "yt": [
    {
-    "d": "2026-12-28",
+    "d": "2026-12-29",
     "t": "Why OpenAI Could Buy Sierra and Make Bret Taylor CEO & Anthropic 2027 Predictions",
     "u": "https://www.youtube.com/watch?v=_PUsftghvZY",
     "s": "yt",
