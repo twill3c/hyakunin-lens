@@ -4033,19 +4033,19 @@
   "bio": "LangChainを作り、LLMアプリ開発の裾野を一気に広げた。抽象化への批判も受けてきたが、LangGraphでの再設計や評価基盤LangSmithで応え続けている。エージェント構築の勘所を言語化する発信量は業界随一。",
   "own": [
    {
-    "d": "2026-12-30",
+    "d": "2026-12-31",
     "t": "5 Questions Engineering Leaders Should Ask to Drive ROI",
     "u": "https://www.langchain.com/blog/engineering-leaders-roi",
     "s": "blog"
    },
    {
-    "d": "2026-12-29",
+    "d": "2026-12-30",
     "t": "What classic machine learning finds in your eval scores",
     "u": "https://www.langchain.com/blog/machine-learning-eval-scores",
     "s": "blog"
    },
    {
-    "d": "2026-12-29",
+    "d": "2026-12-30",
     "t": "How we built raven-1 to evaluate million-token agent trajectories",
     "u": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
     "s": "blog"
@@ -4532,21 +4532,21 @@
   "bio": "Djangoの共同作者で、現在はLLMを実際に使い倒した記録を毎日のように書き続けている。プロンプトインジェクションの危険性を早くから警告し、エージェントのセキュリティ議論を実務レベルに引き下げた。実装者にとって最も参照される一次情報源の一つ。",
   "own": [
    {
-    "d": "2026-12-30",
-    "t": "Quoting Helen Toner",
-    "u": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+    "d": "2027-01-01",
+    "t": "Quoting Ben Collins",
+    "u": "https://simonwillison.net/2027/Jan/1/ben-collins/",
     "s": "blog"
    },
    {
-    "d": "2026-12-30",
-    "t": "Jarvis",
-    "u": "https://simonwillison.net/2026/Dec/30/jarvis/",
+    "d": "2026-12-31",
+    "t": "unkernel",
+    "u": "https://simonwillison.net/2026/Dec/31/unkernel/",
     "s": "blog"
    },
    {
-    "d": "2026-12-30",
-    "t": "Quoting Amos Wenger",
-    "u": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+    "d": "2026-12-31",
+    "t": "Grok 5 and River-1-Base",
+    "u": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
     "s": "blog"
    }
   ],
