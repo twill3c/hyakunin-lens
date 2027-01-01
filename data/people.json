@@ -632,18 +632,18 @@
     "o": "iabro"
    },
    {
+    "d": "2026-12-22",
+    "t": "This 60-minute Cambridge lecture by Demis Hassabis",
+    "u": "https://www.youtube.com/watch?v=nXXDdzwpkS0",
+    "s": "yt",
+    "o": "THE THINKING POINT | จุดเริ่มต้นของความคิด"
+   },
+   {
     "d": "2026-12-21",
     "t": "Demis Hassabis把人类最怕的一件事，彻底说透了...",
     "u": "https://www.youtube.com/watch?v=TzE5_Q1Y_90",
     "s": "yt",
     "o": "霍比特小灰"
-   },
-   {
-    "d": "2026-12-20",
-    "t": "Nobel Winner Demis Hassabis: How AI Reverse-Engineered Reality & Physics From Video",
-    "u": "https://www.youtube.com/watch?v=nPUeYUHLAi4",
-    "s": "yt",
-    "o": "Outlier Tape"
    }
   ],
   "note": "",
@@ -1742,10 +1742,10 @@
    },
    {
     "d": "2026-12-14",
-    "t": "Andrej Karpathy's AI Habits Are INSANE! 🤯",
-    "u": "https://www.youtube.com/watch?v=VtVfp3iYZUs",
+    "t": "为什么我偏爱开源小模型？聊聊 Vibe Coding 之父 | 马斯克亲密AI 战友Andrej Karpathy",
+    "u": "https://www.youtube.com/watch?v=ECG8ITJQV38",
     "s": "yt",
-    "o": "AI News Today | Julian Goldie Podcast"
+    "o": "V斯伯"
    }
   ],
   "note": "bearblogは403のため2つの独立アグリゲータで相互確認。",
@@ -2924,25 +2924,25 @@
   ],
   "yt": [
    {
-    "d": "2026-12-29",
-    "t": "12 Tipps von Boris Cherny (Head of Claude Code)",
-    "u": "https://www.youtube.com/watch?v=80GIU4OBW8Q",
+    "d": "2026-12-31",
+    "t": "Claude Code之父Boris Cherny：AI的过去、现在与未来 | Creator of Claude Code on AI's Future【中英双语】",
+    "u": "https://www.youtube.com/watch?v=bINv633YLVo",
     "s": "yt",
-    "o": "AI Fabio"
+    "o": "科技英语"
    },
    {
-    "d": "2026-12-26",
-    "t": "2026년 마지막! Boris Cherny(클로드 코드 창시자)의 핵심 사용법 12가지",
-    "u": "https://www.youtube.com/watch?v=XIILq9fflPE",
+    "d": "2026-12-31",
+    "t": "Học được gì từ 2.5 tiếng chia sẻ về thói quen dùng Claude Code từ cha đẻ Boris Cherny? | Under30",
+    "u": "https://www.youtube.com/watch?v=i1FShaB-jq8",
     "s": "yt",
-    "o": "StefanCho With AI (스테판초)"
+    "o": "Under30"
    },
    {
-    "d": "2026-12-22",
-    "t": "Claude Code Writes Itself: What's Left for Engineers (Boris Cherny)",
-    "u": "https://www.youtube.com/watch?v=enRr5sW91uk",
+    "d": "2026-12-30",
+    "t": "Claude Code 2027: Boris Cherny's 12 Tips for a Pro Workflow",
+    "u": "https://www.youtube.com/watch?v=oXfFGHorscI",
     "s": "yt",
-    "o": "Build Wiz AI Show"
+    "o": "The AI News"
    }
   ],
   "note": "本人名義のブログ記事は確認できず、X投稿のみ。",
@@ -3746,6 +3746,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-30",
+    "t": "Guillermo Rauch (Vercel) y Ariel Arrieta (NXTP) - Foro Argentino de Inversiones 2024",
+    "u": "https://www.youtube.com/watch?v=wf26QUrE3BU",
+    "s": "yt",
+    "o": "Ariel Arrieta"
+   },
+   {
     "d": "2026-12-29",
     "t": "🚀 GUILLERMO RAUCH y la filosofía detrás de VERCEL: cómo construir productos a la velocidad de la IA",
     "u": "https://www.youtube.com/watch?v=tckQ11pcDHQ",
@@ -3758,13 +3765,6 @@
     "u": "https://www.youtube.com/watch?v=6nbKV3XznMQ",
     "s": "yt",
     "o": "Technically"
-   },
-   {
-    "d": "2026-12-01",
-    "t": "Guillermo Rauch, CEO of Vercel, on What Stays Human When Agents Become the Developers | VapiCon 2026",
-    "u": "https://www.youtube.com/watch?v=OZFUNwtFCnE",
-    "s": "yt",
-    "o": "Vapi"
    }
   ],
   "note": "個人サイト最新は2025-10-17。X日付は未確認。",
@@ -5386,6 +5386,13 @@
   ],
   "yt": [
    {
+    "d": "2026-12-30",
+    "t": "机器人学干活，最缺哪种数据？｜上集 · Dwarkesh 对谈 Sergey Levine（AI 中文配音）",
+    "u": "https://www.youtube.com/watch?v=RoOuPG-D1ZM",
+    "s": "yt",
+    "o": "slim deep"
+   },
+   {
     "d": "2026-12-29",
     "t": "谢尔盖·莱文：通用机器人会在2027年迎来突破吗｜大语言模型、强化学习与机器人规模化（2万字完整精译）Sergey Levine General Purpose Robotics 2027",
     "u": "https://www.youtube.com/watch?v=a1p2cTARaTg",
@@ -5398,13 +5405,6 @@
     "u": "https://www.youtube.com/watch?v=13iya5DEiD0",
     "s": "yt",
     "o": "人物專訪深度解析"
-   },
-   {
-    "d": "2026-12-24",
-    "t": "大模型巨头会吞噬机器人行业吗？专访强化学习教父 Sergey Levine｜物理智能与具身智能的终极对决",
-    "u": "https://www.youtube.com/watch?v=qllkSEuojf4",
-    "s": "yt",
-    "o": "世界前沿笔记"
    }
   ],
   "note": "個人Substackの最新は2025-07-21。pi.website は本人が著者に含まれる記事のみ採用。",
