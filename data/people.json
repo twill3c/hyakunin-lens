@@ -4533,6 +4533,12 @@
   "own": [
    {
     "d": "2027-01-01",
+    "t": "2026 in LLMs: The year of tools in a loop",
+    "u": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "s": "blog"
+   },
+   {
+    "d": "2027-01-01",
     "t": "Quoting Ben Collins",
     "u": "https://simonwillison.net/2027/Jan/1/ben-collins/",
     "s": "blog"
@@ -4541,12 +4547,6 @@
     "d": "2026-12-31",
     "t": "unkernel",
     "u": "https://simonwillison.net/2026/Dec/31/unkernel/",
-    "s": "blog"
-   },
-   {
-    "d": "2026-12-31",
-    "t": "Grok 5 and River-1-Base",
-    "u": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
     "s": "blog"
    }
   ],
